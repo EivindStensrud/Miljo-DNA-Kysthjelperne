@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kysthjelperne – eDNA and water chemistry | University of Oslo</title>
-    <meta name="description" content="eDNA campaigns (species and water chemistry) and volunteer sampling along the coast. University of Oslo.">
+    <meta name="description" content="eDNA research projects (species and water chemistry) and volunteer sampling along the coast. University of Oslo.">
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -141,7 +141,7 @@
                     </div>
                     <div>
                         <label for="searchText" class="block text-xs font-medium mb-1 text-slate-200">Search</label>
-                        <input type="text" id="searchText" list="stationNames" placeholder="Campaign, species, station, area, sample ID…" autocomplete="off"
+                        <input type="text" id="searchText" list="stationNames" placeholder="Research project, species, station, area, sample ID…" autocomplete="off"
                                class="w-full bg-slate-800 border border-slate-600 rounded-md py-1.5 px-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-primary">
                         <datalist id="stationNames"></datalist>
                         <div class="flex gap-2 mt-2">
@@ -158,14 +158,14 @@
 
             <!-- eDNA project (metadata + chemistry + species) -->
             <section id="ednaSection" style="display:none" class="rounded-xl border border-uio-green/40 bg-slate-800/40 p-4">
-<h2 class="text-sm font-semibold uppercase tracking-wider text-uio-green">eDNA Campaigns</h2>
-                <p class="text-xs text-slate-400 mt-1 mb-4 pb-2 border-b border-slate-700">Main results: species (eDNA) and water chemistry for each campaign.</p>
+<h2 class="text-sm font-semibold uppercase tracking-wider text-uio-green">eDNA research projects</h2>
+                <p class="text-xs text-slate-400 mt-1 mb-4 pb-2 border-b border-slate-700">Main results: species (eDNA) and water chemistry for each research project.</p>
                 <div class="space-y-4">
                     <div>
-                        <label class="block text-sm font-medium mb-1 text-slate-200">eDNA campaign</label>
+                        <label class="block text-sm font-medium mb-1 text-slate-200">eDNA research project</label>
                         <select id="ednaProject" class="w-full bg-slate-800 border border-slate-600 rounded-md py-2 px-3 text-sm text-white focus:outline-none focus:border-primary"></select>
                         <div id="ednaCampaignInfo" class="mt-2 max-h-56 overflow-y-auto custom-scrollbar"></div>
-                        <p class="text-xs text-slate-500 mt-1">Follows the date filter and search above. Samples without a date are always included. Water chemistry belongs to the samples of each campaign.</p>
+                        <p class="text-xs text-slate-500 mt-1">Follows the date filter and search above. Samples without a date are always included. Water chemistry belongs to the samples of each research project.</p>
                     </div>
 
                     <div>
@@ -198,7 +198,7 @@
                             <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="ednaColor" value="nutrient" checked> Nutrient group</label>
                             <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="ednaColor" value="tnclass"> Total N class</label>
                             <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="ednaColor" value="tpclass"> Total P class</label>
-                            <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="ednaColor" value="campaign"> Campaign</label>
+                            <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="ednaColor" value="campaign"> Research project</label>
                             <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="ednaColor" value="sampler"> Sampler</label>
                         </div>
                         <div id="ednaLegend" class="flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-slate-400 mt-2"></div>

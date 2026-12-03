@@ -87,7 +87,7 @@ function initMap() {
         'Ocean / Bathymetry (Esri)': oceanBathymetry,
         'Norwegian Sea Chart (Kartverket)': seaChart
     }, {
-        'eDNA Campaign Samples': ednaLayer,
+        'eDNA research project samples': ednaLayer,
         'Volunteer Sampling Points': markersLayer,
         'Negative Controls': controlMarkersLayer
     }, { position: 'topright' }).addTo(map);
@@ -1065,7 +1065,7 @@ async function loadEdnaData() {
                     project: r.project, title: r.title || r.project, author: r.author || '',
                     group: (r.target_group || '').trim().toLowerCase(), description: r.description || '' }); });
             }
-        } catch (e) { console.warn('eDNA campaigns not loaded', e); }
+        } catch (e) { console.warn('eDNA research projects not loaded', e); }
         try {
             const r4 = await fetch(TAXON_NAMES_URL, { cache: 'no-cache' });
             if (r4.ok) {
@@ -1135,7 +1135,7 @@ function populateCampaignMenu() {
     const projects = [...counts.keys()].sort((a, b) => campaignOf(a).title.localeCompare(campaignOf(b).title));
     sel.innerHTML = '';
     const add = (value, text) => { const o = document.createElement('option'); o.value = value; o.textContent = text; sel.appendChild(o); };
-    add('all', `All campaigns (${projects.length} · ${[...counts.values()].reduce((a, b) => a + b, 0)} samples)`);
+    add('all', `All research projects (${projects.length} · ${[...counts.values()].reduce((a, b) => a + b, 0)} samples)`);
     projects.forEach(p => {
         const g = campaignOf(p).group;
         add(p, `${campaignOf(p).title}${g ? ' – ' + groupLabel(g).toLowerCase() : ''} (${counts.get(p)})`);
@@ -1186,7 +1186,7 @@ function renderCampaignInfo() {
     if (c.description) box.appendChild(mk('p', 'text-xs text-slate-400 mt-1', c.description));
     box.appendChild(mk('p', 'text-[11px] text-slate-500 mt-1',
         `${mine.length} samples${dates.length ? ` · ${dates[0]} → ${dates[dates.length - 1]}` : ''}`));
-    const back = mk('button', 'text-[11px] text-primary hover:underline mt-1', '← all campaigns');
+    const back = mk('button', 'text-[11px] text-primary hover:underline mt-1', '← all research projects');
     back.type = 'button';
     back.addEventListener('click', () => selectCampaign('all'));
     box.appendChild(back);
@@ -1455,7 +1455,7 @@ function renderEdnaScatter(filtered, mixed) {
         })).filter(d => d.data.length);
     const rho = spearman(pts.map(p => p.x), pts.map(p => p.y));
     document.getElementById('ednaScatterNote').textContent = pts.length
-        ? `n=${pts.length}${rho !== null ? ` · Spearman ρ = ${rho.toFixed(2)}` : ''} · flagged chemistry values and samples with <${LOW_READS} reads are left out. Richness depends on sequencing depth. Click a point to open that sample.${mixed ? ' Campaigns cover different target groups, so richness is not comparable between the colours.' : ''}`
+        ? `n=${pts.length}${rho !== null ? ` · Spearman ρ = ${rho.toFixed(2)}` : ''} · flagged chemistry values and samples with <${LOW_READS} reads are left out. Richness depends on sequencing depth. Click a point to open that sample.${mixed ? ' The research projects cover different target groups, so richness is not comparable between the colours.' : ''}`
         : 'No samples with both values.';
     if (ednaScatterChart) ednaScatterChart.destroy();
     ednaScatterChart = new Chart(document.getElementById('ednaScatter').getContext('2d'), {
@@ -2212,7 +2212,7 @@ function renderExploreCompare() {
         return;
     }
     if (new Set(units.map(u => u.group)).size > 1) box.appendChild(h('p', 'text-xs text-uio-lightorange mt-3',
-        t('These locations come from campaigns with different target groups ({g}): their species lists are not comparable.', { g: [...new Set(units.map(u => I18N.tr(groupLabel(u.group) || 'unknown')))].join(', ') })));
+        t('These locations come from research projects with different target groups ({g}): their species lists are not comparable.', { g: [...new Set(units.map(u => I18N.tr(groupLabel(u.group) || 'unknown')))].join(', ') })));
 
     // 1. side by side
     box.appendChild(h('h4', 'text-sm font-semibold uppercase tracking-wider text-uio-green mt-5 mb-2', 'Side by side'));

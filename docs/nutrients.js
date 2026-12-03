@@ -365,7 +365,7 @@ function timeChart(items, key) {
 }
 
 function nutrientCsv(filtered) {
-    const out = [['campaign', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'salinity_ppt', 'total_n_ug_per_l', 'total_n_class', 'total_n_limits_ug_per_l',
+    const out = [['research_project', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'salinity_ppt', 'total_n_ug_per_l', 'total_n_class', 'total_n_limits_ug_per_l',
         'total_p_ug_per_l', 'total_p_detection_flag', 'total_p_class', 'total_p_limits_ug_per_l', 'limits_used', 'not_classified_because']];
     filtered.forEach(s => {
         const a = nutrientClass(s, 'tn'), b = nutrientClass(s, 'totp'), any = a.cls !== null ? a : (b.cls !== null ? b : null);

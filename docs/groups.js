@@ -333,7 +333,7 @@ async function copyShareLink() {
     groupShareLink = buildShareLink();
     let copied = false;
     try { await navigator.clipboard.writeText(groupShareLink); copied = true; } catch (e) { /* shown below to copy by hand */ }
-    groupNote = copied ? t('Link copied. Anyone with the link sees the same groups, campaign and dates.') : t('Copy the link below.');
+    groupNote = copied ? t('Link copied. Anyone with the link sees the same groups, research project and dates.') : t('Copy the link below.');
     renderExploreGroups();
 }
 
@@ -418,7 +418,7 @@ const taxNo = taxon => (taxonNames.get(taxon) || {}).no || '';
 const taxEn = taxon => (taxonNames.get(taxon) || {}).en || '';
 
 function speciesPerSampleRows(units) {
-    const out = [['group', 'campaign', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'low_read_sample', 'scientific_name', 'norwegian_name', 'english_name', 'alien_species_list_2023', 'reads', 'share_of_identified_reads_percent']];
+    const out = [['group', 'research_project', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'low_read_sample', 'scientific_name', 'norwegian_name', 'english_name', 'alien_species_list_2023', 'reads', 'share_of_identified_reads_percent']];
     units.forEach(u => u.samples.forEach(s => {
         const m = speciesOf(s.uid), total = [...m.values()].reduce((a, b) => a + b, 0);
         [...m.entries()].sort((a, b) => b[1] - a[1]).forEach(([taxon, reads]) => out.push([
@@ -438,7 +438,7 @@ function speciesSummaryRows(units) {
 }
 
 function nutrientRows(units) {
-    const out = [['group', 'campaign', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'total_n_mg_per_l', 'organic_carbon_mg_per_l', 'total_p_ug_per_l', 'total_p_detection_flag',
+    const out = [['group', 'research_project', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'total_n_mg_per_l', 'organic_carbon_mg_per_l', 'total_p_ug_per_l', 'total_p_detection_flag',
         'salinity_ppt', 'conductivity_ms_per_cm', 'nutrient_group', 'values_flagged_as_unreliable', ...NUTRIENT_CSV_HEADER]];
     units.forEach(u => u.samples.forEach(s => out.push([
         u.name, campaignOf(s.project).title, s.id, s.date || '', s.area, s.lat, s.lng, s.tn, s.toc, s.totp, s.totpFlag, s.salinity, s.cond, s.group, [...s.qc].join(';'), ...nutrientCsvCells(s)])));
@@ -447,11 +447,11 @@ function nutrientRows(units) {
 
 function readmeText(units, choice) {
     const sel = document.getElementById('ednaProject');
-    const camp = sel && sel.value && sel.value !== 'all' ? campaignOf(sel.value).title : 'all campaigns';
+    const camp = sel && sel.value && sel.value !== 'all' ? campaignOf(sel.value).title : 'all research projects';
     const lines = [
         'Kysthjelperne - data for groups of locations',
         `Created: ${new Date().toISOString().slice(0, 10)}   Source: the public data of the Kysthjelperne dashboard (University of Oslo)`,
-        `Campaign filter: ${camp}   Dates: ${document.getElementById('dateFrom').value || '-'} to ${document.getElementById('dateTo').value || '-'}`,
+        `Research project filter: ${camp}   Dates: ${document.getElementById('dateFrom').value || '-'} to ${document.getElementById('dateTo').value || '-'}`,
         '', 'Groups:'
     ];
     units.forEach(u => lines.push(`  ${u.name}: ${plural(u.nLoc, 'location', 'locations')}, ${plural(u.samples.length, 'sample', 'samples')}`));
@@ -549,9 +549,9 @@ function renderExploreGroups() {
         card.appendChild(h('p', 'text-xs text-slate-300 mt-2', [plural(u.nLoc, 'location', 'locations'), plural(u.samples.length, 'sample', 'samples'), sp].join(' · ')));
         const missing = g.pos.size - u.nLoc;
         if (!g.pos.size) card.appendChild(h('p', 'text-xs text-slate-400 mt-1', 'Empty. Right-click points on the map to add them.'));
-        else if (missing > 0) card.appendChild(h('p', 'text-xs text-uio-lightorange mt-1', t('{n} locations have no samples in the current filters (campaign, dates).', { n: missing })));
+        else if (missing > 0) card.appendChild(h('p', 'text-xs text-uio-lightorange mt-1', t('{n} locations have no samples in the current filters (research project, dates).', { n: missing })));
         if (u.targetGroups.length > 1) card.appendChild(h('p', 'text-xs text-uio-lightorange mt-1',
-            t('This group pools campaigns with different target groups ({g}): their species lists are not comparable. Choose one campaign in the filter to avoid this.', { g: u.targetGroups.map(x => I18N.tr(groupLabel(x) || 'unknown')).join(', ') })));
+            t('This group pools research projects with different target groups ({g}): their species lists are not comparable. Choose one research project in the filter to avoid this.', { g: u.targetGroups.map(x => I18N.tr(groupLabel(x) || 'unknown')).join(', ') })));
         if (gs.lowLeft) card.appendChild(h('p', 'text-[11px] text-slate-500 mt-1', t(gs.lowLeft === 1 ? '{n} sample with fewer than {m} reads is left out of the species statistics.' : '{n} samples with fewer than {m} reads are left out of the species statistics.', { n: gs.lowLeft, m: LOW_READS })));
 
         const chips = h('div', 'flex flex-wrap gap-1.5 mt-2');
