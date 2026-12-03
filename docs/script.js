@@ -937,7 +937,14 @@ function renderStationStats(samples) {
 const EDNA_SAMPLES_URL = './edna_samples.csv';
 const EDNA_SPECIES_URL = './edna_species_long.csv';
 const EDNA_CAMPAIGNS_URL = './edna_campaigns.csv';      // one row per campaign: title, author, target group, description
-const TAXON_NAMES_URL = './taxon_names.csv';            // Norwegian names (see fetch_taxon_names.py)
+const TAXON_NAMES_URL = './taxon_names.csv';
+const TAXON_PHOTOS_URL = './taxon_photos.csv';
+const ALIEN_URL = './alien_species.csv';
+const TRAITS_URL = './species_traits.csv';               // warm-water / cold-water species (see fetch_species_temperature.py)                 // species on Fremmedartslista 2023 (see match_alien_species.py)
+const ALIEN_RISK = {                                     // category -> [colour, name]
+    SE: ['#B91C1C', 'Very high risk'], HI: ['#EA580C', 'High risk'], PH: ['#D97706', 'Potentially high risk'],
+    LO: ['#65A30D', 'Low risk'], NK: ['#64748B', 'No known risk'], NR: ['#64748B', 'Not risk assessed']
+};           // small species photos (see fetch_taxon_photos.py)            // Norwegian names (see fetch_taxon_names.py)
 const GROUP_LABELS = { fish: 'Fish', invertebrates: 'Invertebrates', plants: 'Plants', algae: 'Algae', bacteria: 'Bacteria',
     eukaryotes: 'Eukaryotes', mammals: 'Mammals', birds: 'Birds', amphibians: 'Amphibians', insects: 'Insects' };
 const CAMPAIGN_PALETTE = ['#2EC483', '#86A4F7', '#FEA11B', '#FB6666', '#6CE1AB', '#FDCB87', '#B2B3B7', '#E6ECFF'];   // UiO palette
@@ -957,6 +964,9 @@ const EDNA_VARS = {
 
 let ednaSamples = [];
 let ednaCampaigns = new Map();      // project -> {title, author, group, description}
+let taxonTraits = new Map();        // 'Penilia avirostris' -> {group: warm|cold|temperate|unknown, sst, p10, p90, n}
+let alienTaxa = new Map();          // 'Mnemiopsis leidyi' -> {match, risk, status, url, listed}
+let taxonPhotos = new Map();        // 'Gadus_morhua' -> {file, photographer, license, source, sourceUrl, note}
 let taxonNames = new Map();         // 'Gadus_morhua' -> {no, nn, status}
 let ednaLong = new Map();           // 'project|id' -> [{variant, taxon, reads}]
 let ednaColorMode = 'nutrient';     // 'nutrient' | 'sampler'
@@ -982,10 +992,17 @@ function taxonShort(taxon) {            // for chart axes: first alternative + h
     const a = taxonAlternatives(taxon);
     return a.length > 1 ? `${taxonLabel(a[0])} (+${a.length - 1} more)` : taxonLabel(taxon);
 }
+// common name in the language of the page: English name on the English page (Norwegian name when there is none)
+function commonName(taxon) {
+    const n = taxonNames.get(taxon);
+    if (!n) return '';
+    const name = (window.I18N && I18N.lang === 'en' && n.en) ? n.en : (n.no || n.en || '');
+    return name ? name.charAt(0).toUpperCase() + name.slice(1) : '';
+}
 function taxonLabel(taxon) {
     const sci = taxonSci(taxon);
-    const n = taxonNames.get(taxon);
-    return n && n.no ? `${n.no.charAt(0).toUpperCase()}${n.no.slice(1)} (${sci})` : sci;
+    const c = commonName(taxon);
+    return c ? `${c} (${sci})` : sci;
 }
 function groupBadge(group) {
     const b = document.createElement('span');
@@ -1052,10 +1069,42 @@ async function loadEdnaData() {
         try {
             const r4 = await fetch(TAXON_NAMES_URL, { cache: 'no-cache' });
             if (r4.ok) {
-                parse(await r4.text()).forEach(r => { if (r.taxon && r.norwegian_name) taxonNames.set(r.taxon, {
-                    no: r.norwegian_name, nn: r.norwegian_name_nn || '', status: r.status || 'manual' }); });
+                parse(await r4.text()).forEach(r => { if (r.taxon && (r.norwegian_name || r.english_name)) taxonNames.set(r.taxon, {
+                    no: r.norwegian_name || '', nn: r.norwegian_name_nn || '', en: r.english_name || '', status: r.status || 'manual' }); });
             }
         } catch (e) { console.warn('taxon names not loaded', e); }
+        try {
+            const r5 = await fetch(TAXON_PHOTOS_URL, { cache: 'no-cache' });
+            if (r5.ok) {
+                parse(await r5.text()).forEach(r => {
+                    if (r.taxon && r.file && /^img\/species\/[\w.-]+\.jpg$/.test(r.file) && !['none', 'error', 'blocked'].includes(r.status)) {
+                        taxonPhotos.set(r.taxon, { file: r.file, photographer: r.photographer || '', license: r.license || '',
+                            source: r.source || '', sourceUrl: /^https:\/\//.test(r.source_url || '') ? r.source_url : '', note: r.note || '' });
+                    }
+                });
+            }
+        } catch (e) { console.warn('taxon photos not loaded', e); }
+        try {
+            const r6 = await fetch(ALIEN_URL, { cache: 'no-cache' });
+            if (r6.ok) {
+                parse(await r6.text()).forEach(r => {
+                    if (r.taxon && (r.match === 'alien' || r.match === 'maybe')) alienTaxa.set(r.taxon, {
+                        match: r.match, risk: r.risk_2023 || '', status: r.alien_status || '', listed: r.listed_name || '',
+                        url: /^https:\/\/lister\.artsdatabanken\.no\//.test(r.url || '') ? r.url : '' });
+                });
+            }
+        } catch (e) { console.warn('alien species list not loaded', e); }
+        try {
+            const r7 = await fetch(TRAITS_URL, { cache: 'no-cache' });
+            if (r7.ok) {
+                parse(await r7.text()).forEach(r => {
+                    if (r.taxon && ['warm', 'cold', 'temperate'].includes(r.thermal_group)) taxonTraits.set(r.taxon, {
+                        group: r.thermal_group, sst: r.sst_median || '', p10: r.sst_p10 || '', p90: r.sst_p90 || '', n: r.n_records || '' });
+                });
+            }
+        } catch (e) { console.warn('species traits not loaded', e); }
+        const pc = document.getElementById('photoCreditsLink');
+        if (pc && taxonPhotos.size) pc.classList.remove('hidden');
         populateCampaignMenu();
         if (new Set(ednaSamples.map(s => s.project)).size > 1) {      // several campaigns: tell them apart on the map
             ednaColorMode = 'campaign';
@@ -1154,6 +1203,8 @@ function renderEdnaLegend() {
     if (ednaColorMode === 'campaign') {
         [...new Set(ednaSamples.filter(s => s.type === 'sample').map(s => s.project))].sort()
             .forEach(p => item(campaignColor(p), campaignOf(p).title));
+    } else if (ednaColorMode === 'tnclass' || ednaColorMode === 'tpclass') {
+        nutrientLegendItems().forEach(([color, text]) => item(color, text));
     } else if (ednaColorMode === 'sampler') {
         item('#86A4F7', 'coloured: samplers with 3+ samples'); item('#B2B3B7', 'grey: others / unknown');
     } else {
@@ -1228,7 +1279,7 @@ function getFilteredEdna() {
         if (s.type !== 'sample') return false;
         if (project !== 'all' && s.project !== project) return false;
         if (onlyMine && !isMine(s)) return false;
-        if (searchTerm && !`${s.id} ${s.area} ${s.project} ${campaignOf(s.project).title} ${s.topTaxon} ${(taxonNames.get(s.topTaxon) || {}).no || ''}`.toLowerCase().includes(searchTerm)) return false;
+        if (searchTerm && !`${s.id} ${s.area} ${s.project} ${campaignOf(s.project).title} ${s.topTaxon} ${(taxonNames.get(s.topTaxon) || {}).no || ''} ${(taxonNames.get(s.topTaxon) || {}).en || ''}`.toLowerCase().includes(searchTerm)) return false;
         if (!s.date) return true;                            // undated samples cannot be placed in time: keep them
         return (!from || s.date >= from) && (!to || s.date <= to);
     });
@@ -1257,7 +1308,9 @@ function drawEdnaMarkers(filtered, bounds) {
         const ci = unit && cmp.has(unit) ? cmp.get(unit) : -1;
         const chosen = (unit !== null && unit === exploreSelected) || exploreSelected === `sm|${s.uid}`;
         const fill = ednaColorMode === 'sampler' ? samplerColor(s.sampler, counts)
-            : ednaColorMode === 'campaign' ? campaignColor(s.project) : (GROUP_COLORS[s.group] || GROUP_COLORS['']);
+            : ednaColorMode === 'campaign' ? campaignColor(s.project)
+            : ednaColorMode === 'tnclass' ? nutrientFill(s, 'tn') : ednaColorMode === 'tpclass' ? nutrientFill(s, 'totp')   // nutrients.js
+            : (GROUP_COLORS[s.group] || GROUP_COLORS['']);
         // ring: compared location (its own colour) > selected location (yellow) > "my sample" (blue)
         const gring = groupRingColor(s);                  // member of a location group (groups.js)
         const ring = gring || (ci >= 0 ? EXPLORE_COLORS[ci] : chosen ? '#FFFEA7' : mine ? '#3E31D6' : '#ffffff');
@@ -1306,6 +1359,8 @@ function buildEdnaTooltip(s) {
     line('font-semibold', `Sample ${s.id}${s.area ? ' · ' + s.area : ''}`);
     line('', [camp.title, s.date].filter(Boolean).join(' · '));
     if (s.richness !== null) line('', `${s.richness} ${camp.group ? groupLabel(camp.group).toLowerCase() + ' ' : ''}taxa · ${s.readsTotal} reads`);
+    const nut = nutrientTooltipLine(s);                    // status classes (nutrients.js)
+    if (nut) line('', nut);
     if (isMine(s)) line('font-semibold', 'Your sample');
     const grp = groupOfPos(posKey(s));
     if (grp && hasPos(s)) line('font-semibold', gName(grp));
@@ -1349,7 +1404,8 @@ function renderEdnaStats(filtered, mixed) {
         statCard('TOC median', toc.med === null ? '–' : `${num(toc.med)} mg/L`, sub(toc)),
         statCard('Total P median', totp.med === null ? '–' : (censored * 2 > totp.n ? `<${loqText} µg/L` : `${num(totp.med)} µg/L`), `n=${totp.n}${censored ? ` · ${censored} below detection limit (counted as half)` : ''}`),
         statCard('Salinity median', sal.med === null ? '–' : `${num(sal.med)} ‰`, `n=${sal.n}`),
-        richCard
+        richCard,
+        ...nutrientStatCards(filtered)                         // status classes of Total N and Total P (nutrients.js)
     );
 
     // lab controls of the selected project(s): the contamination baseline
@@ -1442,6 +1498,7 @@ let exploreQuery = '';             // search in the list (location OR species na
 let exploreVariant = 'main';       // sequencing run shown for a single sample
 let speciesQuery = '';             // filter inside the species table
 let speciesSort = 'abundance';
+let speciesKind = 'all';            // species table filter: all | warm | cold | alien
 let compareFilter = 'all';         // 'all' | 'shared' | 'partial' | 'unique'
 let exploreUnits = new Map();
 let exploreExtra = new Map();      // a single sample opened from inside a multi-sample location (not part of the list)
@@ -1599,6 +1656,7 @@ function openExplorer(tab) {
     exploreOpen = true;
     show(document.getElementById('explorer'), true);
     show(document.getElementById('exploreOpenBtn'), false);
+    show(document.getElementById('drawAreaBtn'), false);
     if (tab) exploreTab = tab;
     explorerNote(defaultNote(), false);
     renderExplorer();
@@ -1608,6 +1666,7 @@ function closeExplorer() {
     exploreOpen = false;
     show(document.getElementById('explorer'), false);
     show(document.getElementById('exploreOpenBtn'), ednaSamples.length > 0);
+    show(document.getElementById('drawAreaBtn'), ednaSamples.length > 0);
 }
 
 function setExploreTab(tab) {
@@ -1676,6 +1735,8 @@ function setupExplorerListeners() {
     document.getElementById('exploreTabDetails').addEventListener('click', () => setExploreTab('details'));
     document.getElementById('exploreTabCompare').addEventListener('click', () => setExploreTab('compare'));
     document.getElementById('exploreTabGroups').addEventListener('click', () => setExploreTab('groups'));
+    document.getElementById('exploreTabNutrients').addEventListener('click', () => setExploreTab('nutrients'));
+    document.getElementById('openNutrientsBtn').addEventListener('click', () => openExplorer('nutrients'));
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && exploreOpen) closeExplorer(); });
 }
 
@@ -1683,6 +1744,7 @@ function setupExplorerListeners() {
 function renderExplorer() {
     const openBtn = document.getElementById('exploreOpenBtn');
     show(openBtn, !exploreOpen && ednaSamples.length > 0);
+    show(document.getElementById('drawAreaBtn'), !exploreOpen && ednaSamples.length > 0);
     if (!exploreOpen) return;
 
     const filtered = getFilteredEdna();
@@ -1700,7 +1762,8 @@ function renderExplorer() {
     });
     const nCmp = visibleCompare().length;
     const tabClass = on => 'px-3 py-1.5 text-sm font-medium rounded-t border-b-2 ' + (on ? 'border-primary text-white' : 'border-transparent text-slate-400 hover:text-slate-200');
-    const tD = document.getElementById('exploreTabDetails'), tC = document.getElementById('exploreTabCompare'), tG = document.getElementById('exploreTabGroups');
+    const tD = document.getElementById('exploreTabDetails'), tC = document.getElementById('exploreTabCompare'), tG = document.getElementById('exploreTabGroups'), tN = document.getElementById('exploreTabNutrients');
+    tN.className = tabClass(exploreTab === 'nutrients');
     tD.className = tabClass(exploreTab === 'details');
     tC.className = tabClass(exploreTab === 'compare');
     tG.className = tabClass(exploreTab === 'groups');
@@ -1711,7 +1774,9 @@ function renderExplorer() {
     show(document.getElementById('exploreDetails'), exploreTab === 'details');
     show(document.getElementById('exploreCompare'), exploreTab === 'compare');
     show(document.getElementById('exploreGroups'), exploreTab === 'groups');
-    if (exploreTab === 'details') renderExploreDetails(); else if (exploreTab === 'compare') renderExploreCompare(); else renderExploreGroups();
+    show(document.getElementById('exploreNutrients'), exploreTab === 'nutrients');
+    if (exploreTab === 'details') renderExploreDetails(); else if (exploreTab === 'compare') renderExploreCompare();
+    else if (exploreTab === 'groups') renderExploreGroups(); else renderExploreNutrients();
 }
 
 function unitMatches(u, q) {
@@ -1778,8 +1843,73 @@ function renderExploreList() {
 }
 
 // species name cell: Norwegian name (when known) with the scientific name below
+// small square photo in front of the species name; hover = photographer and licence, click = the photo's source
+function taxonPhoto(taxon) {
+    const p = taxonPhotos.get(taxon);
+    if (!p) return null;
+    const img = h('img', 'w-10 h-10 rounded object-cover bg-slate-700 block');
+    img.src = p.file; img.alt = ''; img.loading = 'lazy'; img.width = 40; img.height = 40;
+    const credit = `${t('Photo')}: ${p.photographer || t('unknown')} · ${p.license}${p.source ? ' · ' + p.source : ''}${p.note ? ' – ' + I18N.tr(p.note) : ''}`;
+    const wrap = h(p.sourceUrl ? 'a' : 'span', 'flex-shrink-0 block');
+    if (p.sourceUrl) { wrap.href = p.sourceUrl; wrap.target = '_blank'; wrap.rel = 'noopener'; }
+    wrap.title = credit;
+    wrap.setAttribute('aria-label', credit);
+    wrap.setAttribute('data-no-i18n', '');
+    img.addEventListener('error', () => wrap.remove());
+    wrap.appendChild(img);
+    return wrap;
+}
+
 function taxonCell(taxon) {
     const td = h('td', 'py-1 pr-2 align-top');
+    const photo = taxonPhoto(taxon);
+    if (photo) {                          // photo left, names right
+        const row = h('div', 'flex items-center gap-2');
+        const names = h('div', 'min-w-0');
+        row.append(photo, names);
+        td.appendChild(row);
+        fillTaxonNames(names, taxon);
+        return td;
+    }
+    if (taxonPhotos.size) {               // keep names in line with the rows that have a photo
+        const row = h('div', 'flex items-center gap-2');
+        const names = h('div', 'min-w-0');
+        row.append(h('span', 'flex-shrink-0 w-10'), names);
+        td.appendChild(row);
+        fillTaxonNames(names, taxon);
+        return td;
+    }
+    fillTaxonNames(td, taxon);
+    return td;
+}
+
+// the list's own status words are Norwegian: English for the English page
+const ALIEN_STATUS_EN = {
+    'selvstendig reproduserende': 'Reproduces on its own in Norway', 'dørstokkart': 'Door-knocker: not yet established in Norway',
+    'horisontskannet': 'Horizon-scanned: not yet found in Norway', 'regionalt fremmed': 'Regionally alien',
+    'økologisk effekt uten selvstendig reproduksjon innen 50 år': 'Ecological effect without reproduction within 50 years'
+};
+const alienStatusText = st => (window.I18N && I18N.lang === 'en' ? (ALIEN_STATUS_EN[(st || '').toLowerCase()] || st) : st);
+
+// small badge for species on Fremmedartslista 2023 (Norwegian alien species list)
+function alienBadge(taxon) {
+    const a = alienTaxa.get(taxon);
+    if (!a) return null;
+    const [color, riskName] = ALIEN_RISK[a.risk] || ['#64748B', ''];
+    const b = h(a.url ? 'a' : 'span', 'inline-block mt-0.5 px-1.5 py-px rounded text-[10px] font-semibold text-white no-underline');
+    b.style.background = color;
+    b.textContent = `${t(a.match === 'maybe' ? 'Maybe alien' : 'Alien species')} · ${a.risk}`;
+    b.title = t(a.match === 'maybe'
+        ? 'One of the possible species ({x}) is on the Norwegian alien species list 2023: {r} ({c}). The marker sequence cannot tell the species apart.'
+        : 'On the Norwegian alien species list 2023 (Fremmedartslista): {r} ({c}). {s}.', { x: a.listed, r: t(riskName), c: a.risk, s: alienStatusText(a.status) }) +
+        (a.url ? ' ' + t('Click for the assessment.') : '');
+    if (a.url) { b.href = a.url; b.target = '_blank'; b.rel = 'noopener'; }
+    b.setAttribute('data-no-i18n', '');
+    return b;
+}
+
+function fillTaxonNames(td, taxon) {
+    const badge = alienBadge(taxon);
     const n = taxonNames.get(taxon);
     const alts = taxonAlternatives(taxon);
     const sci = alts.join(' / ');
@@ -1787,14 +1917,39 @@ function taxonCell(taxon) {
         td.title = sci;
         td.appendChild(h('div', 'text-slate-100 italic', alts[0]));
         td.appendChild(h('div', 'text-[11px] text-slate-400', `or ${alts.length - 1} other species (same marker sequence) – hover for all`));
-    } else if (n && n.no) {
-        td.appendChild(h('div', 'text-slate-100', n.no.charAt(0).toUpperCase() + n.no.slice(1)));
+    } else if (commonName(taxon)) {
+        const name = h('div', 'text-slate-100', commonName(taxon));
+        name.setAttribute('data-no-i18n', '');
+        td.appendChild(name);
         td.appendChild(h('div', 'text-[11px] text-slate-400 italic', sci));
     } else {
         td.appendChild(h('div', 'text-slate-100 italic', sci));
     }
+    const therm = thermalTag(taxon);
+    if (badge || therm) {
+        const w = h('div', 'flex flex-wrap gap-1');
+        if (badge) w.appendChild(badge);
+        if (therm) w.appendChild(therm);
+        td.appendChild(w);
+    }
     return td;
 }
+
+// small tag for warm-water / cold-water species (median sea temperature where the species is recorded, OBIS)
+function thermalTag(taxon) {
+    const tr = taxonTraits.get(taxon);
+    if (!tr || (tr.group !== 'warm' && tr.group !== 'cold')) return null;
+    const warm = tr.group === 'warm';
+    const b = h('span', 'inline-block mt-0.5 px-1.5 py-px rounded text-[10px] font-semibold border ' +
+        (warm ? 'border-orange-400/70 text-orange-300' : 'border-sky-400/70 text-sky-300'), `${t(warm ? 'Warm-water' : 'Cold-water')} · ${tr.sst} °C`);
+    b.title = t('Typical sea temperature where this species is recorded worldwide: {m} °C (10–90 %: {a}–{b} °C, {n} records in OBIS).', { m: tr.sst, a: tr.p10, b: tr.p90, n: tr.n });
+    b.setAttribute('data-no-i18n', '');
+    return b;
+}
+
+const speciesKindOf = (taxon, kind) => kind === 'all' ? true
+    : kind === 'alien' ? alienTaxa.has(taxon)
+    : (taxonTraits.get(taxon) || {}).group === kind;
 
 function unitCards(u, st) {
     const cards = [];
@@ -1806,9 +1961,9 @@ function unitCards(u, st) {
         cards.push(
             statCard('Date', s.date || '–', s.dateQuality === 'year_assumed' ? 'year assumed in source data' : (s.volumeMl !== null ? `${s.volumeMl} mL filtered` : '')),
             statCard('Area', s.area || '–', s.group ? `nutrient group: ${s.group}` : ''),
-            statCard('Total N', flag('tn', s.tn, 'mg/L'), s.qc.has('tn') ? 'flagged: implausible value' : ''),
+            nutrientCard(statCard('Total N', flag('tn', s.tn, 'mg/L'), s.qc.has('tn') ? 'flagged: implausible value' : ''), s, 'tn'),
             statCard('TOC', flag('toc', s.toc, 'mg/L'), s.qc.has('toc') ? 'flagged: implausible value' : ''),
-            statCard('Total P', s.totpFlag ? `${s.totpFlag} µg/L` : flag('totp', s.totp, 'µg/L'), s.qc.has('totp') ? 'flagged: implausible value' : ''),
+            nutrientCard(statCard('Total P', s.totpFlag ? `${s.totpFlag} µg/L` : flag('totp', s.totp, 'µg/L'), s.qc.has('totp') ? 'flagged: implausible value' : ''), s, 'totp'),
             statCard('Salinity', s.salinity === null ? '–' : `${s.salinity} ‰`, s.cond === null ? '' : `${s.cond} mS/cm${s.qc.has('cond') ? ' ⚠ flagged' : ''}`),
             statCard(campaignOf(s.project).group ? `${groupLabel(campaignOf(s.project).group)} richness` : 'Richness', st.n ? `${st.richness} taxa` : '–',
                 s.readsTotal === null ? '' : `${s.readsTotal} reads${s.seqFlag ? ' · ' + s.seqFlag.replace('_', ' ') : ''}`),
@@ -1823,9 +1978,9 @@ function unitCards(u, st) {
             statCard('Period', u.dates.length ? `${u.dates[0]} →` : '–', u.dates.length ? u.dates[u.dates.length - 1] : ''),
             statCard('Species found', st.n ? `${st.richness} taxa` : '–', st.n ? 'all samples together' : ''),
             statCard('Nutrient groups', `${groups.high} / ${groups.normal} / ${groups.low}`, 'high / normal / low'),
-            statCard('Total N', med(c.tn, 'mg/L'), rng(c.tn)),
+            nutrientUnitCard(statCard('Total N', med(c.tn, 'mg/L'), rng(c.tn)), u.samples, 'tn'),
             statCard('TOC', med(c.toc, 'mg/L'), rng(c.toc)),
-            statCard('Total P', med(c.totp, 'µg/L'), rng(c.totp)),
+            nutrientUnitCard(statCard('Total P', med(c.totp, 'µg/L'), rng(c.totp)), u.samples, 'totp'),
             statCard('Salinity', med(c.salinity, '‰'), rng(c.salinity))
         );
     }
@@ -1920,6 +2075,21 @@ function renderExploreDetails() {
         }
     }
 
+    // alien species found here (Fremmedartslista 2023)
+    const aliens = rows.filter(r => alienTaxa.has(r.taxon));
+    if (aliens.length) {
+        const sure = aliens.filter(r => alienTaxa.get(r.taxon).match === 'alien'), maybe = aliens.length - sure.length;
+        const ab = h('div', 'mt-4 rounded-lg border border-red-500/40 bg-red-900/20 p-3 text-xs text-slate-200');
+        ab.appendChild(h('div', 'font-semibold text-red-300 mb-1', t('Alien species (Fremmedartslista 2023)')));
+        const line = h('div', 'flex flex-wrap gap-x-3 gap-y-1');
+        sure.sort((a, b) => 'SEHIPHLONKNR'.indexOf(alienTaxa.get(a.taxon).risk) - 'SEHIPHLONKNR'.indexOf(alienTaxa.get(b.taxon).risk))
+            .forEach(r => { const s = h('span', ''); s.append(document.createTextNode(taxonLabel(r.taxon) + ' '), alienBadge(r.taxon)); s.setAttribute('data-no-i18n', ''); line.appendChild(s); });
+        ab.appendChild(line);
+        if (maybe) ab.appendChild(h('div', 'text-slate-400 mt-1', t(maybe === 1 ? '+ {n} mixed hit that may be an alien species (see the badges in the table).' : '+ {n} mixed hits that may be alien species (see the badges in the table).', { n: maybe })));
+        if (!sure.length) line.remove();
+        box.appendChild(ab);
+    }
+
     // species table
     box.appendChild(h('h4', 'text-sm font-semibold uppercase tracking-wider text-uio-green mt-6 mb-2',
         `All species found (${rows.length})`));
@@ -1935,7 +2105,7 @@ function renderExploreDetails() {
         ['Species', 'Share of reads', 'Reads'].concat(nUse > 1 ? ['Found in'] : []).forEach((t, i) => hd.appendChild(h('th', 'text-left text-slate-400 font-medium pb-1 pr-2' + (i === 1 ? ' w-44' : ''), t)));
         tbl.appendChild(hd);
         const q = speciesQuery.trim().toLowerCase();
-        let list = rows.filter(r => !q || taxonLabel(r.taxon).toLowerCase().includes(q));
+        let list = rows.filter(r => (!q || taxonLabel(r.taxon).toLowerCase().includes(q)) && speciesKindOf(r.taxon, speciesKind));
         if (speciesSort === 'name') list = [...list].sort((a, b) => taxonLabel(a.taxon).localeCompare(taxonLabel(b.taxon), 'nb'));
         list.forEach(r => {
             const tr = h('tr', 'border-t border-slate-700/60');
@@ -1958,22 +2128,54 @@ function renderExploreDetails() {
     inp.addEventListener('input', () => { speciesQuery = inp.value; draw(); });
     sortSel.addEventListener('change', () => { speciesSort = sortSel.value; draw(); });
     tools.append(inp, sortSel, count);
+    // quick filters: warm-water / cold-water / alien species (only shown when the data for them exists)
+    const kinds = [['all', 'All'], ['warm', 'Warm-water'], ['cold', 'Cold-water'], ['alien', 'Alien species']]
+        .map(([k, label]) => [k, label, rows.filter(r => speciesKindOf(r.taxon, k)).length])
+        .filter(([k, , n]) => k === 'all' || n > 0 || speciesKind === k);
+    if (kinds.length > 1) {
+        const chips = h('div', 'flex flex-wrap items-center gap-1.5 mb-2');
+        chips.setAttribute('role', 'group');
+        chips.setAttribute('aria-label', t('Show species'));
+        const paint = () => chips.querySelectorAll('button').forEach(b => {
+            const on = b.dataset.kind === speciesKind;
+            b.className = 'text-[11px] font-semibold px-2.5 py-1 rounded-full border transition-colors ' +
+                (on ? 'bg-primary text-black border-primary' : 'bg-slate-800 text-slate-200 border-slate-600 hover:bg-slate-700');
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        kinds.forEach(([k, label, n]) => {
+            const b = h('button', '', `${t(label)} (${n})`);
+            b.type = 'button'; b.dataset.kind = k;
+            b.setAttribute('data-no-i18n', '');
+            b.addEventListener('click', () => { speciesKind = k; paint(); draw(); });
+            chips.appendChild(b);
+        });
+        paint();
+        box.appendChild(chips);
+    }
     box.append(tools, tbl);
     draw();
 
-    const named = rows.filter(r => taxonNames.get(r.taxon)).length;
+    const named = rows.filter(r => commonName(r.taxon)).length;
     const unchecked = rows.some(r => (taxonNames.get(r.taxon) || {}).status === 'unverified');
-    const names = taxonNames.size ? ' ' + t(unchecked ? 'Norwegian names: {a} of {b} (some not yet checked against Artsdatabanken).' : 'Norwegian names: {a} of {b}.', { a: named, b: rows.length }) : '';
+    const enMode = window.I18N && I18N.lang === 'en';
+    const nEn = rows.filter(r => (taxonNames.get(r.taxon) || {}).en).length;
+    const names = taxonNames.size ? ' ' + (enMode
+        ? t('Common names: {a} of {b} ({c} in English, the others in Norwegian).', { a: named, b: rows.length, c: nEn })
+        : t(unchecked ? 'Norwegian names: {a} of {b} (some not yet checked against Artsdatabanken).' : 'Norwegian names: {a} of {b}.', { a: rows.filter(r => (taxonNames.get(r.taxon) || {}).no).length, b: rows.length })) +
+        ' ' + t('Names from Artsdatabanken (Nortaxa), WoRMS and GBIF.') : '';
+    const thermal = taxonTraits.size ? ' ' + t('Warm-water / cold-water: typical sea temperature where the species is recorded worldwide (OBIS) – hover a tag for details.') : '';
     box.appendChild(h('p', 'text-[11px] text-slate-500 mt-3',
         (nUse > 1 ? t('Share of reads = average over the samples of each sample\'s own shares (every sample counts equally); "Found in" = number of samples where the species was detected.') + ' '
                   : t('Share of reads = reads of the species divided by all identified reads of the sample.') + ' ') +
         (st.lowLeft ? t(st.lowLeft === 1 ? '{n} sample with fewer than {m} reads is left out of this table.' : '{n} samples with fewer than {m} reads are left out of this table.', { n: st.lowLeft, m: LOW_READS }) + ' ' : '') +
-        t('Reads are not corrected for sequencing depth, and eDNA shows presence, not numbers of animals.') + names));
+        t('Reads are not corrected for sequencing depth, and eDNA shows presence, not numbers of animals.') + names + thermal));
 }
 
+const alienCsv = taxon => { const a = alienTaxa.get(taxon); return a ? `${a.match === 'maybe' ? 'maybe: ' : ''}${a.risk}` : ''; };
+
 function speciesCsvRows(u, st) {
-    const out = [['scientific_name', 'norwegian_name', 'share_of_reads_percent', 'reads', 'found_in_samples', 'of_samples']];
-    st.rows.forEach(r => out.push([taxonSci(r.taxon), (taxonNames.get(r.taxon) || {}).no || '', (r.prop * 100).toFixed(2), r.reads, r.present, st.n]));
+    const out = [['scientific_name', 'norwegian_name', 'english_name', 'alien_species_list_2023', 'share_of_reads_percent', 'reads', 'found_in_samples', 'of_samples']];
+    st.rows.forEach(r => out.push([taxonSci(r.taxon), (taxonNames.get(r.taxon) || {}).no || '', (taxonNames.get(r.taxon) || {}).en || '', alienCsv(r.taxon), (r.prop * 100).toFixed(2), r.reads, r.present, st.n]));
     return out;
 }
 
@@ -2138,12 +2340,12 @@ function renderExploreCompare() {
 }
 
 function comparisonCsvRows(units, rowsM) {
-    const head = ['scientific_name', 'norwegian_name'];
+    const head = ['scientific_name', 'norwegian_name', 'english_name'];
     units.forEach(u => { head.push(`share_percent: ${unitLabel(u)}`, `found_in: ${unitLabel(u)}`); });
     head.push('found_at_n_locations');
     const out = [head];
     [...rowsM].sort((a, b) => b.maxProp - a.maxProp).forEach(r => {
-        const row = [taxonSci(r.taxon), (taxonNames.get(r.taxon) || {}).no || ''];
+        const row = [taxonSci(r.taxon), (taxonNames.get(r.taxon) || {}).no || '', (taxonNames.get(r.taxon) || {}).en || ''];
         r.cells.forEach((c, i) => row.push(c ? (c.prop * 100).toFixed(2) : '', c ? `${c.present} of ${unitStats(units[i]).n}` : ''));
         row.push(r.inCount);
         out.push(row);

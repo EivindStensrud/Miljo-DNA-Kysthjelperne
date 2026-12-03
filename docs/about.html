@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Om siden / About – Kysthjelperne</title>
+<meta name="description" content="Slik bruker du Kysthjelperne-kartet: formål, funksjoner, eksempler og ordliste. How to use the Kysthjelperne map: purpose, features, examples and glossary.">
+<style>
+:root{--bg:#0f172a;--panel:#0e2a3e;--card:#13324a;--line:#29506b;--text:#e2e8f0;--muted:#94a3b8;--green:#2EC483;--blue:#86A4F7;--orange:#FEA11B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--blue)} a:hover{text-decoration:none}
+header{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+.bar{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar .back{color:#fff;font-weight:600;text-decoration:none;background:var(--green);color:#04130c;padding:6px 12px;border-radius:6px;font-size:14px}
+.bar h1{font-size:17px;margin:0;flex:1;min-width:180px}
+.lang{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.lang button{background:transparent;color:var(--text);border:0;padding:5px 11px;font-weight:600;cursor:pointer;font-size:13px}
+.lang button[aria-pressed=true]{background:var(--green);color:#04130c}
+main{max-width:980px;margin:0 auto;padding:24px 16px 80px}
+.lead{font-size:18px;color:#cbd5e1}
+h2{scroll-margin-top:70px;font-size:22px;margin:44px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:24px 0 6px;color:#fff}
+p,li{color:#d6dee8}
+.muted{color:var(--muted);font-size:14px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:22px 0}
+nav.toc ol{margin:6px 0;padding-left:22px;columns:2;column-gap:28px}
+nav.toc li{break-inside:avoid;font-size:15px}
+.example{background:rgba(46,196,131,.08);border:1px solid rgba(46,196,131,.45);border-left:4px solid var(--green);border-radius:8px;padding:12px 16px;margin:16px 0}
+.example b.t{display:block;color:var(--green);margin-bottom:4px}
+.example ol{margin:6px 0;padding-left:22px}
+.note{background:rgba(254,161,27,.08);border:1px solid rgba(254,161,27,.45);border-left:4px solid var(--orange);border-radius:8px;padding:10px 16px;margin:16px 0}
+.ui{display:inline-block;background:#1e293b;border:1px solid #475569;border-radius:5px;padding:0 7px;font-size:14px;font-weight:600;color:#fff;white-space:nowrap}
+.mock{background:#1e293b;border:1px solid #334155;border-radius:8px;padding:12px;margin:12px 0;font-size:13px;overflow-x:auto}
+.row{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid #334155}
+.row:first-child{border-top:0}
+.ph{width:40px;height:40px;border-radius:5px;flex-shrink:0;background:linear-gradient(135deg,#3b6e8f,#1d4058)}
+.sci{font-style:italic;color:var(--muted);font-size:12px}
+.badge{display:inline-block;padding:0 6px;border-radius:4px;font-size:11px;font-weight:700;color:#fff;margin-right:4px}
+.tag{display:inline-block;padding:0 6px;border-radius:4px;font-size:11px;font-weight:700;border:1px solid}
+.chip{display:inline-block;padding:2px 10px;border-radius:999px;border:1px solid #475569;font-size:12px;font-weight:600;margin:2px 4px 2px 0;background:#0f172a}
+.chip.on{background:var(--green);border-color:var(--green);color:#04130c}
+.classes{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}
+.classes span{padding:2px 9px;border-radius:4px;font-size:12px;font-weight:700;color:#0b1220}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+dl.gloss{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:0;margin:10px 0}
+dl.gloss dt{font-weight:700;color:#fff;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
+dl.gloss dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line);color:#d6dee8}
+dl.gloss dd i{color:var(--muted)}
+footer{max-width:980px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+html:not([data-lang=en]) [data-l=en], html[data-lang=en] [data-l=no]{display:none!important}
+@media (max-width:640px){nav.toc ol{columns:1} dl.gloss{grid-template-columns:1fr} dl.gloss dt{border-bottom:0;padding-bottom:0} .lead{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="back" href="./"><span data-l="no">← Til kartet</span><span data-l="en">← Back to the map</span></a>
+    <h1><span data-l="no">Om Kysthjelperne-kartet</span><span data-l="en">About the Kysthjelperne map</span></h1>
+    <div class="lang" role="group" aria-label="Språk / Language">
+      <button type="button" data-set="no" lang="nb">NO</button>
+      <button type="button" data-set="en" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============================== 1 PURPOSE ============================== -->
+<p class="lead" data-l="no">Kysthjelperne er et folkeforskningsprosjekt der frivillige tar vannprøver langs kysten. Universitetet i Oslo analyserer prøvene for <b>miljø-DNA (eDNA)</b> – spor av arter som lever i vannet – og for <b>vannkjemi</b> som nitrogen, fosfor og saltholdighet. Dette kartet viser resultatene, slik at alle kan se hva som er funnet, hvor og når.</p>
+<p class="lead" data-l="en">Kysthjelperne is a citizen science project in which volunteers take water samples along the coast. The University of Oslo analyses the samples for <b>environmental DNA (eDNA)</b> – traces of the species living in the water – and for <b>water chemistry</b> such as nitrogen, phosphorus and salinity. This map shows the results, so that everyone can see what was found, where and when.</p>
+
+<nav class="toc" aria-label="Innhold / Contents">
+  <b data-l="no">Innhold</b><b data-l="en">Contents</b>
+  <ol>
+    <li><a href="#purpose"><span data-l="no">Formålet med siden</span><span data-l="en">Purpose of the site</span></a></li>
+    <li><a href="#start"><span data-l="no">Kom i gang på ett minutt</span><span data-l="en">Get started in one minute</span></a></li>
+    <li><a href="#map"><span data-l="no">Kartet og filtrene</span><span data-l="en">The map and the filters</span></a></li>
+    <li><a href="#explore"><span data-l="no">Utforsk steder</span><span data-l="en">Explore locations</span></a></li>
+    <li><a href="#species"><span data-l="no">Artslisten</span><span data-l="en">The species list</span></a></li>
+    <li><a href="#compare"><span data-l="no">Sammenligne og grupper</span><span data-l="en">Compare and groups</span></a></li>
+    <li><a href="#nutrients"><span data-l="no">Næringsstoffer</span><span data-l="en">Nutrients</span></a></li>
+    <li><a href="#mine"><span data-l="no">Mine prøver</span><span data-l="en">My samples</span></a></li>
+    <li><a href="#download"><span data-l="no">Last ned og del</span><span data-l="en">Download and share</span></a></li>
+    <li><a href="#read"><span data-l="no">Slik leser du resultatene</span><span data-l="en">How to read the results</span></a></li>
+    <li><a href="#privacy"><span data-l="no">Personvern</span><span data-l="en">Privacy</span></a></li>
+    <li><a href="#glossary"><span data-l="no">Ordliste</span><span data-l="en">Glossary</span></a></li>
+    <li><a href="#sources"><span data-l="no">Kilder og kontakt</span><span data-l="en">Sources and contact</span></a></li>
+  </ol>
+</nav>
+
+<h2 id="purpose"><span data-l="no">1. Formålet med siden</span><span data-l="en">1. Purpose of the site</span></h2>
+<div data-l="no">
+  <p>Siden har tre oppgaver:</p>
+  <ul>
+    <li><b>Gi resultatene tilbake til de frivillige.</b> Alle som har tatt prøver kan se hva som ble funnet – også i sine egne prøver (se <a href="#mine">Mine prøver</a>).</li>
+    <li><b>Gjøre dataene åpne og nyttige.</b> Forskere, forvaltning, skoler og andre interesserte kan utforske artsfunn og vannkvalitet, sammenligne steder og laste ned data.</li>
+    <li><b>Vise tilstanden i fjorden over tid.</b> For eksempel hvor næringsnivåene er høye, hvor fremmede arter dukker opp, og om det finnes flere varmtvannsarter enn før.</li>
+  </ul>
+  <p>Prosjektet er et samarbeid mellom Universitetet i Oslo og Oslofjordens Friluftsråd, med støtte fra Sparebankstiftelsen DNB og Miljødirektoratet.</p>
+</div>
+<div data-l="en">
+  <p>The site has three jobs:</p>
+  <ul>
+    <li><b>Give the results back to the volunteers.</b> Everyone who took samples can see what was found – also in their own samples (see <a href="#mine">My samples</a>).</li>
+    <li><b>Make the data open and useful.</b> Researchers, authorities, schools and anyone interested can explore species records and water quality, compare places and download data.</li>
+    <li><b>Show the state of the fjord over time.</b> For example where nutrient levels are high, where alien species turn up, and whether there are more warm-water species than before.</li>
+  </ul>
+  <p>The project is a collaboration between the University of Oslo and Oslofjordens Friluftsråd, supported by Sparebankstiftelsen DNB and Miljødirektoratet (the Norwegian Environment Agency).</p>
+</div>
+
+<!-- ============================== 2 START ============================== -->
+<h2 id="start"><span data-l="no">2. Kom i gang på ett minutt</span><span data-l="en">2. Get started in one minute</span></h2>
+<div class="example" data-l="no">
+  <b class="t">Eksempel: Hvilke arter ble funnet nær meg?</b>
+  <ol>
+    <li>Velg en kampanje i menyen <span class="ui">eDNA-kampanje</span> til venstre (eller la stå på «Alle kampanjer»).</li>
+    <li>Zoom inn på kartet og <b>klikk et punkt</b>. Et panel åpner seg med alle artene som ble funnet der.</li>
+    <li>Skriv for eksempel <i>torsk</i> i feltet <span class="ui">Filtrer arter…</span> for å se om torsk er funnet på stedet.</li>
+  </ol>
+</div>
+<div class="example" data-l="en">
+  <b class="t">Example: Which species were found near me?</b>
+  <ol>
+    <li>Pick a campaign in the menu <span class="ui">eDNA campaign</span> on the left (or keep "All campaigns").</li>
+    <li>Zoom in on the map and <b>click a point</b>. A panel opens with every species found there.</li>
+    <li>Type for example <i>cod</i> or <i>torsk</i> in the box <span class="ui">Filter species…</span> to see whether cod was found at that place.</li>
+  </ol>
+</div>
+<p data-l="no">Språket bytter du med <span class="ui">NO</span> / <span class="ui">EN</span> øverst til venstre. Valget huskes i nettleseren.</p>
+<p data-l="en">Switch language with <span class="ui">NO</span> / <span class="ui">EN</span> at the top left. The choice is remembered in your browser.</p>
+
+<!-- ============================== 3 MAP ============================== -->
+<h2 id="map"><span data-l="no">3. Kartet og filtrene</span><span data-l="en">3. The map and the filters</span></h2>
+<div data-l="no">
+  <p>Hvert punkt på kartet er et <b>prøvested</b>. Punktene kan fargelegges etter ulike egenskaper (velges under <span class="ui">Visning</span>):</p>
+  <ul>
+    <li><b>Næringsgruppe</b> – høyt, normalt eller lavt næringsnivå, slik det er angitt i vannkjemidataene for kampanjen.</li>
+    <li><b>Total-N-klasse / Total-P-klasse</b> – tilstandsklasse fra <i>svært god</i> (blå) til <i>svært dårlig</i> (rød), se <a href="#nutrients">Næringsstoffer</a>.</li>
+    <li><b>Kampanje</b> – én farge per prøvekampanje (for eksempel 2022 og 2025).</li>
+  </ul>
+  <p>Hold musepekeren over et punkt for et kort sammendrag. Filtrene til venstre virker på alt du ser:</p>
+  <ul>
+    <li><b>Datoer</b> – vis bare prøver fra en periode.</li>
+    <li><b>Søk</b> – et stedsnavn, et prøvenummer eller en art.</li>
+    <li><b>eDNA-kampanje</b> – én kampanje, eller alle.</li>
+  </ul>
+  <p>Seksjonen <b>Prøvetakingslogg</b> (sammenfoldet nederst) viser når og hvor de frivillige har tatt prøver, også prøver som ikke er DNA-analysert. <b>Negative kontroller</b> (blindprøver, se ordlisten) holdes utenfor all statistikk og vises bare når du ber om det.</p>
+</div>
+<div data-l="en">
+  <p>Every point on the map is a <b>sampling location</b>. The points can be coloured by different properties (chosen under <span class="ui">View</span>):</p>
+  <ul>
+    <li><b>Nutrient group</b> – high, normal or low nutrient level, as given in the water chemistry data of the campaign.</li>
+    <li><b>Total N class / Total P class</b> – status class from <i>very good</i> (blue) to <i>very poor</i> (red), see <a href="#nutrients">Nutrients</a>.</li>
+    <li><b>Campaign</b> – one colour per sampling campaign (for example 2022 and 2025).</li>
+  </ul>
+  <p>Hover over a point for a short summary. The filters on the left apply to everything you see:</p>
+  <ul>
+    <li><b>Dates</b> – only show samples from a period.</li>
+    <li><b>Search</b> – a place name, a sample number or a species.</li>
+    <li><b>eDNA campaign</b> – one campaign, or all.</li>
+  </ul>
+  <p>The section <b>Volunteer sampling log</b> (folded at the bottom) shows when and where the volunteers took samples, including samples that were not DNA-analysed. <b>Negative controls</b> (blanks, see the glossary) are kept out of all statistics and are only shown when you ask for them.</p>
+</div>
+
+<!-- ============================== 4 EXPLORE ============================== -->
+<h2 id="explore"><span data-l="no">4. Utforsk steder</span><span data-l="en">4. Explore locations</span></h2>
+<div data-l="no">
+  <p>Knappen <span class="ui">Utforsk steder</span> (eller et klikk på kartet) åpner et panel til venstre over kartet. Det har fire faner:</p>
+  <table>
+    <tr><th>Fane</th><th>Hva den viser</th></tr>
+    <tr><td><b>Stedsdetaljer</b></td><td>Ett sted eller én prøve: dato, vannkjemi, antall arter, fremmede arter og hele artslisten.</td></tr>
+    <tr><td><b>Sammenlign</b></td><td>Opptil seks steder eller grupper side om side.</td></tr>
+    <tr><td><b>Grupper</b></td><td>Dine egne grupper av steder (se <a href="#compare">Sammenligne og grupper</a>).</td></tr>
+    <tr><td><b>Næringsstoffer</b></td><td>Tilstandsklasser for nitrogen og fosfor, sammenlignet mellom år, måneder og områder.</td></tr>
+  </table>
+  <h3>Tilpass panelet</h3>
+  <ul>
+    <li><b>Dra i kanten</b> på høyre side av panelet for å gjøre det smalere eller bredere – da får du mer av kartet fritt til å panorere og zoome. Dobbeltklikk på kanten tilbakestiller.</li>
+    <li>Når panelet er smalt, skjules stedslisten. <span class="ui">Vis liste</span> / <span class="ui">Skjul liste</span> styrer den selv.</li>
+    <li>Øverst velger du om listen skal vise <span class="ui">Prøvepunkter</span> eller hele <span class="ui">Områder</span> (alle prøver i et område slått sammen).</li>
+    <li><kbd>Esc</kbd> lukker panelet.</li>
+  </ul>
+</div>
+<div data-l="en">
+  <p>The button <span class="ui">Explore locations</span> (or a click on the map) opens a panel on the left, over the map. It has four tabs:</p>
+  <table>
+    <tr><th>Tab</th><th>What it shows</th></tr>
+    <tr><td><b>Location details</b></td><td>One location or one sample: date, water chemistry, number of species, alien species and the full species list.</td></tr>
+    <tr><td><b>Compare</b></td><td>Up to six locations or groups side by side.</td></tr>
+    <tr><td><b>Groups</b></td><td>Your own groups of locations (see <a href="#compare">Compare and groups</a>).</td></tr>
+    <tr><td><b>Nutrients</b></td><td>Status classes for nitrogen and phosphorus, compared between years, months and areas.</td></tr>
+  </table>
+  <h3>Adjust the panel</h3>
+  <ul>
+    <li><b>Drag the right edge</b> of the panel to make it narrower or wider – a narrow panel leaves more of the map free to pan and zoom. Double-click the edge to reset.</li>
+    <li>When the panel is narrow, the location list hides. <span class="ui">Show list</span> / <span class="ui">Hide list</span> controls it yourself.</li>
+    <li>At the top you choose whether the list shows <span class="ui">Sampling points</span> or whole <span class="ui">Areas</span> (all samples of an area pooled).</li>
+    <li><kbd>Esc</kbd> closes the panel.</li>
+  </ul>
+</div>
+
+<!-- ============================== 5 SPECIES ============================== -->
+<h2 id="species"><span data-l="no">5. Artslisten</span><span data-l="en">5. The species list</span></h2>
+<p data-l="no">For hvert sted vises alle artene som ble funnet. Hver rad ser omtrent slik ut:</p>
+<p data-l="en">For every location the list shows all species found. Each row looks roughly like this:</p>
+<div class="mock" aria-hidden="true">
+  <div class="row"><span class="ph"></span><div><div><span data-l="no">Amerikansk lobemanet</span><span data-l="en">Warty comb jelly</span></div><div class="sci">Mnemiopsis leidyi</div>
+    <span class="badge" style="background:#B91C1C"><span data-l="no">Fremmed art · SE</span><span data-l="en">Alien species · SE</span></span><span class="tag" style="border-color:#fb923c;color:#fdba74"><span data-l="no">Varmtvannsart · 15.1 °C</span><span data-l="en">Warm-water · 15.1 °C</span></span></div></div>
+  <div class="row"><span class="ph"></span><div><div><span data-l="no">Torsk</span><span data-l="en">Atlantic cod</span></div><div class="sci">Gadus morhua</div></div></div>
+  <div class="row"><span class="ph" style="background:none"></span><div><div style="font-style:italic">Acartia hudsonica</div><div class="sci" style="font-style:normal"><span data-l="no">eller 1 annen art (samme markørsekvens)</span><span data-l="en">or 1 other species (same marker sequence)</span></div>
+    <span class="badge" style="background:#65A30D"><span data-l="no">Kanskje fremmed · LO</span><span data-l="en">Maybe alien · LO</span></span></div></div>
+</div>
+<div data-l="no">
+  <ul>
+    <li><b>Bilde</b> – et lite bilde av arten. Hold pekeren over for fotograf og lisens, klikk for kilden. Alle fotografer står på siden <a href="photo_credits.html">Artsbilder: fotografer og lisenser</a>.</li>
+    <li><b>Navn</b> – norsk navn (på engelsk side: engelsk navn) og det vitenskapelige navnet under. Arter uten norsk navn vises med bare det vitenskapelige navnet.</li>
+    <li><b>Fremmed art</b> – arten står på Fremmedartslista 2023. Bokstavene er risikokategorien (SE, HI, PH, LO, NK). Klikk merket for Artsdatabankens vurdering. <i>Kanskje fremmed</i> betyr at én av flere mulige arter står på lista.</li>
+    <li><b>Varmtvannsart / Kaldtvannsart</b> – den typiske sjøtemperaturen der arten er registrert i verden (se ordlisten: <i>artstemperaturindeks</i>).</li>
+    <li><b>Andel av reads</b> – hvor stor del av DNA-sekvensene i prøven som kom fra arten. <b>Funnet i</b> – i hvor mange av prøvene på stedet arten ble påvist.</li>
+  </ul>
+  <p>Over listen kan du filtrere med knappene <span class="chip on">Alle (25)</span><span class="chip">Varmtvannsart (2)</span><span class="chip">Kaldtvannsart (1)</span><span class="chip">Fremmed art (1)</span>, søke etter navn, og sortere etter andel eller navn.</p>
+</div>
+<div data-l="en">
+  <ul>
+    <li><b>Photo</b> – a small photo of the species. Hover for photographer and licence, click for the source. All photographers are listed on the page <a href="photo_credits.html">Species photos: photographers and licences</a>.</li>
+    <li><b>Name</b> – English name (on the Norwegian page: Norwegian name) with the scientific name below. Species without a common name show only the scientific name.</li>
+    <li><b>Alien species</b> – the species is on the Norwegian alien species list 2023 (Fremmedartslista). The letters are the risk category (SE, HI, PH, LO, NK). Click the badge for Artsdatabanken's assessment. <i>Maybe alien</i> means that one of several possible species is on the list.</li>
+    <li><b>Warm-water / Cold-water</b> – the typical sea temperature where the species is recorded worldwide (see the glossary: <i>species temperature index</i>).</li>
+    <li><b>Share of reads</b> – how large a part of the DNA sequences in the sample came from the species. <b>Found in</b> – in how many of the location's samples the species was detected.</li>
+  </ul>
+  <p>Above the list you can filter with the buttons <span class="chip on">All (25)</span><span class="chip">Warm-water (2)</span><span class="chip">Cold-water (1)</span><span class="chip">Alien species (1)</span>, search by name, and sort by share or name.</p>
+</div>
+<div class="example" data-l="no">
+  <b class="t">Eksempel: Finnes det fremmede arter i et område?</b>
+  <ol>
+    <li>Åpne <span class="ui">Utforsk steder</span> og velg <span class="ui">Områder</span> øverst.</li>
+    <li>Klikk området i listen. Øverst i detaljene står en rød boks <i>Fremmede arter (Fremmedartslista 2023)</i> hvis noen er funnet.</li>
+    <li>Trykk <span class="chip">Fremmed art</span> over artslisten for å se bare disse, og klikk merket for å lese risikovurderingen.</li>
+  </ol>
+</div>
+<div class="example" data-l="en">
+  <b class="t">Example: Are there alien species in an area?</b>
+  <ol>
+    <li>Open <span class="ui">Explore locations</span> and choose <span class="ui">Areas</span> at the top.</li>
+    <li>Click the area in the list. If any were found, a red box <i>Alien species (Fremmedartslista 2023)</i> is shown at the top of the details.</li>
+    <li>Press <span class="chip">Alien species</span> above the species list to see only these, and click a badge to read the risk assessment.</li>
+  </ol>
+</div>
+
+<!-- ============================== 6 COMPARE ============================== -->
+<h2 id="compare"><span data-l="no">6. Sammenligne og grupper</span><span data-l="en">6. Compare and groups</span></h2>
+<div data-l="no">
+  <h3>Sammenligne steder</h3>
+  <p><b>Shift + klikk</b> punkter på kartet, eller huk av steder i listen og trykk <span class="ui">Legg til i sammenligning</span>. Fanen <b>Sammenlign</b> viser antall arter, felles arter og arter som bare finnes ett sted, vannkjemi og de vanligste artene.</p>
+  <h3>Lage grupper av steder</h3>
+  <p>En gruppe er flere steder som slås sammen og behandles som én enhet – for eksempel «indre fjord» mot «ytre fjord».</p>
+  <ul>
+    <li><b>Høyreklikk</b> et punkt for å legge det til i (eller fjerne det fra) den aktive gruppen.</li>
+    <li><span class="ui">Tegn område</span> (på kartet eller i fanen Grupper): klikk hjørnene i et omriss, dobbeltklikk for å avslutte. Alle punkter innenfor kommer med i gruppen.</li>
+    <li>Fanen <b>Grupper</b> viser <i>artsfordeling</i>: hvor mange arter som ble funnet på 1, 2, 3 … steder og i 1, 2, 3 … prøver.</li>
+    <li>Gruppene huskes i nettleseren, og <span class="ui">Kopier delingslenke</span> lager en lenke som viser de samme gruppene for andre.</li>
+  </ul>
+</div>
+<div data-l="en">
+  <h3>Compare locations</h3>
+  <p><b>Shift + click</b> points on the map, or tick locations in the list and press <span class="ui">Add to comparison</span>. The <b>Compare</b> tab shows the number of species, shared species and species found at only one place, water chemistry and the most common species.</p>
+  <h3>Make groups of locations</h3>
+  <p>A group is several locations pooled and treated as one unit – for example "inner fjord" against "outer fjord".</p>
+  <ul>
+    <li><b>Right-click</b> a point to add it to (or remove it from) the active group.</li>
+    <li><span class="ui">Draw area</span> (on the map or in the Groups tab): click the corners of an outline, double-click to finish. Every point inside joins the group.</li>
+    <li>The <b>Groups</b> tab shows the <i>species distribution</i>: how many species were found at 1, 2, 3 … locations and in 1, 2, 3 … samples.</li>
+    <li>Groups are remembered in your browser, and <span class="ui">Copy share link</span> makes a link that shows the same groups to others.</li>
+  </ul>
+</div>
+<div class="example" data-l="no">
+  <b class="t">Eksempel: Er det flere arter i indre enn i ytre Oslofjord?</b>
+  <ol>
+    <li>Velg én kampanje (så artslistene er sammenlignbare).</li>
+    <li>Trykk <span class="ui">Tegn område</span> og tegn et omriss rundt indre fjord. Gruppe A lages automatisk.</li>
+    <li>I fanen Grupper: trykk <span class="ui">+ Ny gruppe</span> og tegn et omriss rundt ytre fjord (gruppe B). Gi gjerne gruppene navn.</li>
+    <li>Trykk <span class="ui">Sammenlign gruppene</span>. Husk at flere prøver gir flere arter – sammenlign helst grupper med omtrent like mange prøver.</li>
+  </ol>
+</div>
+<div class="example" data-l="en">
+  <b class="t">Example: Are there more species in the inner than in the outer Oslofjord?</b>
+  <ol>
+    <li>Choose one campaign (so the species lists are comparable).</li>
+    <li>Press <span class="ui">Draw area</span> and draw an outline around the inner fjord. Group A is created automatically.</li>
+    <li>In the Groups tab: press <span class="ui">+ New group</span> and draw an outline around the outer fjord (group B). Give the groups names if you like.</li>
+    <li>Press <span class="ui">Compare the groups</span>. Remember that more samples give more species – preferably compare groups with about the same number of samples.</li>
+  </ol>
+</div>
+
+<!-- ============================== 7 NUTRIENTS ============================== -->
+<h2 id="nutrients"><span data-l="no">7. Næringsstoffer</span><span data-l="en">7. Nutrients</span></h2>
+<div data-l="no">
+  <p>Total nitrogen (Total-N) og total fosfor (Total-P) i hver prøve plasseres i en <b>tilstandsklasse</b> etter de norske grensene for kystvann (Veileder 02:2018, tabellen for saltholdighet 18 og høyere):</p>
+  <div class="classes"><span style="background:#4A90D9">Svært god</span><span style="background:#2EC483">God</span><span style="background:#F5D547">Moderat</span><span style="background:#FEA11B">Dårlig</span><span style="background:#E5484D">Svært dårlig</span></div>
+  <p>Sommergrenser brukes for juni–august og vintergrenser for desember–februar. Månedene imellom har ingen offisielle grenser; der brukes grenser som går gradvis fra vinter til sommer, og klassene er bare veiledende (merket med *).</p>
+  <p>Fanen <b>Næringsstoffer</b> viser fordelingen av klasser per år, sesong, måned, område eller egen gruppe, en tabell over områder og tid, og alle målinger gjennom året og over tid. Den hvite linjen er <i>månedsmedianen</i>, som viser trenden uten å bli dratt av enkeltprøver.</p>
+</div>
+<div data-l="en">
+  <p>Total nitrogen (Total N) and total phosphorus (Total P) of every sample are placed in a <b>status class</b> by the Norwegian limits for coastal water (Veileder 02:2018, the table for salinity 18 and above):</p>
+  <div class="classes"><span style="background:#4A90D9">Very good</span><span style="background:#2EC483">Good</span><span style="background:#F5D547">Moderate</span><span style="background:#FEA11B">Poor</span><span style="background:#E5484D">Very poor</span></div>
+  <p>Summer limits are used for June–August and winter limits for December–February. The months in between have no official limits; there the limits shift gradually from winter to summer, and the classes are only indicative (marked *).</p>
+  <p>The <b>Nutrients</b> tab shows the spread of classes per year, season, month, area or own group, a table of areas against time, and all measurements through the year and over time. The white line is the <i>monthly median</i>, which shows the trend without being pulled by single samples.</p>
+</div>
+<div class="note" data-l="no"><b>Viktig:</b> Den offisielle metoden klassifiserer <i>gjennomsnittet</i> for en vannforekomst over en sesong. Her klassifiseres hver enkelt prøve, så klassene er en indikasjon – ikke en offisiell tilstandsvurdering.</div>
+<div class="note" data-l="en"><b>Important:</b> The official method classifies the <i>average</i> of a water body over a season. Here every single sample is classified, so the classes are an indication – not an official status assessment.</div>
+<div class="example" data-l="no">
+  <b class="t">Eksempel: Var nitrogennivået høyere i 2025 enn i 2024?</b>
+  <ol>
+    <li>Åpne fanen <b>Næringsstoffer</b> (eller knappen <span class="ui">Sammenlign næringsstoffer</span> i sidepanelet).</li>
+    <li>Velg <span class="ui">Total-N</span> og sammenlign etter <span class="ui">Sesonger</span> – sammenlign samme sesong i ulike år, ikke vinter mot sommer.</li>
+    <li>Se på kolonnen <i>God eller bedre</i> og på den hvite linjen i figuren <i>Over tid</i>.</li>
+  </ol>
+</div>
+<div class="example" data-l="en">
+  <b class="t">Example: Was nitrogen higher in 2025 than in 2024?</b>
+  <ol>
+    <li>Open the <b>Nutrients</b> tab (or the button <span class="ui">Compare nutrients</span> in the sidebar).</li>
+    <li>Choose <span class="ui">Total N</span> and compare by <span class="ui">Seasons</span> – compare the same season in different years, not winter against summer.</li>
+    <li>Look at the column <i>Good or better</i> and at the white line in the figure <i>Over time</i>.</li>
+  </ol>
+</div>
+
+<!-- ============================== 8 MINE ============================== -->
+<h2 id="mine"><span data-l="no">8. Mine prøver</span><span data-l="en">8. My samples</span></h2>
+<p data-l="no">Frivillige som har fått en <b>personlig nøkkel</b> (for eksempel <code>K7QM-X2PD-9WTA</code>) kan skrive den inn under <span class="ui">Mine prøver</span> og trykke <span class="ui">Vis mine prøver</span>. Da markeres egne prøver på kartet. Nøkkelen sjekkes bare i din egen nettleser – den sendes ingen steder og lagres ikke.</p>
+<p data-l="en">Volunteers who have received a <b>personal key</b> (for example <code>K7QM-X2PD-9WTA</code>) can type it under <span class="ui">My samples</span> and press <span class="ui">Show my samples</span>. Their own samples are then highlighted on the map. The key is checked only in your own browser – it is not sent anywhere and not stored.</p>
+
+<!-- ============================== 9 DOWNLOAD ============================== -->
+<h2 id="download"><span data-l="no">9. Last ned og del</span><span data-l="en">9. Download and share</span></h2>
+<div data-l="no"><ul>
+  <li><span class="ui">Last ned arter (CSV)</span> i stedsdetaljene: artslisten for stedet, med norske og engelske navn og status på Fremmedartslista.</li>
+  <li>Fanen <b>Grupper</b>: velg <i>Artstabeller</i>, <i>Næringsdata</i> eller <i>Alt</i>. Flere filer kommer som én ZIP-fil med en README.</li>
+  <li>Fanen <b>Næringsstoffer</b>: alle næringsmålinger med klasser og grensene som ble brukt.</li>
+  <li>CSV-filene bruker semikolon og åpnes direkte i Excel.</li>
+</ul></div>
+<div data-l="en"><ul>
+  <li><span class="ui">Download species (CSV)</span> in the location details: the species list of the location, with Norwegian and English names and alien-list status.</li>
+  <li>The <b>Groups</b> tab: choose <i>Species tables</i>, <i>Nutrient data</i> or <i>Everything</i>. Several files come as one ZIP file with a README.</li>
+  <li>The <b>Nutrients</b> tab: all nutrient measurements with classes and the limits that were used.</li>
+  <li>The CSV files use semicolons and open directly in Excel.</li>
+</ul></div>
+
+<!-- ============================== 10 READ ============================== -->
+<h2 id="read"><span data-l="no">10. Slik leser du resultatene</span><span data-l="en">10. How to read the results</span></h2>
+<div data-l="no"><ul>
+  <li><b>eDNA viser at en art var til stede, ikke hvor mange individer.</b> Mange reads kan bety mange dyr, men også et stort dyr, et dyr like ved, eller at DNA-et har blitt fraktet med strømmen.</li>
+  <li><b>Ikke funnet betyr ikke at arten mangler.</b> Lite DNA, en markør som ikke fanger arten, eller for få reads kan gjøre at arten ikke vises.</li>
+  <li><b>Kampanjer kan ha ulike målgrupper.</b> 2022 så bare etter fisk, 2025 etter alle organismer. Sammenlign derfor artsantall innen én kampanje.</li>
+  <li><b>Prøver med svært få reads</b> (under 500) holdes utenfor artsstatistikken, fordi de gir et ufullstendig bilde.</li>
+  <li><b>Navn fra sekvensdatabaser</b> kan være «sp.», stammenavn eller grupper av arter. Noen arter kan ikke skilles fra hverandre med markøren (se <i>LCA</i> i ordlisten).</li>
+  <li><b>Vannkjemi målt av frivillige</b> kan ha feil fra prøvetaking, lagring eller transport. Åpenbart urimelige verdier er flagget og holdt utenfor statistikken.</li>
+</ul></div>
+<div data-l="en"><ul>
+  <li><b>eDNA shows that a species was present, not how many individuals.</b> Many reads can mean many animals, but also one large animal, an animal close by, or DNA carried by the current.</li>
+  <li><b>Not found does not mean absent.</b> Little DNA, a marker that does not catch the species, or too few reads can keep a species from showing.</li>
+  <li><b>Campaigns can have different target groups.</b> 2022 looked only for fish, 2025 for all organisms. So compare numbers of species within one campaign.</li>
+  <li><b>Samples with very few reads</b> (below 500) are left out of the species statistics, because they give an incomplete picture.</li>
+  <li><b>Names from sequence databases</b> can be "sp.", strain names or groups of species. Some species cannot be told apart by the marker (see <i>LCA</i> in the glossary).</li>
+  <li><b>Water chemistry sampled by volunteers</b> can have errors from sampling, storage or transport. Clearly implausible values are flagged and kept out of the statistics.</li>
+</ul></div>
+
+<!-- ============================== 11 PRIVACY ============================== -->
+<h2 id="privacy"><span data-l="no">11. Personvern</span><span data-l="en">11. Privacy</span></h2>
+<p data-l="no">Navn, e-postadresser og fritekstkommentarer fra de frivillige publiseres aldri. Hver prøvetaker har bare en anonym kode, koordinatene er avrundet, og nøkkelen under «Mine prøver» sjekkes bare lokalt i nettleseren. Siden bruker ingen sporingsverktøy. Kartbakgrunnen og noen programbiblioteker lastes fra eksterne tjenester, som da ser nettleserens IP-adresse.</p>
+<p data-l="en">Names, e-mail addresses and free-text comments from the volunteers are never published. Every sampler has only an anonymous code, coordinates are rounded, and the key under "My samples" is checked only locally in the browser. The site uses no tracking. The map background and some software libraries are loaded from external services, which then see the browser's IP address.</p>
+
+<!-- ============================== 12 GLOSSARY ============================== -->
+<h2 id="glossary"><span data-l="no">12. Ordliste – faguttrykk forklart</span><span data-l="en">12. Glossary – scientific terms explained</span></h2>
+
+<h3><span data-l="no">DNA og analyse</span><span data-l="en">DNA and analysis</span></h3>
+<dl class="gloss" data-l="no">
+  <dt>eDNA (miljø-DNA)</dt><dd>DNA som organismer etterlater i omgivelsene – hudceller, slim, avføring, egg. Ved å filtrere en vannprøve kan man finne ut hvilke arter som har vært i nærheten, uten å se eller fange dem.</dd>
+  <dt>Metabarkoding</dt><dd>Metode der man leser korte DNA-biter fra mange arter samtidig og sammenligner dem med referansedatabaser, for å lage en artsliste fra én prøve.</dd>
+  <dt>Markør (primer)</dt><dd>Det korte DNA-området som leses. Ulike markører fanger ulike organismegrupper – en fiskemarkør finner fisk, en bred markør finner «alle organismer».</dd>
+  <dt>PCR</dt><dd>Kopiering av DNA-biter i laboratoriet, slik at det blir nok DNA til å lese (sekvensere).</dd>
+  <dt>Sekvensering / sekvenseringskjøring</dt><dd>Avlesning av DNA-bitene i en maskin. En prøve kan ha flere varianter: H er hovedkjøringen, R og M er en annen kjøring eller behandling av samme prøve. Siden viser hovedkjøringen, og variantene legges aldri sammen.</dd>
+  <dt>Read</dt><dd>Én avlest DNA-sekvens. En prøve gir tusenvis av reads; antallet fra hver art brukes som et grovt mål på hvor mye av artens DNA som var i prøven.</dd>
+  <dt>Andel av reads</dt><dd>Artens reads delt på alle identifiserte reads i prøven, i prosent. Gjør prøver med ulikt antall reads sammenlignbare.</dd>
+  <dt>Taxon (flertall taksa)</dt><dd>En gruppe i artssystemet på hvilket som helst nivå: art, slekt, familie osv. Ikke alle DNA-treff kan bestemmes helt til art.</dd>
+  <dt>LCA (laveste felles stamfar)</dt><dd>Når en DNA-sekvens passer like godt til flere arter, oppgis alle kandidatene (vist som «eller N andre arter»). Navnet sier da at det var én av disse, men ikke hvilken.</dd>
+  <dt>Artsrikdom</dt><dd>Antall ulike taksa funnet i en prøve, et sted eller en gruppe. Øker med antall prøver og reads.</dd>
+  <dt>Negativ kontroll (blindprøve)</dt><dd>En prøve med rent vann som behandles som de andre. Hvis den inneholder DNA, viser det forurensning i felt eller lab. Blindprøver holdes utenfor all statistikk.</dd>
+  <dt>Mock (kjent blanding)</dt><dd>En laboratorieprøve med kjente arter, brukt til å kontrollere at analysen finner det den skal.</dd>
+  <dt>Replikat</dt><dd>Flere prøver tatt på samme sted og tid. Teller som egne prøver.</dd>
+</dl>
+<dl class="gloss" data-l="en">
+  <dt>eDNA (environmental DNA)</dt><dd>DNA that organisms leave in their surroundings – skin cells, mucus, faeces, eggs. By filtering a water sample one can find out which species have been nearby, without seeing or catching them.</dd>
+  <dt>Metabarcoding</dt><dd>A method that reads short DNA pieces from many species at once and compares them with reference databases, to make a species list from one sample.</dd>
+  <dt>Marker (primer)</dt><dd>The short DNA region that is read. Different markers catch different groups of organisms – a fish marker finds fish, a broad marker finds "all organisms".</dd>
+  <dt>PCR</dt><dd>Copying DNA pieces in the laboratory, so that there is enough DNA to read (sequence).</dd>
+  <dt>Sequencing / sequencing run</dt><dd>Reading the DNA pieces in a machine. A sample can have several variants: H is the main run, R and M are another sequencing run or treatment of the same sample. The site shows the main run, and the variants are never added together.</dd>
+  <dt>Read</dt><dd>One DNA sequence that was read. A sample gives thousands of reads; the number from each species is used as a rough measure of how much of its DNA was in the sample.</dd>
+  <dt>Share of reads</dt><dd>The species' reads divided by all identified reads of the sample, in per cent. Makes samples with different numbers of reads comparable.</dd>
+  <dt>Taxon (plural taxa)</dt><dd>A group in the classification of life at any level: species, genus, family and so on. Not every DNA hit can be identified down to species.</dd>
+  <dt>LCA (lowest common ancestor)</dt><dd>When a DNA sequence fits several species equally well, all candidates are given (shown as "or N other species"). The name then says it was one of these, but not which.</dd>
+  <dt>Species richness</dt><dd>The number of different taxa found in a sample, a location or a group. Increases with the number of samples and reads.</dd>
+  <dt>Negative control (blank)</dt><dd>A sample of clean water handled like the others. If it contains DNA, that shows contamination in the field or the lab. Blanks are kept out of all statistics.</dd>
+  <dt>Mock (known mixture)</dt><dd>A laboratory sample with known species, used to check that the analysis finds what it should.</dd>
+  <dt>Replicate</dt><dd>Several samples taken at the same place and time. They count as separate samples.</dd>
+</dl>
+
+<h3><span data-l="no">Vannkjemi</span><span data-l="en">Water chemistry</span></h3>
+<dl class="gloss" data-l="no">
+  <dt>Total-N (totalnitrogen)</dt><dd>Alt nitrogen i vannet, både oppløst og bundet i partikler og organismer. Høye verdier kan gi algeoppblomstring og dårligere vannkvalitet (overgjødsling). Oppgis i mg/L eller µg/L (1 mg = 1000 µg).</dd>
+  <dt>Total-P (totalfosfor)</dt><dd>Alt fosfor i vannet. Sammen med nitrogen det viktigste næringsstoffet for alger. «&lt;2» betyr under deteksjonsgrensen.</dd>
+  <dt>TOC / NPOC (organisk karbon)</dt><dd>Mengden organisk karbon i vannet, for eksempel fra elver, myr og nedbrutt plantemateriale. NPOC er målemetoden (karbon som ikke fordamper).</dd>
+  <dt>Saltholdighet (‰, PSU)</dt><dd>Hvor salt vannet er. Havvann er ca. 35, brakkvann i fjorder lavere. Grenseverdiene for næringsstoffer gjelder vann med saltholdighet 18 eller mer.</dd>
+  <dt>Ledningsevne (mS/cm)</dt><dd>Hvor godt vannet leder strøm – et mål på oppløste salter, brukt til å beregne saltholdighet.</dd>
+  <dt>Deteksjonsgrense</dt><dd>Den laveste verdien laboratoriet kan måle sikkert. En verdi under den oppgis som «&lt; grensen».</dd>
+  <dt>Overgjødsling (eutrofiering)</dt><dd>For mye næringsstoffer i vannet, som gir mye alger, mindre lys og oksygensvinn ved bunnen.</dd>
+  <dt>Tilstandsklasse</dt><dd>Fem klasser fra svært god til svært dårlig, fastsatt i den norske veilederen for klassifisering av vann (Veileder 02:2018).</dd>
+  <dt>Næringsgruppe</dt><dd>En inndeling av prøvene i høy, normal og lav som følger med vannkjemidataene for kampanjen. Ikke det samme som de offisielle tilstandsklassene.</dd>
+</dl>
+<dl class="gloss" data-l="en">
+  <dt>Total N (total nitrogen)</dt><dd>All nitrogen in the water, both dissolved and bound in particles and organisms. High values can cause algal blooms and poorer water quality (eutrophication). Given in mg/L or µg/L (1 mg = 1000 µg).</dd>
+  <dt>Total P (total phosphorus)</dt><dd>All phosphorus in the water. Together with nitrogen the most important nutrient for algae. "&lt;2" means below the detection limit.</dd>
+  <dt>TOC / NPOC (organic carbon)</dt><dd>The amount of organic carbon in the water, for example from rivers, bogs and decaying plant material. NPOC is the measuring method (carbon that does not evaporate).</dd>
+  <dt>Salinity (‰, PSU)</dt><dd>How salty the water is. Ocean water is about 35, brackish fjord water lower. The nutrient limits apply to water with salinity 18 or more.</dd>
+  <dt>Conductivity (mS/cm)</dt><dd>How well the water conducts electricity – a measure of dissolved salts, used to calculate salinity.</dd>
+  <dt>Detection limit</dt><dd>The lowest value the laboratory can measure reliably. A value below it is given as "&lt; the limit".</dd>
+  <dt>Eutrophication</dt><dd>Too many nutrients in the water, giving lots of algae, less light and oxygen loss near the bottom.</dd>
+  <dt>Status class</dt><dd>Five classes from very good to very poor, set in the Norwegian guidance for classifying water (Veileder 02:2018).</dd>
+  <dt>Nutrient group</dt><dd>A division of the samples into high, normal and low that comes with the water chemistry data of the campaign. Not the same as the official status classes.</dd>
+</dl>
+
+<h3><span data-l="no">Arter og økologi</span><span data-l="en">Species and ecology</span></h3>
+<dl class="gloss" data-l="no">
+  <dt>Vitenskapelig navn</dt><dd>Artens latinske navn (slekt + art, for eksempel <i>Gadus morhua</i>). Det samme i alle land; norske og engelske navn kan variere.</dd>
+  <dt>Synonym</dt><dd>Et eldre eller alternativt vitenskapelig navn på samme art. Ulike databaser (NCBI, WoRMS, Artsdatabanken) bruker iblant ulike navn; siden kobler dem sammen.</dd>
+  <dt>Fremmed art</dt><dd>En art som er spredt til Norge ved hjelp av mennesker, for eksempel med ballastvann eller akvakultur.</dd>
+  <dt>Fremmedartslista</dt><dd>Artsdatabankens risikovurdering av fremmede arter i Norge (2023). Kategoriene: <b>SE</b> svært høy risiko, <b>HI</b> høy, <b>PH</b> potensielt høy, <b>LO</b> lav, <b>NK</b> ingen kjent risiko, <b>NR</b> ikke risikovurdert.</dd>
+  <dt>Dørstokkart</dt><dd>En fremmed art som ennå ikke er etablert i Norge, men som kan komme. Et eDNA-funn av en dørstokkart er spesielt interessant og bør sjekkes.</dd>
+  <dt>Artstemperaturindeks</dt><dd>Den typiske sjøtemperaturen der en art lever: medianen av årsmiddeltemperaturen i havoverflaten på alle stedene arten er registrert i OBIS. Her: <b>varmtvannsart</b> ≥ 13 °C, <b>kaldtvannsart</b> ≤ 7 °C. Ytre Oslofjord har et årsmiddel på ca. 9–10 °C. Bare marine arter og slekter får en verdi. Grensene er et valg, ikke en offisiell standard.</dd>
+  <dt>Median</dt><dd>Den midterste verdien når alle verdier er sortert – halvparten er lavere, halvparten høyere. Påvirkes mindre av ekstreme enkeltverdier enn gjennomsnittet.</dd>
+  <dt>Persentil (10–90 %)</dt><dd>10 % av verdiene er lavere enn 10-persentilen, 90 % lavere enn 90-persentilen. Viser spredningen.</dd>
+  <dt>Spearman ρ</dt><dd>Et mål fra −1 til 1 på hvor sterkt to størrelser henger sammen (for eksempel nitrogen og antall arter). 0 = ingen sammenheng.</dd>
+  <dt>Forklart varians</dt><dd>Hvor stor del av variasjonen i resultatene som kan knyttes til én faktor, for eksempel hvem som tok prøven.</dd>
+</dl>
+<dl class="gloss" data-l="en">
+  <dt>Scientific name</dt><dd>The Latin name of a species (genus + species, for example <i>Gadus morhua</i>). The same in every country; Norwegian and English names can vary.</dd>
+  <dt>Synonym</dt><dd>An older or alternative scientific name for the same species. Different databases (NCBI, WoRMS, Artsdatabanken) sometimes use different names; the site links them.</dd>
+  <dt>Alien species</dt><dd>A species that has spread to Norway with the help of people, for example with ballast water or aquaculture.</dd>
+  <dt>Fremmedartslista (alien species list)</dt><dd>Artsdatabanken's risk assessment of alien species in Norway (2023). Categories: <b>SE</b> very high risk, <b>HI</b> high, <b>PH</b> potentially high, <b>LO</b> low, <b>NK</b> no known risk, <b>NR</b> not risk assessed.</dd>
+  <dt>Door-knocker species</dt><dd>An alien species not yet established in Norway, but which may arrive. An eDNA record of a door-knocker is especially interesting and should be checked.</dd>
+  <dt>Species temperature index</dt><dd>The typical sea temperature where a species lives: the median of the yearly mean sea surface temperature at all places where the species is recorded in OBIS. Here: <b>warm-water</b> ≥ 13 °C, <b>cold-water</b> ≤ 7 °C. The outer Oslofjord has a yearly mean of about 9–10 °C. Only marine species and genera get a value. The limits are a choice, not an official standard.</dd>
+  <dt>Median</dt><dd>The middle value when all values are sorted – half are lower, half higher. Less affected by extreme single values than the mean.</dd>
+  <dt>Percentile (10–90 %)</dt><dd>10 % of the values are below the 10th percentile, 90 % below the 90th. Shows the spread.</dd>
+  <dt>Spearman ρ</dt><dd>A measure from −1 to 1 of how strongly two quantities go together (for example nitrogen and number of species). 0 = no relationship.</dd>
+  <dt>Variance explained</dt><dd>How large a part of the variation in the results can be linked to one factor, for example who took the sample.</dd>
+</dl>
+
+<!-- ============================== 13 SOURCES ============================== -->
+<h2 id="sources"><span data-l="no">13. Kilder og kontakt</span><span data-l="en">13. Sources and contact</span></h2>
+<div data-l="no">
+  <table>
+    <tr><th>Hva</th><th>Kilde</th></tr>
+    <tr><td>Norske artsnavn, Fremmedartslista</td><td><a href="https://artsdatabanken.no/">Artsdatabanken</a> (Nortaxa, Fremmedartslista 2023), CC BY 4.0</td></tr>
+    <tr><td>Engelske navn, synonymer</td><td><a href="https://www.marinespecies.org/">WoRMS</a> (World Register of Marine Species) og <a href="https://www.gbif.org/">GBIF</a></td></tr>
+    <tr><td>Artsbilder</td><td>Observasjoner via <a href="https://www.gbif.org/">GBIF</a> (bl.a. Artsobservasjoner og Artportalen) og <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> – se <a href="photo_credits.html">fotografer og lisenser</a></td></tr>
+    <tr><td>Sjøtemperatur der arter lever</td><td><a href="https://obis.org/">OBIS</a> (Ocean Biodiversity Information System)</td></tr>
+    <tr><td>Klassegrenser for næringsstoffer</td><td>Veileder 02:2018, Klassifisering av miljøtilstand i vann</td></tr>
+  </table>
+  <p>Spørsmål eller feil? Skriv til <a href="mailto:eivisten@uio.no">eivisten@uio.no</a>.</p>
+</div>
+<div data-l="en">
+  <table>
+    <tr><th>What</th><th>Source</th></tr>
+    <tr><td>Norwegian species names, alien species list</td><td><a href="https://artsdatabanken.no/">Artsdatabanken</a> (Nortaxa, Fremmedartslista 2023), CC BY 4.0</td></tr>
+    <tr><td>English names, synonyms</td><td><a href="https://www.marinespecies.org/">WoRMS</a> (World Register of Marine Species) and <a href="https://www.gbif.org/">GBIF</a></td></tr>
+    <tr><td>Species photos</td><td>Observations via <a href="https://www.gbif.org/">GBIF</a> (among others Artsobservasjoner and Artportalen) and <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> – see <a href="photo_credits.html">photographers and licences</a></td></tr>
+    <tr><td>Sea temperature where species live</td><td><a href="https://obis.org/">OBIS</a> (Ocean Biodiversity Information System)</td></tr>
+    <tr><td>Nutrient class limits</td><td>Veileder 02:2018, the Norwegian guidance for classifying the environmental status of water</td></tr>
+  </table>
+  <p>Questions or errors? Write to <a href="mailto:eivisten@uio.no">eivisten@uio.no</a>.</p>
+</div>
+</main>
+<footer>
+  <span data-l="no">Kysthjelperne · Universitetet i Oslo · Oslofjordens Friluftsråd</span>
+  <span data-l="en">Kysthjelperne · University of Oslo · Oslofjordens Friluftsråd</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'kyst_lang';
+  var q = new URLSearchParams(location.search).get('lang'), lang = null;
+  try { lang = (q === 'en' || q === 'no') ? q : localStorage.getItem(KEY); } catch (e) {}
+  if (lang !== 'en' && lang !== 'no') lang = 'no';
+  function apply(l) {
+    document.documentElement.setAttribute('data-lang', l);
+    document.documentElement.lang = l === 'no' ? 'nb' : 'en';
+    document.title = l === 'no' ? 'Om siden – Kysthjelperne' : 'About – Kysthjelperne';
+    document.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set') === l ? 'true' : 'false'); });
+  }
+  apply(lang);
+  document.querySelectorAll('[data-set]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      try { localStorage.setItem(KEY, l); } catch (e) {}
+      apply(l);
+    });
+  });
+})();
+</script>
+</body>
+</html>

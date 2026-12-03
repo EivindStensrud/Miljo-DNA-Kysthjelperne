@@ -1,0 +1,508 @@
+﻿taxon;scientific_name;thermal_group;sst_median;sst_p10;sst_p90;n_records;aphia_id;rank;habitat;source;checked
+Abra alba;Abra alba;temperate;12.4;10.3;14.6;74824;141433;species;marine;OBIS;2026-12-03
+Abra nitida;Abra nitida;temperate;12.2;9.4;14.5;27153;141435;species;marine;OBIS;2026-12-03
+Abramis_brama;Abramis brama;unknown;7.5;5.5;9.6;1263;154281;species;brackish+freshwater;OBIS;2026-12-03
+Acartia;Acartia;temperate;11.5;5.7;19.8;572574;104108;genus;marine;OBIS;2026-12-03
+Acartia hudsonica_Acartia tonsa;Acartia hudsonica / Acartia tonsa;;;;;;;;;;
+Acartia tonsa;Acartia tonsa;temperate;10.7;6.1;20.7;16445;345943;species;marine;OBIS;2026-12-03
+Acarus siro;Acarus siro;unknown;;;;0;999904;species;terrestrial;OBIS;2026-12-03
+Acrochaetium sp. 1NL;Acrochaetium sp. 1NL;unknown;;;;0;;;;OBIS;2026-12-03
+Aequorea vitrina;Aequorea vitrina;temperate;12.4;10.4;14.5;278;117273;species;marine;OBIS;2026-12-03
+Ahnfeltia plicata;Ahnfeltia plicata;temperate;12.3;10.0;14.6;5113;144422;species;marine;OBIS;2026-12-03
+Akashiwo;Akashiwo;warm;17.1;10.7;25.0;26665;231787;genus;marine;OBIS;2026-12-03
+Akashiwo sanguinea;Akashiwo sanguinea;warm;16.6;10.9;21.3;18766;232546;species;marine;OBIS;2026-12-03
+Alcyonidium polyoum;Alcyonidium polyoum;temperate;12.7;8.0;19.1;181;153717;species;marine;OBIS;2026-12-03
+Alderia modesta;Alderia modesta;temperate;9.6;5.9;14.1;583;141555;species;marine+brackish;OBIS;2026-12-03
+Alexandrium;Alexandrium;warm;14.1;9.7;23.9;69543;109470;genus;marine+brackish;OBIS;2026-12-03
+Alexandrium tamarense_Alexandrium sp. CCMP2079_Alexandrium sp. CCMP2080_Alexandrium sp. CCMP2724_Alexandrium pseudogonyaulax_Alexandrium minutum_Alexandrium sp. RFS-2009a_Alexandrium fundyense_Alexandrium concavum_Alexandrium catenella;Alexandrium tamarense / Alexandrium sp. CCMP2079 / Alexandrium sp. CCMP2080 / Alexandrium sp. CCMP2724 / Alexandrium pseudogonyaulax / Alexandrium minutum / Alexandrium sp. RFS-2009a / Alexandrium fundyense / Alexandrium concavum / Alexandrium catenella;;;;;;;;;;
+Alitta succinea_Hediste diversicolor;Alitta succinea / Hediste diversicolor;;;;;;;;;;
+Alitta virens;Alitta virens;temperate;12.3;10.2;14.5;12747;234851;species;marine;OBIS;2026-12-03
+Alphaproteobacteria;Alphaproteobacteria;unknown;22.1;12.2;27.6;11673059;392750;class;marine+brackish+freshwater+terrestrial;OBIS;2026-12-03
+Alphaproteobacteria bacterium US3C007;Alphaproteobacteria bacterium US3C007;unknown;;;;0;;;;OBIS;2026-12-03
+Ameronothrus;Ameronothrus;unknown;;;;0;150400;genus;marine+terrestrial;OBIS;2026-12-03
+Ammodytes_marinus;Ammodytes marinus;temperate;12.2;10.0;14.4;56478;126751;species;marine+brackish;OBIS;2026-12-03
+Amphibalanus improvisus_Balanus sp.;Amphibalanus improvisus / Balanus sp.;;;;;;;;;;
+Amphiura filiformis;Amphiura filiformis;temperate;12.4;10.3;14.5;55432;125080;species;marine;OBIS;2026-12-03
+Ancyromonas sigmoides;Ancyromonas sigmoides;temperate;12.3;3.0;21.0;342;118040;species;marine;OBIS;2026-12-03
+Anguilla_anguilla;Anguilla anguilla;temperate;12.2;8.4;14.6;41626;126281;species;marine+brackish+freshwater;OBIS;2026-12-03
+Ansanella granifera;Ansanella granifera;temperate;8.8;5.8;28.0;110;840753;species;marine;OBIS;2026-12-03
+Anser anser_Anser indicus_Anser cygnoides;Anser anser / Anser indicus / Anser cygnoides;;;;;;;;;;
+Aphanomyces;Aphanomyces;unknown;16.9;9.2;24.4;326;394836;genus;brackish+freshwater;OBIS;2026-12-03
+Aphia;Aphia;temperate;12.8;10.3;16.8;3032;125976;genus;marine+brackish;OBIS;2026-12-03
+Aphia_minuta;Aphia minuta;temperate;12.8;10.3;16.8;3030;126868;species;marine+brackish;OBIS;2026-12-03
+Apiospora arundinis;Apiospora arundinis;unknown;;;;0;;;;OBIS;2026-12-03
+Aporrhais pespelecani;Aporrhais pespelecani;temperate;10.0;10.0;15.0;7694;;;;OBIS;2026-12-03
+Arenicola marina;Arenicola marina;temperate;12.2;10.0;14.5;29271;129868;species;marine;OBIS;2026-12-03
+Arthropoda;Arthropoda;temperate;10.0;5.0;25.0;18859393;;;;OBIS;2026-12-03
+Arthropoda sp.;Arthropoda sp.;unknown;;;;0;;;;OBIS;2026-12-03
+Arthropoda sp._Ramularia vizellae;Arthropoda sp. / Ramularia vizellae;;;;;;;;;;
+Ascophyllum nodosum;Ascophyllum nodosum;temperate;11.4;6.5;14.4;25976;145541;species;marine;OBIS;2026-12-03
+Aspergillus tennesseensis_Aspergillus creber_Aspergillus puulaauensis;Aspergillus tennesseensis / Aspergillus creber / Aspergillus puulaauensis;;;;;;;;;;
+Aspergillus versicolor_Aspergillus sydowii_Aspergillus amoenus;Aspergillus versicolor / Aspergillus sydowii / Aspergillus amoenus;;;;;;;;;;
+Asterias rubens;Asterias rubens;temperate;12.2;10.0;14.5;94245;123776;species;marine+brackish;OBIS;2026-12-03
+Asterionella formosa;Asterionella formosa;unknown;11.0;6.1;14.8;8738;148954;species;brackish+freshwater;OBIS;2026-12-03
+Asterochloris sp. CNOR1;Asterochloris sp. CNOR1;unknown;;;;0;;;;OBIS;2026-12-03
+Athripsodes cinereus_Trichoptera sp. BOLD:AAI7977;Athripsodes cinereus / Trichoptera sp. BOLD:AAI7977;;;;;;;;;;
+Attheya;Attheya;temperate;11.5;5.7;21.5;4250;160519;genus;marine;OBIS;2026-12-03
+Audouinella hermannii;Audouinella hermannii;unknown;;;;0;162880;species;freshwater;OBIS;2026-12-03
+Aulacoseira ambigua;Aulacoseira ambigua;unknown;;;;0;148960;species;freshwater;OBIS;2026-12-03
+Aureobasidium lini_Aureobasidium leucospermi_Arthropoda sp._Humulus lupulus_Aureobasidium pullulans;Aureobasidium lini / Aureobasidium leucospermi / Arthropoda sp. / Humulus lupulus / Aureobasidium pullulans;;;;;;;;;;
+Aureobasidium melanogenum;Aureobasidium melanogenum;unknown;;;;0;1415572;species;marine;OBIS;2026-12-03
+Aureococcus anophagefferens;Aureococcus anophagefferens;warm;18.6;10.6;24.4;9292;375699;species;marine;OBIS;2026-12-03
+Azadinium dalianense_Azadinium cf. poporum HJ-2011_Azadinium poporum_uncultured Thecadinium_Azadinium obesum_Azadinium spinosum_uncultured Peridinium_Protoceratium reticulatum_Lingulaulax polyedra_uncultured dinoflagellate_Thoracosphaera heimii;Azadinium dalianense / Azadinium cf. poporum HJ-2011 / Azadinium poporum / uncultured Thecadinium / Azadinium obesum / Azadinium spinosum / uncultured Peridinium / Protoceratium reticulatum / Lingulaulax polyedra / uncultured dinoflagellate / Thoracosphaera heimii;;;;;;;;;;
+Azadinium dalianense_Azadinium cf. poporum HJ-2011_Azadinium poporum_uncultured Thecadinium_uncultured dinoflagellate_Azadinium obesum_Azadinium spinosum;Azadinium dalianense / Azadinium cf. poporum HJ-2011 / Azadinium poporum / uncultured Thecadinium / uncultured dinoflagellate / Azadinium obesum / Azadinium spinosum;;;;;;;;;;
+Balanus balanus_Balanus crenatus_Balanus sp. HLC-26164_Balanus sp. HLC-26166_Balanus sp. HLC-26162_Balanus sp. HLC-26165;Balanus balanus / Balanus crenatus / Balanus sp. HLC-26164 / Balanus sp. HLC-26166 / Balanus sp. HLC-26162 / Balanus sp. HLC-26165;;;;;;;;;;
+Balanus crenatus_Amphibalanus improvisus_Balanus balanus_Balanus sp. HLC-26165;Balanus crenatus / Amphibalanus improvisus / Balanus balanus / Balanus sp. HLC-26165;;;;;;;;;;
+Balanus crenatus_Balanus balanus_Balanus sp. HLC-26162_Balanus sp. HLC-26165_Amphibalanus improvisus;Balanus crenatus / Balanus balanus / Balanus sp. HLC-26162 / Balanus sp. HLC-26165 / Amphibalanus improvisus;;;;;;;;;;
+Balanus sp. HLC-26164_Balanus balanus_Balanus crenatus_Balanus sp. HLC-26162_Balanus sp. HLC-26165;Balanus sp. HLC-26164 / Balanus balanus / Balanus crenatus / Balanus sp. HLC-26162 / Balanus sp. HLC-26165;;;;;;;;;;
+Balanus sp. HLC-26165_Balanus crenatus_Balanus balanus_Balanus sp. HLC-26164_Balanus sp. HLC-26166_Amphibalanus improvisus;Balanus sp. HLC-26165 / Balanus crenatus / Balanus balanus / Balanus sp. HLC-26164 / Balanus sp. HLC-26166 / Amphibalanus improvisus;;;;;;;;;;
+Baltidrilus costatus;Baltidrilus costatus;temperate;12.2;10.0;14.5;10678;743898;species;marine+brackish;OBIS;2026-12-03
+Bangia sp. 2BAN;Bangia sp. 2BAN;unknown;;;;0;;;;OBIS;2026-12-03
+Bathycoccus prasinos;Bathycoccus prasinos;warm;14.9;8.2;26.0;16632;345459;species;marine;OBIS;2026-12-03
+Belone_belone;Belone belone;temperate;12.6;10.4;14.8;16478;126375;species;marine+brackish;OBIS;2026-12-03
+beta proteobacterium CB;beta proteobacterium CB;unknown;;;;0;;;;OBIS;2026-12-03
+Betaproteobacteria;Betaproteobacteria;unknown;20.3;9.6;27.3;451722;393944;class;marine+freshwater;OBIS;2026-12-03
+Bittium reticulatum;Bittium reticulatum;temperate;12.9;10.4;17.2;6404;139054;species;marine;OBIS;2026-12-03
+Blumeria graminis f. sp. tritici;Blumeria graminis f. sp. tritici;unknown;;;;0;;;;OBIS;2026-12-03
+Bolinopsis;Bolinopsis;temperate;12.0;6.8;14.9;3765;106350;genus;marine;OBIS;2026-12-03
+Bolinopsis infundibulum;Bolinopsis infundibulum;temperate;11.5;5.6;14.4;668;106393;species;marine;OBIS;2026-12-03
+Bos taurus_Bos indicus_Gastrotricha sp.;Bos taurus / Bos indicus / Gastrotricha sp.;;;;;;;;;;
+Bougainvillia muscus;Bougainvillia muscus;warm;13.6;7.5;28.1;1282;117328;species;marine;OBIS;2026-12-03
+Bradyrhizobium sp. SK17;Bradyrhizobium sp. SK17;unknown;;;;0;;;;OBIS;2026-12-03
+Brissopsis lyrifera;Brissopsis lyrifera;temperate;12.4;10.2;14.6;6013;124373;species;marine;OBIS;2026-12-03
+Buglossidium_luteum;Buglossidium luteum;temperate;12.5;10.5;14.6;69512;127153;species;marine;OBIS;2026-12-03
+Burkholderiaceae bacterium;Burkholderiaceae bacterium;unknown;;;;0;;;;OBIS;2026-12-03
+Cadophora malorum;Cadophora malorum;warm;26.3;8.7;29.3;59;1415553;species;marine;OBIS;2026-12-03
+Calanus euxinus_Calanus helgolandicus;Calanus euxinus / Calanus helgolandicus;;;;;;;;;;
+Calanus finmarchicus;Calanus finmarchicus;temperate;9.3;5.3;13.9;355729;104464;species;marine;OBIS;2026-12-03
+Calanus helgolandicus_Calanus euxinus;Calanus helgolandicus / Calanus euxinus;;;;;;;;;;
+Callionymus_lyra;Callionymus lyra;temperate;12.5;10.5;14.6;196511;126792;species;marine;OBIS;2026-12-03
+Callionymus_maculatus;Callionymus maculatus;temperate;12.6;10.5;14.8;36782;126793;species;marine;OBIS;2026-12-03
+Candidatus Levibacter;Candidatus Levibacter;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Methylopumilus;Candidatus Methylopumilus;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Methylopumilus planktonicus_Candidatus Methylopumilus universalis;Candidatus Methylopumilus planktonicus / Candidatus Methylopumilus universalis;;;;;;;;;;
+Candidatus Methylopumilus universalis;Candidatus Methylopumilus universalis;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Njordibacter;Candidatus Njordibacter;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Pelagibacter;Candidatus Pelagibacter;warm;22.6;12.9;28.0;3848252;573762;genus;marine;OBIS;2026-12-03
+Candidatus Pelagibacter bacterium nBUS_44;Candidatus Pelagibacter bacterium nBUS_44;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Pelagibacterales;Candidatus Pelagibacterales;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Pelagibacterales bacterium;Candidatus Pelagibacterales bacterium;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Planktophila;Candidatus Planktophila;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Pseudothioglobus;Candidatus Pseudothioglobus;unknown;;;;0;;;;OBIS;2026-12-03
+Candidatus Pseudothioglobus singularis_Candidatus Pseudothioglobus singularis PS1;Candidatus Pseudothioglobus singularis / Candidatus Pseudothioglobus singularis PS1;;;;;;;;;;
+Canis lupus familiaris_Canis lupus;Canis lupus familiaris / Canis lupus;;;;;;;;;;
+Canis lupus familiaris_Canis lupus baileyi_Canis lupus;Canis lupus familiaris / Canis lupus baileyi / Canis lupus;;;;;;;;;;
+Capitella sp. TD67;Capitella sp. TD67;unknown;;;;0;;;;OBIS;2026-12-03
+Catriona aurantia;Catriona aurantia;temperate;9.6;5.9;13.9;190;156699;species;marine;OBIS;2026-12-03
+Centropages;Centropages;temperate;12.0;6.3;17.6;339049;104159;genus;marine;OBIS;2026-12-03
+Centropages hamatus;Centropages hamatus;temperate;9.6;5.1;14.0;127829;104496;species;marine;OBIS;2026-12-03
+Centropages typicus;Centropages typicus;temperate;12.5;9.2;15.5;138103;104499;species;marine;OBIS;2026-12-03
+Cephalothrix filiformis_Cephalothrix linearis_Cephalothrix sp. 08PROBE-0126_Cephalothrix sp. ZMMU WS16338_Cephalothrix spiralis;Cephalothrix filiformis / Cephalothrix linearis / Cephalothrix sp. 08PROBE-0126 / Cephalothrix sp. ZMMU WS16338 / Cephalothrix spiralis;;;;;;;;;;
+Cephalothrix spiralis_Cephalothrix linearis_Cephalothrix sp. 08PROBE-0126_Cephalothrix filiformis;Cephalothrix spiralis / Cephalothrix linearis / Cephalothrix sp. 08PROBE-0126 / Cephalothrix filiformis;;;;;;;;;;
+Chaetoceros;Chaetoceros;warm;13.0;6.7;23.6;1019655;148985;genus;marine+brackish+freshwater;OBIS;2026-12-03
+Chaetoceros tenuissimus;Chaetoceros tenuissimus;temperate;9.2;5.8;14.6;8079;156623;species;marine;OBIS;2026-12-03
+Cheilostomatida sp.;Cheilostomatida sp.;unknown;;;;0;;;;OBIS;2026-12-03
+Chloroparvula pacifica;Chloroparvula pacifica;warm;14.1;10.8;26.1;1464;1361158;species;marine;OBIS;2026-12-03
+Chloropicon roscoffensis;Chloropicon roscoffensis;warm;23.0;17.4;28.1;4985;1361153;species;marine;OBIS;2026-12-03
+Ciliata;Ciliata;temperate;12.6;10.5;14.7;22189;125741;genus;marine+brackish;OBIS;2026-12-03
+Ciliata_mustela;Ciliata mustela;temperate;12.5;10.5;14.5;19912;126448;species;marine;OBIS;2026-12-03
+Ciliata_septentrionalis;Ciliata septentrionalis;temperate;12.4;10.3;14.5;646;126449;species;marine+brackish;OBIS;2026-12-03
+Cladosporium sphaerospermum;Cladosporium sphaerospermum;temperate;12.5;10.4;14.5;709;1415544;species;marine;OBIS;2026-12-03
+Cladosporium velox_Cladosporium cladosporioides;Cladosporium velox / Cladosporium cladosporioides;;;;;;;;;;
+Clupea_harengus;Clupea harengus;temperate;11.3;6.4;14.3;1210268;126417;species;marine+brackish;OBIS;2026-12-03
+Clupeidae;Clupeidae;unknown;11.0;6.3;14.2;3348131;125464;family;marine+brackish+freshwater;OBIS;2026-12-03
+Clytia hemisphaerica_Clytia sp. 1 SL-2013_Halecium labrosum;Clytia hemisphaerica / Clytia sp. 1 SL-2013 / Halecium labrosum;;;;;;;;;;
+Clytia sp. 1 SL-2013_Clytia hemisphaerica;Clytia sp. 1 SL-2013 / Clytia hemisphaerica;;;;;;;;;;
+Clytia sp. 2 SL-2013_Clytia hemisphaerica_Clytia gracilis;Clytia sp. 2 SL-2013 / Clytia hemisphaerica / Clytia gracilis;;;;;;;;;;
+Coccus hesperidum_Eulecanium sp. 1-FH-2023_Coccus pseudomagnoliarum;Coccus hesperidum / Eulecanium sp. 1-FH-2023 / Coccus pseudomagnoliarum;;;;;;;;;;
+Corymorpha nutans;Corymorpha nutans;temperate;12.4;10.4;14.5;1423;117452;species;marine;OBIS;2026-12-03
+Coryphella verrucosa_Flabellina sp. KL01;Coryphella verrucosa / Flabellina sp. KL01;;;;;;;;;;
+Craspedacusta sowerbii;Craspedacusta sowerbii;unknown;;;;0;117767;species;freshwater;OBIS;2026-12-03
+Crustacea environmental sample;Crustacea environmental sample;unknown;;;;0;;;;OBIS;2026-12-03
+Crystallogobius_linearis;Crystallogobius linearis;temperate;12.4;10.1;14.6;4268;126878;species;marine;OBIS;2026-12-03
+Ctenolabrus;Ctenolabrus;temperate;12.0;7.7;14.5;22536;126020;genus;marine;OBIS;2026-12-03
+Ctenolabrus rupestris;Ctenolabrus rupestris;temperate;12.0;7.7;14.5;22524;126964;species;marine;OBIS;2026-12-03
+Ctenolabrus_rupestris;Ctenolabrus rupestris;temperate;12.0;7.7;14.5;22524;126964;species;marine;OBIS;2026-12-03
+Cutibacterium acnes_Cutibacterium acnes KPA171202_Cutibacterium acnes DSM 1897_Cutibacterium acnes subsp. acnes;Cutibacterium acnes / Cutibacterium acnes KPA171202 / Cutibacterium acnes DSM 1897 / Cutibacterium acnes subsp. acnes;;;;;;;;;;
+Cyanea lamarckii;Cyanea lamarckii;temperate;12.4;10.4;14.5;12175;135302;species;marine;OBIS;2026-12-03
+Cyanea sp. (in: jellyfishes)_Cyanea capillata_Cyanea sp. RUMMLMG_Cyanea sp. RUMMIVN_Cyanea sp. ISNEEYJ_Cyanea sp. GBORNTS;Cyanea sp. (in: jellyfishes) / Cyanea capillata / Cyanea sp. RUMMLMG / Cyanea sp. RUMMIVN / Cyanea sp. ISNEEYJ / Cyanea sp. GBORNTS;;;;;;;;;;
+Cyanea sp. GBORNTS_Cyanea capillata_Cyanea sp. (in: jellyfishes)_Cyanea sp. RUMMLMG_Cyanea sp. RUMMIVN_Cyanea sp. ISNEEYJ;Cyanea sp. GBORNTS / Cyanea capillata / Cyanea sp. (in: jellyfishes) / Cyanea sp. RUMMLMG / Cyanea sp. RUMMIVN / Cyanea sp. ISNEEYJ;;;;;;;;;;
+Cyclopterus_lumpus;Cyclopterus lumpus;cold;7.5;2.3;12.8;47398;127214;species;marine;OBIS;2026-12-03
+Cymbomonas tetramitiformis;Cymbomonas tetramitiformis;temperate;12.9;10.1;23.4;5124;134545;species;marine;OBIS;2026-12-03
+Daphnia laevis_Daphnia galeata_Daphnia mendotae;Daphnia laevis / Daphnia galeata / Daphnia mendotae;;;;;;;;;;
+Diadumene lineata;Diadumene lineata;warm;15.0;10.6;22.4;2695;395099;species;marine+brackish;OBIS;2026-12-03
+Didymella sp._Didymella pinodes;Didymella sp. / Didymella pinodes;;;;;;;;;;
+Dinobryon balticum;Dinobryon balticum;temperate;9.9;5.1;14.4;8997;160552;species;marine;OBIS;2026-12-03
+Dinophilus vorticoides;Dinophilus vorticoides;temperate;10.1;6.0;14.6;77;130002;species;marine;OBIS;2026-12-03
+Dinophyceae;Dinophyceae;unknown;19.3;10.2;27.4;10829688;19542;class;marine+brackish+freshwater+terrestrial;OBIS;2026-12-03
+Dinophysis acuminata_Dinophysis cf. ovum_Dinophysis sacculus;Dinophysis acuminata / Dinophysis cf. ovum / Dinophysis sacculus;;;;;;;;;;
+Dinophysis caudata_Dinophysis tripos_Dinophysis miles_Dinophysis acuminata_Dinophysis cf. ovum_Dinophysis sacculus_Dinophysis acuta;Dinophysis caudata / Dinophysis tripos / Dinophysis miles / Dinophysis acuminata / Dinophysis cf. ovum / Dinophysis sacculus / Dinophysis acuta;;;;;;;;;;
+Ditrichocorycaeus anglicus;Ditrichocorycaeus anglicus;warm;13.2;8.7;26.6;13745;128805;species;marine+brackish;OBIS;2026-12-03
+Ditylum brightwellii;Ditylum brightwellii;warm;13.3;10.4;19.2;57735;149023;species;marine;OBIS;2026-12-03
+Dynamena pumila;Dynamena pumila;temperate;12.0;7.8;14.4;5030;117888;species;marine;OBIS;2026-12-03
+Echiniscoides sp. SigiNorth;Echiniscoides sp. SigiNorth;unknown;;;;0;;;;OBIS;2026-12-03
+Echinocardium cordatum;Echinocardium cordatum;temperate;12.7;10.5;14.8;43049;124392;species;marine;OBIS;2026-12-03
+Echinoidea;Echinoidea;unknown;13.8;10.4;20.1;1250221;123082;class;marine;OBIS;2026-12-03
+Edwardsia longicornis;Edwardsia longicornis;temperate;12.7;10.1;26.3;227;100889;species;marine;OBIS;2026-12-03
+Eiseniella tetraedra_Eiseniella tetraedra complex sp. L1 DP-2018;Eiseniella tetraedra / Eiseniella tetraedra complex sp. L1 DP-2018;;;;;;;;;;
+Elachista sp. 1fucicola BOLD-2018;Elachista sp. 1fucicola BOLD-2018;unknown;;;;0;;;;OBIS;2026-12-03
+Electra;Electra;temperate;10.0;10.0;10.0;30196;;;;OBIS;2026-12-03
+Electra pilosa;Electra pilosa;temperate;10.0;10.0;10.0;27114;;;;OBIS;2026-12-03
+Emiliania huxleyi_Gephyrocapsa muellerae_Gephyrocapsa parvula;Emiliania huxleyi / Gephyrocapsa muellerae / Gephyrocapsa parvula;;;;;;;;;;
+Emiliania huxleyi_Gephyrocapsa muellerae_Gephyrocapsa parvula_Gephyrocapsa ericsonii;Emiliania huxleyi / Gephyrocapsa muellerae / Gephyrocapsa parvula / Gephyrocapsa ericsonii;;;;;;;;;;
+Emplectonema gracile;Emplectonema gracile;temperate;12.4;10.3;14.6;133;122710;species;marine;OBIS;2026-12-03
+Enchelyopus_cimbrius;Enchelyopus cimbrius;temperate;10.2;5.9;14.1;68444;126450;species;marine;OBIS;2026-12-03
+Engraulis;Engraulis;warm;15.0;10.9;19.3;149176;125724;genus;marine+brackish;OBIS;2026-12-03
+Engraulis encrasicolus;Engraulis encrasicolus;warm;13.6;10.5;19.2;23852;126426;species;marine+brackish;OBIS;2026-12-03
+Engraulis_encrasicolus;Engraulis encrasicolus;warm;13.6;10.5;19.2;23852;126426;species;marine+brackish;OBIS;2026-12-03
+Entelurus_aequoreus;Entelurus aequoreus;temperate;12.2;9.6;14.5;21116;127379;species;marine+brackish;OBIS;2026-12-03
+Eteone longa_Eteone sp.;Eteone longa / Eteone sp.;;;;;;;;;;
+Eubranchus;Eubranchus;warm;14.4;9.7;26.8;3816;137954;genus;marine;OBIS;2026-12-03
+Eubranchus exiguus;Eubranchus exiguus;temperate;11.0;6.3;14.2;447;827532;species;marine;OBIS;2026-12-03
+Eubranchus sp. BIOUG12670-H09_Eubranchus sp. CCDB22758-G12_Eubranchus rupium_Eubranchus sp. BIOUG12670-H10;Eubranchus sp. BIOUG12670-H09 / Eubranchus sp. CCDB22758-G12 / Eubranchus rupium / Eubranchus sp. BIOUG12670-H10;;;;;;;;;;
+Eudiaptomus gracilis;Eudiaptomus gracilis;unknown;;;;0;1482577;species;freshwater;OBIS;2026-12-03
+eukaryotic synthetic construct_Homo sapiens;eukaryotic synthetic construct / Homo sapiens;;;;;;;;;;
+eukaryotic synthetic construct_Homo sapiens_Pan troglodytes;eukaryotic synthetic construct / Homo sapiens / Pan troglodytes;;;;;;;;;;
+eukaryotic synthetic construct_Mus musculus musculus_Homo sapiens;eukaryotic synthetic construct / Mus musculus musculus / Homo sapiens;;;;;;;;;;
+Eulalia viridis_Eulalia sp. (in: segmented worms);Eulalia viridis / Eulalia sp. (in: segmented worms);;;;;;;;;;
+Euterpina acutifrons_Euchaeta acutifrons;Euterpina acutifrons / Euchaeta acutifrons;;;;;;;;;;
+Eutima gracilis;Eutima gracilis;warm;13.8;10.7;24.6;100;117515;species;marine;OBIS;2026-12-03
+Eutrigla_gurnardus;Eutrigla gurnardus;temperate;12.5;10.4;14.6;336888;150637;species;marine+brackish;OBIS;2026-12-03
+Evadne sp._Evadne nordmanni_Evadne sp. 12NJNB0017_Evadne sp. 12NJNB0019_Evadne sp. 12NJNB0018_Evadne spinifera_Evadne sp. 12NJNB0016;Evadne sp. / Evadne nordmanni / Evadne sp. 12NJNB0017 / Evadne sp. 12NJNB0019 / Evadne sp. 12NJNB0018 / Evadne spinifera / Evadne sp. 12NJNB0016;;;;;;;;;;
+Evadne sp._Mytilus sp._Mytilus edulis_Mytilus trossulus_Mytilus galloprovincialis;Evadne sp. / Mytilus sp. / Mytilus edulis / Mytilus trossulus / Mytilus galloprovincialis;;;;;;;;;;
+Favorinus branchialis;Favorinus branchialis;temperate;12.8;9.7;17.6;653;139940;species;marine;OBIS;2026-12-03
+Fibrocapsa;Fibrocapsa;warm;13.8;10.7;24.0;6190;233759;genus;marine;OBIS;2026-12-03
+Filobasidium;Filobasidium;temperate;12.5;10.3;14.8;5112;1415562;genus;marine;OBIS;2026-12-03
+Flavobacteriales;Flavobacteriales;unknown;21.7;11.8;26.3;2976907;559998;order;marine+terrestrial;OBIS;2026-12-03
+Flavoplaca marina;Flavoplaca marina;unknown;;;;0;;;;OBIS;2026-12-03
+Florenciella;Florenciella;warm;15.0;10.0;25.0;79;;;;OBIS;2026-12-03
+Fucus distichus;Fucus distichus;temperate;10.5;6.1;14.1;14847;145544;species;marine;OBIS;2026-12-03
+Fucus serratus_Fucus distichus;Fucus serratus / Fucus distichus;;;;;;;;;;
+Fucus spiralis_Fucus vesiculosus_Fucus virsoides;Fucus spiralis / Fucus vesiculosus / Fucus virsoides;;;;;;;;;;
+fungal sp. Pr8;fungal sp. Pr8;unknown;;;;0;;;;OBIS;2026-12-03
+Gadiculus_argenteus;Gadiculus argenteus;temperate;12.0;7.5;14.7;44625;126435;species;marine;OBIS;2026-12-03
+Gadidae;Gadidae;unknown;9.5;2.8;14.0;7108390;125469;family;marine+brackish+freshwater;OBIS;2026-12-03
+Gadus_morhua;Gadus morhua;cold;6.5;1.3;12.8;3185478;126436;species;marine+brackish;OBIS;2026-12-03
+Gallus gallus_Gallus gallus gallus;Gallus gallus / Gallus gallus gallus;;;;;;;;;;
+Gammarus locusta;Gammarus locusta;temperate;11.6;6.8;14.4;4588;102281;species;marine;OBIS;2026-12-03
+Gammarus salinus;Gammarus salinus;unknown;;;;0;490332;species;marine+brackish;OBIS;2026-12-03
+Gammarus wilkitzkii_Gammarus setosus;Gammarus wilkitzkii / Gammarus setosus;;;;;;;;;;
+Gari fervensis;Gari fervensis;temperate;12.5;10.4;14.7;4709;140870;species;marine;OBIS;2026-12-03
+Gasterosteus;Gasterosteus;temperate;9.7;5.7;14.0;34953;125775;genus;marine+brackish+freshwater;OBIS;2026-12-03
+Gasterosteus_aculeatus;Gasterosteus aculeatus;temperate;10.2;5.7;14.1;31019;126505;species;marine+brackish+freshwater;OBIS;2026-12-03
+Gattyana cirrhosa;Gattyana cirrhosa;temperate;12.3;10.1;14.5;7413;130749;species;marine;OBIS;2026-12-03
+Glyptocephalus_cynoglossus;Glyptocephalus cynoglossus;temperate;8.9;5.6;13.8;214901;127136;species;marine;OBIS;2026-12-03
+Gobius;Gobius;warm;14.8;10.4;19.9;26043;125988;genus;marine+brackish+freshwater;OBIS;2026-12-03
+Gobius_niger;Gobius niger;temperate;10.0;5.0;15.0;10253;;;;OBIS;2026-12-03
+Gobiusculus;Gobiusculus;temperate;12.4;10.1;14.7;73080;125999;genus;marine+brackish;OBIS;2026-12-03
+Gobiusculus_flavescens;Gobiusculus flavescens;temperate;12.2;9.0;14.5;6435;1526389;species;marine+brackish;OBIS;2026-12-03
+Guinardia delicatula;Guinardia delicatula;warm;13.1;10.4;19.0;77546;149114;species;marine;OBIS;2026-12-03
+Gymnocephalus_cernua;Gymnocephalus cernua;unknown;7.5;5.5;9.5;9208;405451;species;brackish+freshwater;OBIS;2026-12-03
+Gymnodiniaceae;Gymnodiniaceae;unknown;16.0;8.6;27.0;450203;109410;family;marine+brackish+freshwater+terrestrial;OBIS;2026-12-03
+Halichoerus grypus;Halichoerus grypus;temperate;12.2;9.7;14.4;352733;137080;species;marine;OBIS;2026-12-03
+Halichondria dokdoensis_Halichondria sp. HK-2019_Halichondria panicea_Hymeniacidon actites;Halichondria dokdoensis / Halichondria sp. HK-2019 / Halichondria panicea / Hymeniacidon actites;;;;;;;;;;
+Halichondria panicea_Halichondria sp._Halichondria sitiens_Halichondria sp. akesa;Halichondria panicea / Halichondria sp. / Halichondria sitiens / Halichondria sp. akesa;;;;;;;;;;
+Halidrys siliquosa;Halidrys siliquosa;temperate;12.5;10.4;14.5;12956;145540;species;marine;OBIS;2026-12-03
+Harmothoe imbricata_Harmothoe aff. imbricata CMC02;Harmothoe imbricata / Harmothoe aff. imbricata CMC02;;;;;;;;;;
+Harmothoe rarispina CMC03_Harmothoe rarispina;Harmothoe rarispina CMC03 / Harmothoe rarispina;;;;;;;;;;
+Hediste sinesimplex_Hediste sp. B1 MT-2022;Hediste sinesimplex / Hediste sp. B1 MT-2022;;;;;;;;;;
+Hematodinium;Hematodinium;warm;21.4;11.1;27.9;32545;577498;genus;marine;OBIS;2026-12-03
+Henlea;Henlea;unknown;;;;0;137350;genus;marine+freshwater+terrestrial;OBIS;2026-12-03
+Heterocapsa;Heterocapsa;warm;25.0;15.0;25.0;734;;;;OBIS;2026-12-03
+Heterocapsa rotundata;Heterocapsa rotundata;temperate;9.3;5.8;14.1;66247;110152;species;marine;OBIS;2026-12-03
+Heteromastus filiformis_Capitellidae sp. SERC INVERT 2606_Capitellidae sp. SERC INVERT 2819_Capitellidae sp. SERC INVERT 2431_Capitellidae sp. SERC INVERT 2820_Capitellidae sp. CMC01_Mediomastus sp. BIOUG06837-B10_Capitellidae sp. SERC INVERT 2605_Capitellidae sp. SERC INVERT 2598;Heteromastus filiformis / Capitellidae sp. SERC INVERT 2606 / Capitellidae sp. SERC INVERT 2819 / Capitellidae sp. SERC INVERT 2431 / Capitellidae sp. SERC INVERT 2820 / Capitellidae sp. CMC01 / Mediomastus sp. BIOUG06837-B10 / Capitellidae sp. SERC INVERT 2605 / Capitellidae sp. SERC INVERT 2598;;;;;;;;;;
+Hiatella sp. K HML-2015;Hiatella sp. K HML-2015;unknown;;;;0;;;;OBIS;2026-12-03
+Hildenbrandia rubra;Hildenbrandia rubra;temperate;11.7;6.8;14.7;16915;145712;species;marine+brackish;OBIS;2026-12-03
+Hildenbrandia sp. 42GWS;Hildenbrandia sp. 42GWS;unknown;;;;0;;;;OBIS;2026-12-03
+Hildenbrandia sp. 9GWS_Hildenbrandia rubra;Hildenbrandia sp. 9GWS / Hildenbrandia rubra;;;;;;;;;;
+Hippoglossoides platessoides;Hippoglossoides platessoides;temperate;9.5;5.5;13.9;703958;127137;species;marine;OBIS;2026-12-03
+Hippoglossoides_platessoides;Hippoglossoides platessoides;temperate;9.5;5.5;13.9;703958;127137;species;marine;OBIS;2026-12-03
+Homo sapiens;Homo sapiens;unknown;;;;0;1455977;species;terrestrial;OBIS;2026-12-03
+Homo sapiens_eukaryotic synthetic construct_Pan troglodytes;Homo sapiens / eukaryotic synthetic construct / Pan troglodytes;;;;;;;;;;
+Hormonema macrosporum_Sydowia polyspora;Hormonema macrosporum / Sydowia polyspora;;;;;;;;;;
+Hubrechtella dubia;Hubrechtella dubia;warm;14.0;10.8;23.8;274;122607;species;marine;OBIS;2026-12-03
+Hydra;Hydra;unknown;2.9;0.6;6.7;553;267491;genus;freshwater;OBIS;2026-12-03
+Hydra oligactis;Hydra oligactis;unknown;7.9;5.6;11.4;58;290145;species;freshwater;OBIS;2026-12-03
+Hydra vulgaris;Hydra vulgaris;unknown;;;;0;290157;species;freshwater;OBIS;2026-12-03
+Hydroides norvegica;Hydroides norvegica;temperate;11.9;7.4;14.5;9793;131009;species;marine;OBIS;2026-12-03
+Hypogastrura viatica_Hypogastrura purpurescens_Hypogastrura sp. CONAB791-10_Hypogastrura sp. CONAB790-10_Hypogastrura sp. CONAB787-10;Hypogastrura viatica / Hypogastrura purpurescens / Hypogastrura sp. CONAB791-10 / Hypogastrura sp. CONAB790-10 / Hypogastrura sp. CONAB787-10;;;;;;;;;;
+Hypogymnia;Hypogymnia;unknown;5.5;5.1;5.9;32;382456;genus;terrestrial;OBIS;2026-12-03
+Hypogymnia vittata;Hypogymnia vittata;unknown;;;;0;;;;OBIS;2026-12-03
+Insecta;Insecta;unknown;10.9;6.1;19.4;115570;1307;class;marine+brackish+freshwater+terrestrial;OBIS;2026-12-03
+Insecta sp.;Insecta sp.;unknown;;;;0;;;;OBIS;2026-12-03
+Isochrysis galbana;Isochrysis galbana;warm;21.4;10.9;28.2;800;573884;species;marine;OBIS;2026-12-03
+Jaera ischiosetosa_Jaera albifrons_Jaera cf. forsmani_Jaera praehirsuta_Jaera sp.;Jaera ischiosetosa / Jaera albifrons / Jaera cf. forsmani / Jaera praehirsuta / Jaera sp.;;;;;;;;;;
+Kareniaceae;Kareniaceae;unknown;21.4;11.4;28.2;149527;599664;family;marine;OBIS;2026-12-03
+Karlodinium veneficum;Karlodinium veneficum;warm;22.1;10.4;28.4;12610;233037;species;marine;OBIS;2026-12-03
+Karlodinium veneficum_Takayama acrotrocha_uncultured Kareniaceae;Karlodinium veneficum / Takayama acrotrocha / uncultured Kareniaceae;;;;;;;;;;
+Karlodinium veneficum_Takayama acrotrocha_uncultured Kareniaceae_Karenia mikimotoi_Karenia selliformis_Karenia papilionacea_Karenia brevis;Karlodinium veneficum / Takayama acrotrocha / uncultured Kareniaceae / Karenia mikimotoi / Karenia selliformis / Karenia papilionacea / Karenia brevis;;;;;;;;;;
+Knufia petricola;Knufia petricola;temperate;12.4;10.4;14.5;560;1415565;species;marine;OBIS;2026-12-03
+Kophobelemnon sp. 4 RH-2019_Kophobelemnon sp. ANT59_Kophobelemnon molanderi_Kophobelemnon stelliferum_Kophobelemnon sp. 3 RH-2019_Kophobelemnon sp. 1 RH-2019_Kophobelemnon sp. 2 FJG-2020_Kophobelemnon sp. 1 FJG-2020;Kophobelemnon sp. 4 RH-2019 / Kophobelemnon sp. ANT59 / Kophobelemnon molanderi / Kophobelemnon stelliferum / Kophobelemnon sp. 3 RH-2019 / Kophobelemnon sp. 1 RH-2019 / Kophobelemnon sp. 2 FJG-2020 / Kophobelemnon sp. 1 FJG-2020;;;;;;;;;;
+Kryptoperidinium triquetrum;Kryptoperidinium triquetrum;temperate;11.5;6.4;17.3;39813;1346683;species;marine;OBIS;2026-12-03
+Kurtiella bidentata;Kurtiella bidentata;temperate;12.4;10.3;14.5;87839;345281;species;marine;OBIS;2026-12-03
+Labrus_bergylta;Labrus bergylta;temperate;12.2;8.3;14.6;16023;126965;species;marine;OBIS;2026-12-03
+Labrus_mixtus;Labrus mixtus;temperate;12.1;7.9;14.6;9863;151501;species;marine;OBIS;2026-12-03
+Lacuna vincta;Lacuna vincta;temperate;10.9;6.2;14.2;4540;140170;species;marine;OBIS;2026-12-03
+Laevicardium crassum;Laevicardium crassum;temperate;12.7;10.5;15.0;9354;139004;species;marine;OBIS;2026-12-03
+Lagenidium caudatum_Salilagenidium myophilum_Pythium sp. CAL-2011c;Lagenidium caudatum / Salilagenidium myophilum / Pythium sp. CAL-2011c;;;;;;;;;;
+Lagenidium caudatum_Salilagenidium myophilum_Pythium sp. CAL-2011c_Pythium pectinolyticum_Pythium capillosum;Lagenidium caudatum / Salilagenidium myophilum / Pythium sp. CAL-2011c / Pythium pectinolyticum / Pythium capillosum;;;;;;;;;;
+Lagenidium caudatum_Salilagenidium myophilum_Pythium sp. CAL-2011c_Pythium pectinolyticum_Pythium capillosum_Pythium flevoense;Lagenidium caudatum / Salilagenidium myophilum / Pythium sp. CAL-2011c / Pythium pectinolyticum / Pythium capillosum / Pythium flevoense;;;;;;;;;;
+Lagis koreni;Lagis koreni;temperate;12.5;10.4;14.6;45605;152367;species;marine;OBIS;2026-12-03
+Laminaria digitata_Laminaria hyperborea;Laminaria digitata / Laminaria hyperborea;;;;;;;;;;
+Lampetra_planeri;Lampetra planeri;unknown;;;;0;148719;species;freshwater;OBIS;2026-12-03
+Larus argentatus_Larus fuscus_Larus occidentalis_Larus brachyrhynchus_Larus fuscus intermedius_Larus fuscus graellsii_Larus cachinnans_Larus dominicanus_birdstrike environmental sample;Larus argentatus / Larus fuscus / Larus occidentalis / Larus brachyrhynchus / Larus fuscus intermedius / Larus fuscus graellsii / Larus cachinnans / Larus dominicanus / birdstrike environmental sample;;;;;;;;;;
+Larus marinus_Larus hyperboreus_Larus michahellis_Larus argentatus_Larus armenicus;Larus marinus / Larus hyperboreus / Larus michahellis / Larus argentatus / Larus armenicus;;;;;;;;;;
+Leathesia marina_Leathesia difformis;Leathesia marina / Leathesia difformis;;;;;;;;;;
+Leptodontidium sp. 2 PMI_412;Leptodontidium sp. 2 PMI_412;unknown;;;;0;;;;OBIS;2026-12-03
+Leptosiphonia fibrillosa;Leptosiphonia fibrillosa;temperate;8.3;5.7;13.0;6270;1339221;species;marine;OBIS;2026-12-03
+Lesueurigobius_friesii;Lesueurigobius friesii;warm;14.4;10.9;18.8;2820;126904;species;marine;OBIS;2026-12-03
+Leucocryptos marina;Leucocryptos marina;temperate;12.1;6.9;19.1;45350;119077;species;marine;OBIS;2026-12-03
+Limanda limanda;Limanda limanda;temperate;12.4;10.3;14.5;631119;127139;species;marine;OBIS;2026-12-03
+Limanda_limanda;Limanda limanda;temperate;12.4;10.3;14.5;631119;127139;species;marine;OBIS;2026-12-03
+Limnodrilus hoffmeisteri complex sp. VII_Limnodrilus hoffmeisteri;Limnodrilus hoffmeisteri complex sp. VII / Limnodrilus hoffmeisteri;;;;;;;;;;
+Liparis_montagui;Liparis montagui;temperate;12.3;10.0;14.5;392;127220;species;marine;OBIS;2026-12-03
+Littorina;Littorina;temperate;12.0;7.4;14.6;99439;138135;genus;marine+brackish;OBIS;2026-12-03
+Littorina littorea;Littorina littorea;temperate;11.9;7.6;14.4;49580;140262;species;marine;OBIS;2026-12-03
+Lizzia blondina;Lizzia blondina;warm;13.6;9.8;23.7;1157;117345;species;marine;OBIS;2026-12-03
+Lumbricus rubellus complex sp. CEA_Lumbricus rubellus complex sp. A SM-2016_Lumbricus rubellus;Lumbricus rubellus complex sp. CEA / Lumbricus rubellus complex sp. A SM-2016 / Lumbricus rubellus;;;;;;;;;;
+Lutraria;Lutraria;temperate;12.7;10.5;14.8;23116;138157;genus;marine;OBIS;2026-12-03
+Macoma balthica;Macoma balthica;temperate;11.6;6.7;14.3;138612;141579;species;marine;OBIS;2026-12-03
+Malassezia globosa_Cerebratulus environmental sample_Culex bahamensis;Malassezia globosa / Cerebratulus environmental sample / Culex bahamensis;;;;;;;;;;
+Mallotus_villosus;Mallotus villosus;cold;6.3;1.6;9.3;77094;126735;species;marine+brackish+freshwater;OBIS;2026-12-03
+Margalefidinium;Margalefidinium;warm;24.9;15.2;29.0;11976;990875;genus;marine;OBIS;2026-12-03
+Margalefidinium polykrikoides_uncultured dinoflagellate;Margalefidinium polykrikoides / uncultured dinoflagellate;;;;;;;;;;
+Margaritispora;Margaritispora;unknown;;;;0;;;;OBIS;2026-12-03
+Marthasterias glacialis;Marthasterias glacialis;temperate;12.9;10.5;16.9;20832;123803;species;marine;OBIS;2026-12-03
+Meganyctiphanes norvegica_Euphausiacea sp. caab196_Euphausiacea sp. caab201_Euphausiacea sp. caab177_Euphausiacea sp. caab198_Philocheras sp. JMdS-2012;Meganyctiphanes norvegica / Euphausiacea sp. caab196 / Euphausiacea sp. caab201 / Euphausiacea sp. caab177 / Euphausiacea sp. caab198 / Philocheras sp. JMdS-2012;;;;;;;;;;
+Meira sp. (in: basidiomycete fungi);Meira sp. (in: basidiomycete fungi);unknown;;;;0;;;;OBIS;2026-12-03
+Melanodothis sp. VS III C KN 2_Cladosporium sp. SL-16_Cladosporium sp. F190_Cladosporium sp.;Melanodothis sp. VS III C KN 2 / Cladosporium sp. SL-16 / Cladosporium sp. F190 / Cladosporium sp.;;;;;;;;;;
+Melanogrammus_aeglefinus;Melanogrammus aeglefinus;temperate;11.3;6.5;14.3;1595222;126437;species;marine;OBIS;2026-12-03
+Melosira;Melosira;temperate;12.6;7.4;19.8;22935;149042;genus;marine+brackish+freshwater+terrestrial;OBIS;2026-12-03
+Membranipora membranacea;Membranipora membranacea;temperate;12.1;8.1;14.6;14123;111411;species;marine;OBIS;2026-12-03
+Merlangius merlangus;Merlangius merlangus;temperate;12.3;10.2;14.5;767393;126438;species;marine+brackish;OBIS;2026-12-03
+Merlangius_merlangus;Merlangius merlangus;temperate;12.3;10.2;14.5;767393;126438;species;marine+brackish;OBIS;2026-12-03
+Methylocystis echinoides;Methylocystis echinoides;unknown;;;;0;;;;OBIS;2026-12-03
+Methylophilaceae;Methylophilaceae;unknown;15.2;10.0;24.3;65880;571358;family;;OBIS;2026-12-03
+Methylophilaceae bacterium LSUCC0268;Methylophilaceae bacterium LSUCC0268;unknown;;;;0;;;;OBIS;2026-12-03
+Metridia lucens;Metridia lucens;warm;16.7;3.6;19.3;798;850801;species;marine;OBIS;2026-12-03
+Metridium senile_Metridium sp. HLC-24050_Metridium sp. HLC-30015;Metridium senile / Metridium sp. HLC-24050 / Metridium sp. HLC-30015;;;;;;;;;;
+Microcalanus pusillus;Microcalanus pusillus;temperate;8.7;4.2;13.7;8734;157675;species;marine;OBIS;2026-12-03
+Micromonas;Micromonas;warm;20.5;10.2;27.3;70451;134533;genus;marine;OBIS;2026-12-03
+Micromonas bravo;Micromonas bravo;warm;20.8;11.4;25.5;9017;1361175;species;marine;OBIS;2026-12-03
+Micromonas commoda_Micromonas pusilla;Micromonas commoda / Micromonas pusilla;;;;;;;;;;
+Micromonas pusilla CCMP1545_Micromonas pusilla;Micromonas pusilla CCMP1545 / Micromonas pusilla;;;;;;;;;;
+Micromonas sp. RCC1109_Micromonas pusilla;Micromonas sp. RCC1109 / Micromonas pusilla;;;;;;;;;;
+Micropsectra contracta_Micropsectra apposita_Insecta sp.;Micropsectra contracta / Micropsectra apposita / Insecta sp.;;;;;;;;;;
+Microstomum compositum;Microstomum compositum;unknown;;;;0;1584220;species;freshwater;OBIS;2026-12-03
+Micrura;Micrura;warm;13.6;7.2;20.0;1816;122360;genus;marine;OBIS;2026-12-03
+Micrura varicolor;Micrura varicolor;cold;5.5;5.1;5.9;42;122565;species;marine;OBIS;2026-12-03
+Minidiscus spinulatus;Minidiscus spinulatus;temperate;11.6;6.9;14.4;143;1036439;species;marine+brackish;OBIS;2026-12-03
+Mnemiopsis leidyi;Mnemiopsis leidyi;warm;15.8;11.1;21.8;8500;106401;species;marine+brackish;OBIS;2026-12-03
+Monocorophium insidiosum;Monocorophium insidiosum;temperate;12.5;10.4;14.7;9459;148592;species;marine+brackish;OBIS;2026-12-03
+Monopylephorus rubroniveus;Monopylephorus rubroniveus;warm;21.8;13.0;24.4;126;137551;species;marine+brackish;OBIS;2026-12-03
+Monstrilla helgolandica;Monstrilla helgolandica;cold;7.9;5.6;12.7;34;1381786;species;marine;OBIS;2026-12-03
+Mrakia gelida;Mrakia gelida;unknown;;;;0;;;;OBIS;2026-12-03
+Mucor hiemalis_Mucor nidicola;Mucor hiemalis / Mucor nidicola;;;;;;;;;;
+Mya arenaria;Mya arenaria;temperate;12.1;8.5;14.5;74086;140430;species;marine;OBIS;2026-12-03
+Mycocalicium subtile;Mycocalicium subtile;unknown;;;;0;;;;OBIS;2026-12-03
+Myoxocephalus_scorpius;Myoxocephalus scorpius;cold;7.6;5.5;9.8;849583;127203;species;marine+brackish;OBIS;2026-12-03
+Mytilus;Mytilus;temperate;11.2;6.3;14.8;208109;138228;genus;marine;OBIS;2026-12-03
+Mytilus edulis;Mytilus edulis;temperate;11.0;6.3;14.3;158872;140480;species;marine;OBIS;2026-12-03
+Mytilus edulis complex sp. DC-2011_Mytilus edulis_Mytilus trossulus_Mytilus sp. 200216_13B;Mytilus edulis complex sp. DC-2011 / Mytilus edulis / Mytilus trossulus / Mytilus sp. 200216_13B;;;;;;;;;;
+Mytilus edulis_Mytilus edulis complex sp. DC-2011;Mytilus edulis / Mytilus edulis complex sp. DC-2011;;;;;;;;;;
+Mytilus edulis_Mytilus edulis complex sp. DC-2011_Mytilus trossulus_Mytilus sp. 200216_13B;Mytilus edulis / Mytilus edulis complex sp. DC-2011 / Mytilus trossulus / Mytilus sp. 200216_13B;;;;;;;;;;
+Mytilus edulis_Mytilus galloprovincialis;Mytilus edulis / Mytilus galloprovincialis;;;;;;;;;;
+Mytilus edulis_Mytilus sp. 200216_13B;Mytilus edulis / Mytilus sp. 200216_13B;;;;;;;;;;
+Mytilus edulis_Mytilus sp. ME10;Mytilus edulis / Mytilus sp. ME10;;;;;;;;;;
+Mytilus edulis_Mytilus sp. ME10_Mytilus galloprovincialis_Mytilus sp.;Mytilus edulis / Mytilus sp. ME10 / Mytilus galloprovincialis / Mytilus sp.;;;;;;;;;;
+Mytilus edulis_Mytilus trossulus;Mytilus edulis / Mytilus trossulus;;;;;;;;;;
+Mytilus edulis_Mytilus trossulus_Mytilus edulis complex sp. DC-2011;Mytilus edulis / Mytilus trossulus / Mytilus edulis complex sp. DC-2011;;;;;;;;;;
+Mytilus sp. 200216_13B_Mytilus edulis_Mytilus edulis complex sp. DC-2011_Mytilus trossulus;Mytilus sp. 200216_13B / Mytilus edulis / Mytilus edulis complex sp. DC-2011 / Mytilus trossulus;;;;;;;;;;
+Mytilus trossulus_Mytilus edulis complex sp. DC-2011;Mytilus trossulus / Mytilus edulis complex sp. DC-2011;;;;;;;;;;
+Mytilus trossulus_Mytilus edulis complex sp. DC-2011_Mytilus edulis;Mytilus trossulus / Mytilus edulis complex sp. DC-2011 / Mytilus edulis;;;;;;;;;;
+Mytilus trossulus_Mytilus edulis_Mytilus edulis complex sp. DC-2011;Mytilus trossulus / Mytilus edulis / Mytilus edulis complex sp. DC-2011;;;;;;;;;;
+Mytilus trossulus_Mytilus edulis_Mytilus edulis complex sp. DC-2011_Mytilus sp. 200216_13B;Mytilus trossulus / Mytilus edulis / Mytilus edulis complex sp. DC-2011 / Mytilus sp. 200216_13B;;;;;;;;;;
+Mytilus trossulus_Mytilus sp. 200216_13B_Mytilus edulis_Mytilus edulis complex sp. DC-2011;Mytilus trossulus / Mytilus sp. 200216_13B / Mytilus edulis / Mytilus edulis complex sp. DC-2011;;;;;;;;;;
+Nais elinguis;Nais elinguis;unknown;7.8;1.4;13.7;483;137481;species;brackish+freshwater;OBIS;2026-12-03
+Nanomia cara;Nanomia cara;temperate;8.5;5.7;13.2;503;135496;species;marine;OBIS;2026-12-03
+Nassarius nitidus_Tritia reticulata;Nassarius nitidus / Tritia reticulata;;;;;;;;;;
+Nemoura avicularis;Nemoura avicularis;unknown;;;;0;;;;OBIS;2026-12-03
+Nemurella pictetii;Nemurella pictetii;unknown;;;;0;;;;OBIS;2026-12-03
+Neocatenulostroma;Neocatenulostroma;unknown;;;;0;;;;OBIS;2026-12-03
+Neocatenulostroma microsporum;Neocatenulostroma microsporum;unknown;;;;0;;;;OBIS;2026-12-03
+Nephrops;Nephrops;temperate;12.7;10.5;14.9;64077;106863;genus;marine;OBIS;2026-12-03
+Nephrops norvegicus;Nephrops norvegicus;temperate;12.7;10.5;14.8;63783;107254;species;marine;OBIS;2026-12-03
+Nereimyra;Nereimyra;temperate;11.8;6.6;14.7;5825;129314;genus;marine;OBIS;2026-12-03
+Nereimyra punctata;Nereimyra punctata;temperate;11.9;7.3;14.5;5115;130185;species;marine;OBIS;2026-12-03
+Nicolea zostericola;Nicolea zostericola;temperate;11.4;6.3;14.3;1136;131508;species;marine;OBIS;2026-12-03
+Nitrosomonadales;Nitrosomonadales;unknown;20.7;9.8;27.8;89412;569925;order;marine;OBIS;2026-12-03
+Nusuttodinium poecilochroum_Nusuttodinium latum;Nusuttodinium poecilochroum / Nusuttodinium latum;;;;;;;;;;
+Obelia dichotoma_Obelia geniculata_Obelia sp. 2 SL-2013;Obelia dichotoma / Obelia geniculata / Obelia sp. 2 SL-2013;;;;;;;;;;
+Obelia longissima_Obelia sp. 3 SL-2013_Obelia dichotoma;Obelia longissima / Obelia sp. 3 SL-2013 / Obelia dichotoma;;;;;;;;;;
+Obelia sp. 1 SL-2013;Obelia sp. 1 SL-2013;unknown;;;;0;;;;OBIS;2026-12-03
+Oithona similis;Oithona similis;cold;7.7;1.3;16.6;155971;106656;species;marine+brackish+freshwater;OBIS;2026-12-03
+Oncorhynchus_gorbuscha;Oncorhynchus gorbuscha;temperate;8.4;5.7;13.2;29537;127182;species;marine+brackish+freshwater;OBIS;2026-12-03
+Onoba semicostata;Onoba semicostata;temperate;12.4;10.2;14.5;3764;141320;species;marine;OBIS;2026-12-03
+Osmerus_eperlanus;Osmerus eperlanus;temperate;11.1;6.4;14.2;15653;126736;species;marine+brackish+freshwater;OBIS;2026-12-03
+Ostreococcus tauri;Ostreococcus tauri;warm;21.2;11.4;25.7;9351;345497;species;marine;OBIS;2026-12-03
+Pandalus;Pandalus;temperate;11.6;6.6;14.3;1460971;107044;genus;marine;OBIS;2026-12-03
+Pandalus borealis;Pandalus borealis;temperate;8.9;4.0;13.7;20336;107649;species;marine;OBIS;2026-12-03
+Paracalanus;Paracalanus;warm;17.6;10.9;28.1;177143;104196;genus;marine;OBIS;2026-12-03
+Paracalanus parvus;Paracalanus parvus;warm;17.1;13.6;19.4;11589;745865;species;marine+brackish;OBIS;2026-12-03
+Paramoeba pemaquidensis;Paramoeba pemaquidensis;warm;13.1;10.4;23.6;898;120665;species;marine;OBIS;2026-12-03
+Paramphinome;Paramphinome;temperate;10.0;5.0;10.0;43079;;;;OBIS;2026-12-03
+Paramphinome jeffreysii;Paramphinome jeffreysii;temperate;10.8;6.2;14.3;42365;129837;species;marine;OBIS;2026-12-03
+Parmelia squarrosa;Parmelia squarrosa;unknown;;;;0;;;;OBIS;2026-12-03
+Pasiphaea sivado;Pasiphaea sivado;warm;16.5;11.5;19.7;1558;107677;species;marine;OBIS;2026-12-03
+Pectinaria auricoma_Amphictene auricoma;Pectinaria auricoma / Amphictene auricoma;;;;;;;;;;
+Penicillium sp. SPG-F15_Penicillium sp. 162_3FA_Penicillium palitans_Penicillium fuscoglaucum_Penicillium freii_Penicillium caseifulvum_Penicillium camemberti_Penicillium biforme_Penicillium thymicola_Penicillium sp. MB_Penicillium sp. DTU1_Penicillium cavernicola_Penicillium verrucosum_Penicillium polonicum_Penicillium nordicum_fungal sp. LL11_Penicillium sp. SPG-F1_Penicillium sp. 12 BW-2019_Penicillium solitum;Penicillium sp. SPG-F15 / Penicillium sp. 162_3FA / Penicillium palitans / Penicillium fuscoglaucum / Penicillium freii / Penicillium caseifulvum / Penicillium camemberti / Penicillium biforme / Penicillium thymicola / Penicillium sp. MB / Penicillium sp. DTU1 / Penicillium cavernicola / Penicillium verrucosum / Penicillium polonicum / Penicillium nordicum / fungal sp. LL11 / Penicillium sp. SPG-F1 / Penicillium sp. 12 BW-2019 / Penicillium solitum;;;;;;;;;;
+Penilia avirostris;Penilia avirostris;warm;16.8;11.7;21.6;12532;106272;species;marine+brackish+freshwater;OBIS;2026-12-03
+Penilia avirostris_uncultured Jiaozhou Bay zooplankton;Penilia avirostris / uncultured Jiaozhou Bay zooplankton;;;;;;;;;;
+Perca_fluviatilis;Perca fluviatilis;unknown;7.6;5.5;9.7;16777;151353;species;brackish+freshwater;OBIS;2026-12-03
+Peringia;Peringia;unknown;12.3;10.1;14.5;105655;151626;genus;brackish+freshwater;OBIS;2026-12-03
+Phaeocystis cf. pouchetii;Phaeocystis cf. pouchetii;unknown;;;;0;;;;OBIS;2026-12-03
+Phaeocystis globosa;Phaeocystis globosa;warm;20.7;11.4;27.4;37257;160538;species;marine;OBIS;2026-12-03
+Phaeophyscia;Phaeophyscia;unknown;;;;0;1607292;genus;terrestrial;OBIS;2026-12-03
+Philine denticulata;Philine denticulata;temperate;12.3;10.2;14.5;108;1646611;species;marine;OBIS;2026-12-03
+Pholis_gunnellus;Pholis gunnellus;temperate;11.7;7.0;14.3;16550;126996;species;marine+brackish;OBIS;2026-12-03
+Pholoe baltica;Pholoe baltica;temperate;12.4;10.2;14.5;32322;130599;species;marine;OBIS;2026-12-03
+Phoronis muelleri;Phoronis muelleri;temperate;12.4;10.2;14.5;20876;128549;species;marine;OBIS;2026-12-03
+Phoxinus;Phoxinus;unknown;11.9;5.7;22.2;33;154325;genus;brackish+freshwater;OBIS;2026-12-03
+Phoxinus phoxinus_Phoxinus sp. Ex81D6_Phoxinus sp. Ex67E10_Phoxinus sp. Ex73F2_Phoxinus sp. Ex72E2_Phoxinus sp. Ex72E1_Phoxinus sp. Ex63A4_Phoxinus sp. Ex73E11_Phoxinus sp. Ex79B12;Phoxinus phoxinus / Phoxinus sp. Ex81D6 / Phoxinus sp. Ex67E10 / Phoxinus sp. Ex73F2 / Phoxinus sp. Ex72E2 / Phoxinus sp. Ex72E1 / Phoxinus sp. Ex63A4 / Phoxinus sp. Ex73E11 / Phoxinus sp. Ex79B12;;;;;;;;;;
+Phrynorhombus_norvegicus;Phrynorhombus norvegicus;temperate;12.3;10.2;14.5;4746;127147;species;marine;OBIS;2026-12-03
+Phycodrys sp. 1NB;Phycodrys sp. 1NB;unknown;;;;0;;;;OBIS;2026-12-03
+Phyllophora pseudoceranoides;Phyllophora pseudoceranoides;unknown;;;;0;;;;OBIS;2026-12-03
+Phymatolithon cf. laevigatum VP-2016_uncultured Corallinales;Phymatolithon cf. laevigatum VP-2016 / uncultured Corallinales;;;;;;;;;;
+Picochlorum sp. soloecismus;Picochlorum sp. soloecismus;unknown;;;;0;;;;OBIS;2026-12-03
+Platichthys flesus;Platichthys flesus;temperate;11.3;6.5;14.3;288818;127141;species;marine+brackish+freshwater;OBIS;2026-12-03
+Platichthys_flesus;Platichthys flesus;temperate;11.3;6.5;14.3;288818;127141;species;marine+brackish+freshwater;OBIS;2026-12-03
+Platismatia glauca;Platismatia glauca;unknown;;;;0;;;;OBIS;2026-12-03
+Pleopis polyphemoides;Pleopis polyphemoides;temperate;9.2;5.8;18.5;21521;247981;species;marine+brackish;OBIS;2026-12-03
+Pleuronectes_platessa;Pleuronectes platessa;temperate;12.3;10.2;14.5;626835;127143;species;marine+brackish;OBIS;2026-12-03
+Pleuronectidae;Pleuronectidae;unknown;10.8;5.9;14.3;4339100;125579;family;marine+brackish+freshwater;OBIS;2026-12-03
+Podon leuckartii;Podon leuckartii;temperate;8.9;3.0;14.1;9149;106277;species;marine;OBIS;2026-12-03
+Podosira;Podosira;temperate;12.7;10.5;14.8;6087;149059;genus;marine;OBIS;2026-12-03
+Pollachius;Pollachius;temperate;9.6;5.9;13.9;264388;125736;genus;marine;OBIS;2026-12-03
+Pollachius_pollachius;Pollachius pollachius;temperate;11.8;7.2;14.4;22986;126440;species;marine;OBIS;2026-12-03
+Pollachius_virens;Pollachius virens;temperate;9.3;5.8;13.8;241237;126441;species;marine;OBIS;2026-12-03
+Polyarthra dolichoptera;Polyarthra dolichoptera;unknown;;;;0;135042;species;freshwater;OBIS;2026-12-03
+Polydora;Polydora;temperate;10.0;10.0;10.0;43858;;;;OBIS;2026-12-03
+Polydora cornuta;Polydora cornuta;temperate;12.5;10.4;14.7;23555;131143;species;marine;OBIS;2026-12-03
+Polydora onagawaensis;Polydora onagawaensis;cold;7.6;5.5;9.7;60;1611501;species;marine;OBIS;2026-12-03
+Polynucleobacter;Polynucleobacter;unknown;;;;0;;;;OBIS;2026-12-03
+Polynucleobacter sp. Adler-ghost;Polynucleobacter sp. Adler-ghost;unknown;;;;0;;;;OBIS;2026-12-03
+Pomatoschistus;Pomatoschistus;temperate;12.4;10.1;14.7;73080;125999;genus;marine+brackish+freshwater;OBIS;2026-12-03
+Pomatoschistus_microps;Pomatoschistus microps;temperate;12.6;10.5;14.7;5975;126927;species;marine+brackish+freshwater;OBIS;2026-12-03
+Pomatoschistus_minutus;Pomatoschistus minutus;temperate;12.3;10.0;14.6;27045;126928;species;marine+brackish;OBIS;2026-12-03
+Pomatoschistus_pictus;Pomatoschistus pictus;temperate;12.5;10.3;14.8;3827;126930;species;marine;OBIS;2026-12-03
+Pontophilus;Pontophilus;temperate;9.1;5.0;15.3;6320;107011;genus;marine;OBIS;2026-12-03
+Pontophilus norvegicus;Pontophilus norvegicus;cold;7.6;3.4;12.2;4297;107563;species;marine;OBIS;2026-12-03
+Prionospio fallax;Prionospio fallax;temperate;12.3;10.0;14.5;21887;131157;species;marine;OBIS;2026-12-03
+Prorocentrum;Prorocentrum;warm;15.8;10.4;25.7;364324;109566;genus;marine+brackish+freshwater;OBIS;2026-12-03
+Prorocentrum pervagatum_Prorocentrum sp. S8-82_Prorocentrum sp. S8-27_Prorocentrum sp. S8-88_Prorocentrum sp. S8-95_Prorocentrum minimum_Prorocentrum micans_Prorocentrum sp. ES11-88_uncultured dinoflagellate;Prorocentrum pervagatum / Prorocentrum sp. S8-82 / Prorocentrum sp. S8-27 / Prorocentrum sp. S8-88 / Prorocentrum sp. S8-95 / Prorocentrum minimum / Prorocentrum micans / Prorocentrum sp. ES11-88 / uncultured dinoflagellate;;;;;;;;;;
+Protoperidinium cf. depressum;Protoperidinium cf. depressum;unknown;;;;0;;;;OBIS;2026-12-03
+Protoperidinium cf. depressum_uncultured dinoflagellate;Protoperidinium cf. depressum / uncultured dinoflagellate;;;;;;;;;;
+Protoperidinium cf. depressum_uncultured dinoflagellate_Thoracosphaera heimii;Protoperidinium cf. depressum / uncultured dinoflagellate / Thoracosphaera heimii;;;;;;;;;;
+Pseudamussium peslutrae_Pseudamussium clavatum;Pseudamussium peslutrae / Pseudamussium clavatum;;;;;;;;;;
+Pseudo-nitzschia;Pseudo-nitzschia;warm;13.5;9.4;21.9;430658;149151;genus;marine;OBIS;2026-12-03
+Pseudocalanus acuspes;Pseudocalanus acuspes;cold;7.0;3.1;9.4;5516;104514;species;marine;OBIS;2026-12-03
+Pseudocalanus elongatus;Pseudocalanus elongatus;temperate;11.3;6.0;18.1;127964;104515;species;marine;OBIS;2026-12-03
+Pseudochattonella farcimen;Pseudochattonella farcimen;warm;13.9;10.3;24.9;1519;531467;species;marine;OBIS;2026-12-03
+Pseudoscourfieldia marina_Pycnococcus provasolii;Pseudoscourfieldia marina / Pycnococcus provasolii;;;;;;;;;;
+Psychrobacter;Psychrobacter;warm;21.5;11.1;27.6;39777;393048;genus;marine;OBIS;2026-12-03
+Pylaiella;Pylaiella;temperate;8.2;5.6;13.7;12790;157186;genus;marine+brackish+freshwater;OBIS;2026-12-03
+Pylaiella littoralis_Pylaiella sp. 1littoralis;Pylaiella littoralis / Pylaiella sp. 1littoralis;;;;;;;;;;
+Pylaiella washingtoniensis;Pylaiella washingtoniensis;temperate;8.5;5.2;13.4;84;373984;species;marine;OBIS;2026-12-03
+Pythiales;Pythiales;unknown;14.6;10.3;26.1;6170;172236;order;marine+freshwater+terrestrial;OBIS;2026-12-03
+Ralfsia robertii_Pseudoralfsia verrucosa;Ralfsia robertii / Pseudoralfsia verrucosa;;;;;;;;;;
+Rana temporaria;Rana temporaria;unknown;;;;0;1488291;species;freshwater+terrestrial;OBIS;2026-12-03
+Raniceps_raninus;Raniceps raninus;temperate;12.0;8.1;14.4;473;126442;species;marine+brackish;OBIS;2026-12-03
+Rattus norvegicus;Rattus norvegicus;unknown;;;;0;993634;species;terrestrial;OBIS;2026-12-03
+Rheocricotopus;Rheocricotopus;unknown;;;;0;;;;OBIS;2026-12-03
+Rhodobacteraceae bacterium Araon29;Rhodobacteraceae bacterium Araon29;unknown;;;;0;;;;OBIS;2026-12-03
+Rhodothamniella floridula;Rhodothamniella floridula;temperate;12.6;10.5;14.7;3443;145777;species;marine;OBIS;2026-12-03
+Rhodotorula graminis_Rhodotorula diobovata_Rhodotorula babjevae;Rhodotorula graminis / Rhodotorula diobovata / Rhodotorula babjevae;;;;;;;;;;
+Rhodotorula sp. CCFEE 5036_Brevundimonas sp. Br13_Rhodotorula mucilaginosa_Rhodotorula sp. J31;Rhodotorula sp. CCFEE 5036 / Brevundimonas sp. Br13 / Rhodotorula mucilaginosa / Rhodotorula sp. J31;;;;;;;;;;
+Rhodotorula sp. J31_Rhodotorula sp. CCFEE 5036_Brevundimonas sp. Br13_Rhodotorula mucilaginosa;Rhodotorula sp. J31 / Rhodotorula sp. CCFEE 5036 / Brevundimonas sp. Br13 / Rhodotorula mucilaginosa;;;;;;;;;;
+Rhombognathides pascens;Rhombognathides pascens;unknown;;;;0;115012;species;marine+brackish;OBIS;2026-12-03
+Rutilus;Rutilus;unknown;7.5;5.5;9.5;12395;154332;genus;brackish+freshwater;OBIS;2026-12-03
+Rutilus_rutilus;Rutilus rutilus;unknown;7.5;5.5;9.5;12395;154333;species;brackish+freshwater;OBIS;2026-12-03
+Salmo;Salmo;cold;7.5;5.5;9.5;1128525;126141;genus;marine+brackish+freshwater;OBIS;2026-12-03
+Salmo trutta_Salmo trutta fario;Salmo trutta / Salmo trutta fario;;;;;;;;;;
+Salmo_salar;Salmo salar;cold;7.5;5.5;9.5;250336;127186;species;marine+brackish+freshwater;OBIS;2026-12-03
+Salmo_trutta;Salmo trutta;cold;7.5;5.5;9.5;878064;127187;species;marine+brackish+freshwater;OBIS;2026-12-03
+Sardina_pilchardus;Sardina pilchardus;warm;14.7;10.9;19.1;21255;126421;species;marine+brackish+freshwater;OBIS;2026-12-03
+Sarsia lovenii;Sarsia lovenii;temperate;8.9;5.6;13.6;30;117483;species;marine;OBIS;2026-12-03
+Scalibregma inflatum;Scalibregma inflatum;temperate;12.1;8.3;14.6;36254;130980;species;marine;OBIS;2026-12-03
+Scolelepis foliosa;Scolelepis foliosa;temperate;12.4;10.2;14.5;2544;334741;species;marine;OBIS;2026-12-03
+Scoloplos armiger;Scoloplos armiger;temperate;12.3;10.1;14.5;116989;130537;species;marine;OBIS;2026-12-03
+Scomber_scombrus;Scomber scombrus;temperate;11.9;6.8;16.0;354766;127023;species;marine+brackish;OBIS;2026-12-03
+Scophthalmus_maximus;Scophthalmus maximus;temperate;11.9;7.7;14.4;29143;127149;species;marine+brackish;OBIS;2026-12-03
+Scophthalmus_rhombus;Scophthalmus rhombus;temperate;12.5;10.4;14.6;16565;127150;species;marine;OBIS;2026-12-03
+Scrippsiella sp. DINOB785-08_Thoracosphaera heimii_Alexandrium tamarense_Alexandrium sp. CCMP2079_Alexandrium sp. CCMP2080_Alexandrium sp. CCMP2724_Alexandrium pseudogonyaulax_Alexandrium minutum_Alexandrium sp. RFS-2009a_Alexandrium fundyense_Alexandrium concavum;Scrippsiella sp. DINOB785-08 / Thoracosphaera heimii / Alexandrium tamarense / Alexandrium sp. CCMP2079 / Alexandrium sp. CCMP2080 / Alexandrium sp. CCMP2724 / Alexandrium pseudogonyaulax / Alexandrium minutum / Alexandrium sp. RFS-2009a / Alexandrium fundyense / Alexandrium concavum;;;;;;;;;;
+Scyliorhinus_canicula;Scyliorhinus canicula;temperate;12.7;10.5;14.9;296906;105814;species;marine;OBIS;2026-12-03
+Segatella;Segatella;unknown;;;;0;;;;OBIS;2026-12-03
+Semibalanus balanoides;Semibalanus balanoides;temperate;11.3;6.3;14.3;21582;106210;species;marine;OBIS;2026-12-03
+Sepiola atlantica_Sepietta oweniana_Sepietta neglecta;Sepiola atlantica / Sepietta oweniana / Sepietta neglecta;;;;;;;;;;
+Skeletonema marinoi_Skeletonema costatum_Skeletonema dohrnii;Skeletonema marinoi / Skeletonema costatum / Skeletonema dohrnii;;;;;;;;;;
+Solea_solea;Solea solea;temperate;12.5;10.5;14.6;173897;127160;species;marine+brackish;OBIS;2026-12-03
+Spinachia_spinachia;Spinachia spinachia;temperate;11.8;7.2;14.4;3730;126508;species;marine+brackish;OBIS;2026-12-03
+Spio;Spio;temperate;10.0;10.0;10.0;60827;;;;OBIS;2026-12-03
+Spiophanes bombyx_Spiophanes cf. bombyx VVP-2020;Spiophanes bombyx / Spiophanes cf. bombyx VVP-2020;;;;;;;;;;
+Sprattus_sprattus;Sprattus sprattus;temperate;11.8;7.2;14.4;314355;126425;species;marine+brackish;OBIS;2026-12-03
+Squamamoeba japonica;Squamamoeba japonica;temperate;12.4;10.2;14.5;37;761218;species;marine;OBIS;2026-12-03
+Stephanopyxis turris;Stephanopyxis turris;warm;15.0;10.0;20.0;5703;;;;OBIS;2026-12-03
+Sthenelais limicola;Sthenelais limicola;temperate;12.5;10.4;14.6;17383;131077;species;marine;OBIS;2026-12-03
+Strongylocentrotus droebachiensis_Strongylocentrotus sp. EAC01_Strongylocentrotus pallidus;Strongylocentrotus droebachiensis / Strongylocentrotus sp. EAC01 / Strongylocentrotus pallidus;;;;;;;;;;
+Suberitidae;Suberitidae;unknown;12.6;6.9;22.2;21174;131676;family;marine;OBIS;2026-12-03
+Sundstroemia setigera;Sundstroemia setigera;warm;13.4;10.4;22.9;49941;1590706;species;marine;OBIS;2026-12-03
+Symphodus_melops;Symphodus melops;temperate;12.2;9.0;14.6;14919;273571;species;marine;OBIS;2026-12-03
+Synchaeta baltica_Evadne sp.;Synchaeta baltica / Evadne sp.;;;;;;;;;;
+Synchaeta cf. tremula/oblonga UO-2012;Synchaeta cf. tremula/oblonga UO-2012;unknown;;;;0;;;;OBIS;2026-12-03
+Synchaeta gyrina;Synchaeta gyrina;temperate;10.5;6.1;14.8;24;135054;species;marine+brackish;OBIS;2026-12-03
+Synchaeta oblonga_Synchaeta sp. WM-2017c_Synchaeta sp. AMD-2002_Synchaeta cf. tremula/oblonga UO-2012;Synchaeta oblonga / Synchaeta sp. WM-2017c / Synchaeta sp. AMD-2002 / Synchaeta cf. tremula/oblonga UO-2012;;;;;;;;;;
+Synchaeta vorax;Synchaeta vorax;temperate;12.2;8.8;14.6;651;135067;species;marine+brackish;OBIS;2026-12-03
+Syngnathus_acus;Syngnathus acus;temperate;12.6;10.4;14.7;12600;127387;species;marine+brackish;OBIS;2026-12-03
+Syngnathus_rostellatus;Syngnathus rostellatus;temperate;12.5;10.4;14.5;6808;127389;species;marine+brackish;OBIS;2026-12-03
+Syngnathus_typhle;Syngnathus typhle;temperate;12.5;7.8;17.8;2776;127393;species;marine+brackish;OBIS;2026-12-03
+Synura petersenii;Synura petersenii;unknown;;;;0;571647;species;freshwater;OBIS;2026-12-03
+Tachidius discipes;Tachidius discipes;temperate;12.4;10.3;14.5;562;157725;species;marine+brackish;OBIS;2026-12-03
+Takayama acrotrocha_uncultured Kareniaceae_Karlodinium veneficum;Takayama acrotrocha / uncultured Kareniaceae / Karlodinium veneficum;;;;;;;;;;
+Taurulus;Taurulus;temperate;12.3;10.1;14.5;12356;126153;genus;marine+brackish;OBIS;2026-12-03
+Taurulus_bubalis;Taurulus bubalis;temperate;12.3;10.1;14.5;12344;127204;species;marine+brackish;OBIS;2026-12-03
+Teleaulax;Teleaulax;temperate;11.3;6.2;22.9;162030;106285;genus;marine;OBIS;2026-12-03
+Teleaulax amphioxeia;Teleaulax amphioxeia;temperate;12.9;7.5;23.5;35676;106306;species;marine;OBIS;2026-12-03
+Temora;Temora;temperate;11.3;6.0;20.9;297281;104241;genus;marine;OBIS;2026-12-03
+Temora longicornis;Temora longicornis;temperate;10.5;5.8;14.2;245214;104878;species;marine;OBIS;2026-12-03
+Thalassionema;Thalassionema;warm;13.2;8.6;19.8;179767;149092;genus;marine+freshwater;OBIS;2026-12-03
+Thalassiosira nordenskioeldii;Thalassiosira nordenskioeldii;temperate;11.6;5.7;14.5;13728;148931;species;marine;OBIS;2026-12-03
+Thoracosphaera heimii_Scrippsiella sp. CS-295/A_Scrippsiella sp. DINOB785-08_Azadinium dalianense_Azadinium cf. poporum HJ-2011_Azadinium poporum_Peridinium sp. ES4-25_Peridinium sp. ES18-113_Peridinium sp. ES18-115_Peridinium sp. ES18-120_Peridinium sp. ES18-117_Peridinium sp. ES18-116_uncultured Thecadinium_Scrippsiella precaria;Thoracosphaera heimii / Scrippsiella sp. CS-295/A / Scrippsiella sp. DINOB785-08 / Azadinium dalianense / Azadinium cf. poporum HJ-2011 / Azadinium poporum / Peridinium sp. ES4-25 / Peridinium sp. ES18-113 / Peridinium sp. ES18-115 / Peridinium sp. ES18-120 / Peridinium sp. ES18-117 / Peridinium sp. ES18-116 / uncultured Thecadinium / Scrippsiella precaria;;;;;;;;;;
+Thunnus_alalunga;Thunnus alalunga;warm;15.0;10.0;25.0;104083;;;;OBIS;2026-12-03
+Trachinus_draco;Trachinus draco;warm;13.6;10.7;18.7;16456;127082;species;marine;OBIS;2026-12-03
+Trebouxia;Trebouxia;unknown;21.1;9.5;24.4;488;600783;genus;freshwater+terrestrial;OBIS;2026-12-03
+Trebouxia aggregata;Trebouxia aggregata;unknown;;;;0;615536;species;terrestrial;OBIS;2026-12-03
+Trebouxia aggregata_Trebouxia sp. SL0000003;Trebouxia aggregata / Trebouxia sp. SL0000003;;;;;;;;;;
+Trisopterus_esmarkii;Trisopterus esmarkii;temperate;12.1;8.2;14.4;189684;126444;species;marine;OBIS;2026-12-03
+Trisopterus_minutus;Trisopterus minutus;temperate;12.5;10.4;14.7;201508;126446;species;marine;OBIS;2026-12-03
+Tulasnella;Tulasnella;unknown;;;;0;;;;OBIS;2026-12-03
+Tulasnella sp. JGI-2019a;Tulasnella sp. JGI-2019a;unknown;;;;0;;;;OBIS;2026-12-03
+Turdus pilaris;Turdus pilaris;unknown;;;;0;558604;species;terrestrial;OBIS;2026-12-03
+Turritella communis_Turritellinella tricarinata;Turritella communis / Turritellinella tricarinata;;;;;;;;;;
+uncultured diatom;uncultured diatom;unknown;;;;0;;;;OBIS;2026-12-03
+uncultured dinoflagellate;uncultured dinoflagellate;unknown;;;;0;;;;OBIS;2026-12-03
+uncultured dinoflagellate_Gymnodinium sp. NVA/RUS/2008;uncultured dinoflagellate / Gymnodinium sp. NVA/RUS/2008;;;;;;;;;;
+uncultured dinoflagellate_Margalefidinium polykrikoides;uncultured dinoflagellate / Margalefidinium polykrikoides;;;;;;;;;;
+uncultured dinoflagellate_Protoceratium reticulatum_Lingulaulax polyedra;uncultured dinoflagellate / Protoceratium reticulatum / Lingulaulax polyedra;;;;;;;;;;
+uncultured dinoflagellate_Protodinium simplex;uncultured dinoflagellate / Protodinium simplex;;;;;;;;;;
+uncultured dinoflagellate_uncultured Kareniaceae_Alexandrium tamarense_Alexandrium sp. CCMP2079_Alexandrium sp. CCMP2080_Alexandrium sp. CCMP2724_Alexandrium pseudogonyaulax_Alexandrium minutum_Alexandrium sp. RFS-2009a;uncultured dinoflagellate / uncultured Kareniaceae / Alexandrium tamarense / Alexandrium sp. CCMP2079 / Alexandrium sp. CCMP2080 / Alexandrium sp. CCMP2724 / Alexandrium pseudogonyaulax / Alexandrium minutum / Alexandrium sp. RFS-2009a;;;;;;;;;;
+uncultured Kareniaceae;uncultured Kareniaceae;unknown;;;;0;;;;OBIS;2026-12-03
+uncultured Kareniaceae_uncultured dinoflagellate;uncultured Kareniaceae / uncultured dinoflagellate;;;;;;;;;;
+uncultured Kareniaceae_uncultured dinoflagellate_Karlodinium sp. RS-24;uncultured Kareniaceae / uncultured dinoflagellate / Karlodinium sp. RS-24;;;;;;;;;;
+uncultured Pseudomonadota bacterium;uncultured Pseudomonadota bacterium;unknown;;;;0;;;;OBIS;2026-12-03
+Verruca stroemia;Verruca stroemia;temperate;12.4;10.2;14.5;7246;106257;species;marine;OBIS;2026-12-03
+Vexillifera kereti;Vexillifera kereti;unknown;;;;0;;;;OBIS;2026-12-03
+Wolbachia endosymbiont of Frankliniella intonsa_Wolbachia endosymbiont (group B) of Camptogramma bilineatum_Erebia montana_Wolbachia endosymbiont (group B) of Athalia cordata_Wolbachia endosymbiont of Diaphorina citri_Wolbachia endosymbiont (group A) of Limnophora tigrina_Wolbachia endosymbiont (group B) of Longitarsus flavicornis;Wolbachia endosymbiont of Frankliniella intonsa / Wolbachia endosymbiont (group B) of Camptogramma bilineatum / Erebia montana / Wolbachia endosymbiont (group B) of Athalia cordata / Wolbachia endosymbiont of Diaphorina citri / Wolbachia endosymbiont (group A) of Limnophora tigrina / Wolbachia endosymbiont (group B) of Longitarsus flavicornis;;;;;;;;;;
+Woloszynskia;Woloszynskia;warm;21.9;9.0;28.5;3498;109492;genus;marine+freshwater;OBIS;2026-12-03
+Woloszynskia sp. ES1-2_Biecheleria cincta_Woloszynskia sp. CS-341_Woloszynskia sp. S4-35_uncultured Woloszynskia_uncultured dinoflagellate;Woloszynskia sp. ES1-2 / Biecheleria cincta / Woloszynskia sp. CS-341 / Woloszynskia sp. S4-35 / uncultured Woloszynskia / uncultured dinoflagellate;;;;;;;;;;
+Zeugopterus_punctatus;Zeugopterus punctatus;temperate;12.4;10.2;14.6;3001;127151;species;marine;OBIS;2026-12-03
+Zymoseptoria tritici;Zymoseptoria tritici;unknown;;;;0;;;;OBIS;2026-12-03

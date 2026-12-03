@@ -8,6 +8,8 @@ raw_data.csv
 names_to_remove.txt
 # raw answers saved by fetch_taxon_names.py --debug-dir
 debug/
+# Nortaxa download used by fetch_taxon_names.py (re-downloaded weekly)
+cache/
 
 # ---- intermediate / junk ----
 # per-project sanitized files (the merged result is in docs/)

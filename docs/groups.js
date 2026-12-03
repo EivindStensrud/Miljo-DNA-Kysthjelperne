@@ -415,32 +415,33 @@ function downloadBlob(filename, blob) {
 
 const activeGroupUnits = () => locGroups.map(g => groupUnits.get(`gr|${g.id}`)).filter(u => u && u.samples.length);
 const taxNo = taxon => (taxonNames.get(taxon) || {}).no || '';
+const taxEn = taxon => (taxonNames.get(taxon) || {}).en || '';
 
 function speciesPerSampleRows(units) {
-    const out = [['group', 'campaign', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'low_read_sample', 'scientific_name', 'norwegian_name', 'reads', 'share_of_identified_reads_percent']];
+    const out = [['group', 'campaign', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'low_read_sample', 'scientific_name', 'norwegian_name', 'english_name', 'alien_species_list_2023', 'reads', 'share_of_identified_reads_percent']];
     units.forEach(u => u.samples.forEach(s => {
         const m = speciesOf(s.uid), total = [...m.values()].reduce((a, b) => a + b, 0);
         [...m.entries()].sort((a, b) => b[1] - a[1]).forEach(([taxon, reads]) => out.push([
             u.name, campaignOf(s.project).title, s.id, s.date || '', s.area, s.lat, s.lng, s.seqFlag ? 'yes' : '',
-            taxonSci(taxon), taxNo(taxon), reads, (100 * reads / total).toFixed(3)]));
+            taxonSci(taxon), taxNo(taxon), taxEn(taxon), alienCsv(taxon), reads, (100 * reads / total).toFixed(3)]));
     }));
     return out;
 }
 
 function speciesSummaryRows(units) {
-    const out = [['group', 'scientific_name', 'norwegian_name', 'locations_found', 'locations_total', 'samples_found', 'samples_total', 'mean_share_of_reads_percent', 'total_reads']];
+    const out = [['group', 'scientific_name', 'norwegian_name', 'english_name', 'alien_species_list_2023', 'locations_found', 'locations_total', 'samples_found', 'samples_total', 'mean_share_of_reads_percent', 'total_reads']];
     units.forEach(u => {
         const gs = groupSpecies(u);
-        gs.rows.forEach(r => out.push([u.name, taxonSci(r.taxon), taxNo(r.taxon), r.nLoc, gs.nLoc, r.nSamp, gs.nSamp, (100 * r.share).toFixed(3), r.reads]));
+        gs.rows.forEach(r => out.push([u.name, taxonSci(r.taxon), taxNo(r.taxon), taxEn(r.taxon), alienCsv(r.taxon), r.nLoc, gs.nLoc, r.nSamp, gs.nSamp, (100 * r.share).toFixed(3), r.reads]));
     });
     return out;
 }
 
 function nutrientRows(units) {
     const out = [['group', 'campaign', 'sample_id', 'date', 'area', 'latitude', 'longitude', 'total_n_mg_per_l', 'organic_carbon_mg_per_l', 'total_p_ug_per_l', 'total_p_detection_flag',
-        'salinity_ppt', 'conductivity_ms_per_cm', 'nutrient_group', 'values_flagged_as_unreliable']];
+        'salinity_ppt', 'conductivity_ms_per_cm', 'nutrient_group', 'values_flagged_as_unreliable', ...NUTRIENT_CSV_HEADER]];
     units.forEach(u => u.samples.forEach(s => out.push([
-        u.name, campaignOf(s.project).title, s.id, s.date || '', s.area, s.lat, s.lng, s.tn, s.toc, s.totp, s.totpFlag, s.salinity, s.cond, s.group, [...s.qc].join(';')])));
+        u.name, campaignOf(s.project).title, s.id, s.date || '', s.area, s.lat, s.lng, s.tn, s.toc, s.totp, s.totpFlag, s.salinity, s.cond, s.group, [...s.qc].join(';'), ...nutrientCsvCells(s)])));
     return out;
 }
 
@@ -461,7 +462,10 @@ function readmeText(units, choice) {
         '                         Samples with very few reads (low_read_sample = yes in the other file) are left out of this summary.');
     if (choice !== 'species') lines.push(
         '  nutrients.csv          one row per sample: total nitrogen, organic carbon, total phosphorus, salinity, conductivity.',
-        '                         Values listed in the last column were flagged as unreliable and are left out of the dashboard statistics.');
+        '                         Values listed in values_flagged_as_unreliable are left out of the dashboard statistics.',
+        '                         total_n_class / total_p_class: status class of the single sample by the Norwegian limits for coastal water',
+        '                         (Veileder 02:2018, salinity 18+; summer limits June-August, winter limits December-February, months in',
+        '                         between: indicative limits). An indication, not an official status.');
     lines.push('', 'Notes: semicolon-separated CSV, UTF-8. Coordinates are rounded. eDNA shows presence, not numbers of animals; read counts are not',
         'corrected for sequencing depth. No names or sampler identities are included. Contact: eivisten@uio.no');
     return lines.join('\r\n');

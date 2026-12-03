@@ -92,11 +92,19 @@
      python build_edna_dataset.py --all
      python build_edna_dataset.py --forget "Ola Nordmann"    erase a person from registry AND all public rows
 
- fetch_taxon_names.py  Norwegian species names from Artsdatabanken -> docs/taxon_names.csv
-     python fetch_taxon_names.py                 look up new / unchecked species (needs internet)
+ fetch_taxon_names.py  Norwegian and English species names -> docs/taxon_names.csv
+     Prints a list of names in your data that the registers call by another (accepted) name (synonyms).
+     English names (column english_name; shown when the page is in English, else the Norwegian name):
+     Nortaxa/Artsdatabanken if they have one, then WoRMS, then GBIF. Type your own in english_name to override.
+     Sources in this order: 1 Nortaxa (Artsdatabanken's name register, ONE download, cached in cache/nortaxa.zip
+     for 7 days), 2 Artsdatabanken Taxon API, 3 WoRMS (status 'worms'). Names you type yourself are never overwritten.
+     python fetch_taxon_names.py --test-sources  check which sources work from this computer (changes nothing)
+     python fetch_taxon_names.py                 look up new / unchecked species, and retry 'error' rows (needs internet)
+     python fetch_taxon_names.py --nortaxa x.zip if the download is refused: get the zip in a browser from
+                                                 https://ipt.artsdatabanken.no/resource?r=artsnavnebase ("Data as a DwC-A file")
      python fetch_taxon_names.py --offline       only add new species to the list
-     python fetch_taxon_names.py --retry         try again for not_found / error rows
-     python fetch_taxon_names.py --debug-dir debug    save the raw answers (if names cannot be read)
+     python fetch_taxon_names.py --retry         also try again for not_found / no_norwegian_name rows
+     python fetch_taxon_names.py --debug-dir debug    save the raw web answers (if names cannot be read)
    Type missing names yourself in the norwegian_name column; manual names are never overwritten.
    The status column says where a name came from (artsdatabanken / manual / unverified / ...).
 
@@ -384,3 +392,63 @@
           the campaign and the date range. Nothing is sent to a server; the link contains only coordinates and group names.
         * Pooled groups mix target groups (fish / all organisms) when a campaign filter is not set: a warning is shown.
         * New text in groups.js is translated like the rest (section 13); ?i18n=debug now also scans groups.js.
+
+15. NUTRIENT STATUS CLASSES  (docs/nutrients.js)
+   Total N and Total P of every sample get a status class (Very good / Good / Moderate / Poor / Very poor) by the Norwegian
+   limits for coastal water (Veileder 02:2018, "traffic light" table for the Oslofjord, salinity 18+).
+        * Limits are at the top of docs/nutrients.js (NUTRIENT_LIMITS, µg/L). Summer limits = June-August, winter limits =
+          December-February. BETWEEN_SEASONS decides the months in between: 'interpolate' (gradual shift, default),
+          'average' (plain average of winter and summer limits) or 'none' (not classified). These classes are indicative.
+        * Not classified: samples without a date (season unknown), flagged values, no measurement. "<2" for Total P = Very good.
+        * A value exactly on a limit goes to the poorer class (except the last limit: "> 800").
+        * Shown as: map colours "Total N class" / "Total P class", the point tooltip, the sample / location details, two cards in
+          the sidebar statistics, extra columns in the group download, and the tab "Nutrients" in the explorer:
+          status by years / seasons / months / areas / own groups, a table areas x time, and all values through the year on top
+          of the class limits. "Typical class" = the middle class of the samples.
+        * The official method classifies the seasonal AVERAGE of a water body; single samples are only an indication.
+        * Calculated in the browser from tn_mgl, totp_ugl and date: no rebuild of the data is needed.
+
+16. SPECIES PHOTOS  (fetch_taxon_photos.py -> docs/img/species/, docs/taxon_photos.csv, docs/photo_credits.html)
+   One small square photo (160 px, shown at 40 px) in front of the species name. Only openly licensed photos
+   (CC0, public domain, CC BY, CC BY-SA); hover = photographer and licence, click = the photo's source page,
+   footer link "Species photos: photographers and licences" = docs/photo_credits.html (the licences require it).
+        python fetch_taxon_photos.py --test-sources    check GBIF and Wikimedia Commons from this computer
+        python fetch_taxon_photos.py                   photos for species that have none (run after fetch_taxon_names.py)
+        python fetch_taxon_photos.py --retry           also try again where nothing was found
+   Order: your own photo (photos_manual/<Scientific name>.jpg, fill photographer + license in taxon_photos.csv)
+          -> Norwegian observations via GBIF -> Swedish observations via GBIF -> Wikimedia Commons.
+   A wrong photo: set status "blocked" in docs/taxon_photos.csv (skipped from then on) or add your own.
+   Needs Pillow (pip install pillow). Commit docs/img/species/, docs/taxon_photos.csv and docs/photo_credits.html.
+
+17. ALIEN SPECIES  (match_alien_species.py -> docs/alien_species.csv)
+   Species on Fremmedartslista 2023 (Artsdatabanken) get a coloured badge next to the name ("Fremmed art · SE",
+   click = the assessment), a red box at the top of the species list of a location, and a column in the downloads.
+   Mixed LCA hits where ONE of the candidate species is on the list get "Kanskje fremmed" (maybe alien).
+        1. Export the list: https://lister.artsdatabanken.no/fremmedartslista/2023 -> "Eksporter" (clear the filters
+           first for all species groups) -> save as reference/fremmedartslista-2023.xlsx (public data, commit it).
+        2. python match_alien_species.py        (after fetch_taxon_names.py; also when new species are added)
+   Mainland assessments ("Fastlands-Norge med havområder") are used; Svalbard only when there is no mainland one.
+   "Ikke fremmed" and "Tidligere feilbestemt" entries are ignored.
+   Synonyms: every listed name is also looked up in WoRMS (accepted name + synonyms, cached in
+   reference/fremmedartslista_worms.json), so older/newer names than NCBI's still match (--no-worms switches it off).
+
+18. WARM-WATER / COLD-WATER SPECIES  (fetch_species_temperature.py -> docs/species_traits.csv)
+   Species temperature index: the median sea surface temperature (yearly mean, Bio-Oracle) of the OBIS records
+   of the species (OBIS temperature summary; fallback: a sample of 3 000 records) (names checked in WoRMS first, so synonyms count together).
+        warm >= 13 °C, cold <= 7 °C, otherwise temperate; fewer than 20 records = unknown (freshwater/land species).
+        python fetch_species_temperature.py                      new species (after fetch_taxon_names.py)
+        python fetch_species_temperature.py --warm 14 --cold 6   other limits: re-classifies without new lookups
+   On the site: a small "Warm-water · 14.2 °C" / "Cold-water · 3.1 °C" tag under the name (hover for details) and
+   filter buttons above the species list: All / Warm-water / Cold-water / Alien species.
+   Your own value: thermal_group warm/cold/temperate with source "manual" is never overwritten.
+
+19. EXPLORE PANEL  (docs/panel.js)
+   Drag the right edge of the "Explore locations" panel (or use the arrow keys on it) to make it narrower or wider;
+   double-click resets. A narrow panel hides the location list by itself ("Show list" brings it back).
+   "Draw area" next to "Explore locations" on the map starts the area tool directly.
+
+20. ABOUT PAGE  (docs/about.html, linked from the top of the sidebar)
+   Purpose of the site, how to use every feature with worked examples, how to read the results, privacy, a glossary
+   of the scientific terms, sources and contact. Norwegian and English on one page (follows the NO | EN choice).
+   Plain HTML: edit the text directly. Every paragraph exists twice: data-l="no" and data-l="en" - change both.
+   When you change limits (warm/cold, nutrient classes) or add features, update this page too.

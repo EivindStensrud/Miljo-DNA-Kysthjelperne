@@ -436,4 +436,84 @@ I18N.add({
     "Everything": "Alt", "species tables and nutrient data": "artstabeller og næringsdata",
     "Only the public, anonymised data are included (no names, no sampler identities). Several files are delivered as one ZIP file.":
         "Bare de offentlige, anonymiserte dataene er med (ingen navn, ingen identiteter for prøvetakere). Flere filer leveres som én ZIP-fil.",
+    // ---- nutrient status classes (nutrients.js) ----
+    "Very good": "Svært god", "Good": "God", "Moderate": "Moderat", "Poor": "Dårlig", "Very poor": "Svært dårlig", "Not classified": "Ikke klassifisert",
+    "Total N class": "Total-N-klasse", "Total P class": "Total-P-klasse", "Total N: {x}": "Total-N: {x}", "Total P: {x}": "Total-P: {x}",
+    "Total N status": "Total-N-tilstand", "Total P status": "Total-P-tilstand",
+    "typical class": "typisk klasse", "{n:d} classified": "{n} klassifisert", "no samples can be classified": "ingen prøver kan klassifiseres",
+    "summer limits": "sommergrenser", "winter limits": "vintergrenser", "between seasons (indicative)": "mellom sesongene (veiledende)",
+    "Compare nutrients: years, months, areas": "Sammenlign næringsstoffer: år, måneder, områder",
+    "Nutrients": "Næringsstoffer", "Nutrient status": "Næringsstofftilstand",
+    "Each sample is placed in a status class by the Norwegian limits for coastal water (Veileder 02:2018, salinity 18 or more). Summer limits are used for June–August and winter limits for December–February.":
+        "Hver prøve plasseres i en tilstandsklasse etter de norske grensene for kystvann (Veileder 02:2018, saltholdighet 18 eller mer). Sommergrenser brukes for juni–august og vintergrenser for desember–februar.",
+    "The months in between have no official limits: here the limits shift gradually between winter and summer, and those classes are only indicative.":
+        "Månedene imellom har ingen offisielle grenser: her forskyves grensene gradvis mellom vinter og sommer, og disse klassene er bare veiledende.",
+    "The months in between have no official limits: here the average of the winter and summer limits is used, and those classes are only indicative.":
+        "Månedene imellom har ingen offisielle grenser: her brukes gjennomsnittet av vinter- og sommergrensene, og disse klassene er bare veiledende.",
+    "The months in between have no official limits, so samples from those months are not classified.":
+        "Månedene imellom har ingen offisielle grenser, så prøver fra disse månedene klassifiseres ikke.",
+    "Limits (µg/L)": "Grenser (µg/L)", "Summer (June–August)": "Sommer (juni–august)", "Winter (December–February)": "Vinter (desember–februar)",
+    "The official method classifies the seasonal average of a water body. Single samples vary a lot, so read this as an indication and not as an official status.":
+        "Den offisielle metoden klassifiserer sesonggjennomsnittet for en vannforekomst. Enkeltprøver varierer mye, så les dette som en indikasjon og ikke som en offisiell tilstand.",
+    "{a:d} of {b:d} samples are classified.": "{a} av {b} prøver er klassifisert.", "Not classified:": "Ikke klassifisert:",
+    "{n:d} without a date (the season is unknown)": "{n} uten dato (sesongen er ukjent)", "{n:d} with a flagged value": "{n} med flagget verdi",
+    "{n:d} from months between the seasons": "{n} fra måneder mellom sesongene", "{n:d} without a measurement": "{n} uten måling",
+    "{n:d} classified sample has a salinity below 18: the limits fit less well there.": "{n} klassifisert prøve har saltholdighet under 18: grensene passer dårligere der.",
+    "{n:d} classified samples have a salinity below 18: the limits fit less well there.": "{n} klassifiserte prøver har saltholdighet under 18: grensene passer dårligere der.",
+    "No samples can be classified with the current filters.": "Ingen prøver kan klassifiseres med gjeldende filtre.",
+    "Years": "År", "Seasons": "Sesonger", "Months": "Måneder", "My groups": "Mine grupper", "Group": "Gruppe",
+    "Classes of the samples": "Prøvenes klasser", "Typical class": "Typisk klasse", "Median (µg/L)": "Median (µg/L)", "Good or better": "God eller bedre",
+    "Areas are sorted by the median, highest first.": "Områdene er sortert etter median, høyeste først.",
+    "* months between the seasons: indicative limits.": "* måneder mellom sesongene: veiledende grenser.",
+    "Only samples at the locations of your groups are shown.": "Bare prøver fra stedene i gruppene dine vises.",
+    "Typical class = the middle class of the samples. Good or better = share of samples in the classes Very good and Good.":
+        "Typisk klasse = den midterste klassen blant prøvene. God eller bedre = andelen prøver i klassene Svært god og God.",
+    "Areas over time": "Områder over tid", "All areas": "Alle områder", "Unknown area": "Ukjent område",
+    "Number = median in µg/L (number of samples in brackets). Colour = typical class of the samples in the cell. Hover over a cell for the details.":
+        "Tall = median i µg/L (antall prøver i parentes). Farge = typisk klasse for prøvene i cellen. Hold pekeren over en celle for detaljer.",
+    "Through the year": "Gjennom året",
+    "Every sample at its date, on top of the class limits of each month. Colour of the points = year. Click a point to open the sample.":
+        "Hver prøve på sin dato, oppå klassegrensene for hver måned. Fargen på punktene = år. Klikk et punkt for å åpne prøven.",
+    "Values through the year on top of the class limits": "Verdier gjennom året oppå klassegrensene", "µg/L (logarithmic)": "µg/L (logaritmisk)",
+    "Jan": "jan", "Feb": "feb", "Mar": "mar", "Apr": "apr", "May": "mai", "Jun": "jun", "Jul": "jul", "Aug": "aug", "Sep": "sep", "Oct": "okt", "Nov": "nov", "Dec": "des",
+    "Winter {x}": "Vinter {x}", "Spring {n:d}": "Vår {n}", "Summer {n:d}": "Sommer {n}", "Autumn {n:d}": "Høst {n}",
+    "Download nutrient data with classes (CSV)": "Last ned næringsdata med klasser (CSV)",
+    "All samples of the current filters, with the class of Total N and Total P and the limits that were used.": "Alle prøver i gjeldende filtre, med klassen for total-N og total-P og grensene som ble brukt.",
+    "median": "median", "Over time": "Over tid", "Values over time on top of the class limits": "Verdier over tid oppå klassegrensene",
+    "Every sample at its date, on top of the class limits. White line = the median of each month (months with at least {n:d} samples), which shows the trend without being pulled by single odd samples. Click a point to open the sample.":
+        "Hver prøve på sin dato, oppå klassegrensene. Hvit linje = medianen for hver måned (måneder med minst {n} prøver), som viser trenden uten å bli dratt av enkelte avvikende prøver. Klikk et punkt for å åpne prøven.",
+    "Names from Artsdatabanken (Nortaxa), WoRMS and GBIF.": "Navn fra Artsdatabanken (Nortaxa), WoRMS og GBIF.",
+    "Common names: {a:d} of {b:d} ({c:d} in English, the others in Norwegian).": "Artsnavn: {a} av {b} ({c} på engelsk, resten på norsk).",
+    // ---- species photos ----
+    "Photo": "Foto",
+    "Species photos: photographers and licences": "Artsbilder: fotografer og lisenser",
+    "photo of {x} (a species in this genus)": "bilde av {x} (en art i denne slekten)",
+    "photo of {x} (a species in this family)": "bilde av {x} (en art i denne familien)",
+    "photo of {x} (a species in this order)": "bilde av {x} (en art i denne ordenen)",
+    "photo of {x} (a species in this class)": "bilde av {x} (en art i denne klassen)",
+    "photo of {x} (a species in this phylum)": "bilde av {x} (en art i denne rekken)",
+    // ---- alien species (Fremmedartslista 2023) ----
+    "Alien species": "Fremmed art", "Maybe alien": "Kanskje fremmed",
+    "Very high risk": "svært høy risiko", "High risk": "høy risiko", "Potentially high risk": "potensielt høy risiko",
+    "Low risk": "lav risiko", "No known risk": "ingen kjent risiko", "Not risk assessed": "ikke risikovurdert",
+    "On the Norwegian alien species list 2023 (Fremmedartslista): {r} ({c}). {s}.": "På Fremmedartslista 2023: {r} ({c}). {s}.",
+    "One of the possible species ({x}) is on the Norwegian alien species list 2023: {r} ({c}). The marker sequence cannot tell the species apart.":
+        "En av de mulige artene ({x}) står på Fremmedartslista 2023: {r} ({c}). Markørsekvensen kan ikke skille artene fra hverandre.",
+    "Click for the assessment.": "Klikk for vurderingen.",
+    "Alien species (Fremmedartslista 2023)": "Fremmede arter (Fremmedartslista 2023)",
+    "+ {n:d} mixed hit that may be an alien species (see the badges in the table).": "+ {n} blandet treff som kan være en fremmed art (se merkene i tabellen).",
+    "+ {n:d} mixed hits that may be alien species (see the badges in the table).": "+ {n} blandede treff som kan være fremmede arter (se merkene i tabellen).",
+    // ---- panel slider, map buttons, species filters ----
+    "Hide list": "Skjul liste", "Show list": "Vis liste",
+    "Panel width: drag, or use the arrow keys. Double-click resets.": "Panelbredde: dra, eller bruk piltastene. Dobbeltklikk tilbakestiller.",
+    "Drag to make the panel narrower or wider (double-click resets)": "Dra for å gjøre panelet smalere eller bredere (dobbeltklikk tilbakestiller)",
+    "Draw area": "Tegn område",
+    "Draw an outline on the map: every sampling point inside becomes a group you can compare and download":
+        "Tegn en omrisslinje på kartet: alle prøvepunkter innenfor blir en gruppe du kan sammenligne og laste ned",
+    "Warm-water": "Varmtvannsart", "Cold-water": "Kaldtvannsart", "Show species": "Vis arter",
+    "Typical sea temperature where this species is recorded worldwide: {m} °C (10–90 %: {a}–{b} °C, {n} records in OBIS).":
+        "Typisk sjøtemperatur der arten er registrert i verden: {m} °C (10–90 %: {a}–{b} °C, {n} funn i OBIS).",
+    "Warm-water / cold-water: typical sea temperature where the species is recorded worldwide (OBIS) – hover a tag for details.":
+        "Varmtvann / kaldtvann: typisk sjøtemperatur der arten er registrert i verden (OBIS) – hold pekeren over et merke for detaljer.",
+    "About the site and how to use it": "Om siden og hvordan du bruker den",
 });
