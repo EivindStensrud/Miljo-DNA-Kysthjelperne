@@ -12,6 +12,19 @@ USAGE
     python fetch_taxon_photos.py --allow-nc        also accept "non-commercial" licences (CC BY-NC ...)
     python fetch_taxon_photos.py --test-sources    only check which sources can be reached
 
+CHECKING THE PHOTOS  (wrong species, an animal being eaten, a photo of paper notes ...)
+    1. python fetch_taxon_photos.py --review       writes photo_review.html (in this folder) without looking anything up.
+       Open it in the browser, click every photo that is not good enough, then press "Copy command".
+    2. Paste the command in the terminal. It looks like:
+       python fetch_taxon_photos.py --reject "Gadus morhua" "Ciona intestinalis"
+       Each rejected photo is written to photos_rejected.txt (never used again, also not after --recheck), and the
+       script looks for another photo of that species, trying Wikimedia Commons first (those photos are chosen by
+       people, so they are usually good), then Norway, then Sweden.
+    3. Open photo_review.html again (it is rewritten after every run) and repeat until you are happy.
+    No good photo exists:  --block "Name"   (the species gets no photo)       undo:  --unblock "Name"
+    Your own photo:        photos_manual/ (see below) always wins.
+    To allow a rejected photo again, delete its line in photos_rejected.txt.
+
 SOURCES  (in this order; only openly licensed photos: CC0, public domain, CC BY, CC BY-SA)
     0. YOUR OWN photos: put the file in  photos_manual/  named after the species, e.g.
        photos_manual/Gadus morhua.jpg   (jpg/png/webp, any size). Then fill in photographer and licence for that
@@ -19,10 +32,13 @@ SOURCES  (in this order; only openly licensed photos: CC0, public domain, CC BY,
     1. Photos from Norwegian observations (Artsobservasjoner, iNaturalist ...) via GBIF   status gbif_no
     2. Photos from Swedish observations (Artportalen ...) via GBIF                         status gbif_se
     3. Wikimedia Commons (the photo on the species' Wikidata item)                         status commons
+    4. iNaturalist: the photos chosen for the species page                                 status inat
+    5. Observations from other European countries via GBIF (Denmark, UK, Germany ...)    status gbif_world
     Nothing found: status none (asked again with --retry). Network problem: status error (asked again next run).
 
     Taxa above species level (a genus, a family) get a photo of one species in that group; the website says so.
-    Mixed LCA hits (several species) get no photo.
+    Hits that can be several species (LCA "A / B") get a photo of one of them; the website says so as well.
+    Most iNaturalist photos are "non-commercial" (CC BY-NC): they are only used with --allow-nc.
 
 OUTPUT
     docs/img/species/<name>.jpg    small square photo (160 x 160 px, about 5-10 KB), shown at 40 x 40 px
@@ -30,8 +46,7 @@ OUTPUT
     docs/photo_credits.html        a page that lists every photo with photographer and licence (linked from the site)
 
     Photos from GBIF/Commons are someone's work: the credit line is required by the licence. Do not remove it.
-    A photo that is wrong (wrong species, a blurry photo): set its status to "blocked" in taxon_photos.csv and run
-    again with --retry (it is then skipped), or put your own photo in photos_manual/.
+    A photo that is wrong: see CHECKING THE PHOTOS above.
 
 NEEDS  Pillow (pip install pillow; included in Anaconda).
 """
@@ -65,12 +80,17 @@ COLS = ["taxon", "scientific_name", "file", "photographer", "license", "license_
 GBIF = "https://api.gbif.org/v1"
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
+INAT = "https://api.inaturalist.org/v1"
+GBIF_PAGES = 4                                                # up to 4 x 50 observations per country and query
+NEARBY = ["DK", "FI", "IS", "GB", "IE", "DE", "NL", "BE", "FR", "PL", "EE", "LV", "LT", "FO", "ES", "PT"]  # other countries
 HEADERS = {"User-Agent": "kysthjelperne-dashboard/1.1 (University of Oslo citizen science; https://folkeforskning.uiocloud.no)",
            "Accept": "application/json, */*;q=0.5"}
 THUMB = 160                                                   # pixels (shown at 40 px: sharp on high-resolution screens)
 MAX_DOWNLOAD = 25 * 1024 * 1024
 IMG_DIR = kc.DOCS_DIR / "img" / "species"
 MANUAL_DIR = kc.HOME_DIR / "photos_manual"
+REJECT_FILE = kc.HOME_DIR / "photos_rejected.txt"            # photos you turned down (kept in git: the choice is remembered)
+REVIEW_FILE = kc.HOME_DIR / "photo_review.html"               # local page for checking the photos (not published)
 KEEP = ("manual", "blocked")
 
 
@@ -180,30 +200,64 @@ def gbif_match(http, name):
 
 
 def gbif_photo(http, match, country):
-    """First openly licensed still image from observations in `country`. -> (candidate dict or None, error)."""
-    base = {"taxonKey": match["key"], "mediaType": "StillImage", "country": country, "limit": 50}
-    errs = []
+    """Openly licensed still images from observations in `country` (None = other European countries, NEARBY)."""
+    lic = ["CC0_1_0", "CC_BY_4_0"] + (["CC_BY_NC_4_0"] if ALLOW_NC else [])
+    base = {"taxonKey": match["key"], "mediaType": "StillImage", "limit": 50, "license": lic}
+    base["country"] = country or NEARBY
+    errs, seen = [], set()
     for extra in ({"basisOfRecord": "HUMAN_OBSERVATION"}, {}):
-        q, err = http.get(f"{GBIF}/occurrence/search?" + urllib.parse.urlencode({**base, **extra}))
-        if err:
-            errs.append(err)
-            continue
-        for occ in (q or {}).get("results", []):
-            for md in occ.get("media", []) or []:
-                if md.get("type") != "StillImage" or not md.get("identifier"):
+        for page in range(GBIF_PAGES):
+            q, err = http.get(f"{GBIF}/occurrence/search?" + urllib.parse.urlencode({**base, **extra, "offset": 50 * page}, doseq=True))
+            if err:
+                errs.append(err)
+                break
+            for occ in (q or {}).get("results", []):
+                if occ.get("key") in seen:
                     continue
-                if md.get("format") and "image" not in str(md.get("format")):
-                    continue
-                short, url = licence(md.get("license") or occ.get("license"))
-                if not short:
-                    continue
-                who = md.get("creator") or md.get("rightsHolder") or occ.get("recordedBy") or "unknown photographer"
-                yield {"url": md["identifier"], "photographer": str(who)[:120], "license": short, "license_url": url,
-                       "source": f"GBIF ({'Norway' if country == 'NO' else 'Sweden'}): {occ.get('datasetName') or occ.get('institutionCode') or ''}".strip(": "),
-                       "source_url": f"https://www.gbif.org/occurrence/{occ.get('key')}",
-                       "species": occ.get("species") or occ.get("scientificName") or ""}, None
+                seen.add(occ.get("key"))
+                for md in occ.get("media", []) or []:
+                    if md.get("type") != "StillImage" or not md.get("identifier"):
+                        continue
+                    if md.get("format") and "image" not in str(md.get("format")):
+                        continue
+                    short, url = licence(md.get("license") or occ.get("license"))
+                    if not short:
+                        continue
+                    who = md.get("creator") or md.get("rightsHolder") or occ.get("recordedBy") or "unknown photographer"
+                    yield {"url": md["identifier"], "photographer": str(who)[:120], "license": short, "license_url": url,
+                           "source": f"GBIF ({ {'NO': 'Norway', 'SE': 'Sweden'}.get(country, occ.get('country') or 'other countries') }): {occ.get('datasetName') or occ.get('institutionCode') or ''}".strip(": "),
+                           "source_url": f"https://www.gbif.org/occurrence/{occ.get('key')}",
+                           "species": occ.get("species") or occ.get("scientificName") or ""}, None
+            if (q or {}).get("endOfRecords", True):
+                break
     if errs:
         yield None, errs[0]
+
+
+def inat_photo(http, name):
+    """Photos chosen for the species page on iNaturalist (best first). Most are CC BY-NC (needs --allow-nc)."""
+    q, err = http.get(f"{INAT}/taxa?" + urllib.parse.urlencode({"q": name, "is_active": "true", "per_page": 10}))
+    if err:
+        yield None, err
+        return
+    hit = next((t for t in (q or {}).get("results", []) if str(t.get("name", "")).lower() == name.lower()), None)
+    if not hit:
+        return
+    time.sleep(1)                                             # iNaturalist asks for at most ~1 request per second
+    full, err = http.get(f"{INAT}/taxa/{hit['id']}")
+    if err:
+        yield None, err
+        return
+    taxon = ((full or {}).get("results") or [hit])[0]
+    photos = [tp.get("photo") or {} for tp in taxon.get("taxon_photos") or []] or [taxon.get("default_photo") or {}]
+    for ph in photos:
+        short, url = licence(ph.get("license_code"))
+        if not short or not ph.get("url"):
+            continue
+        who = re.sub(r"^\(c\)\s*", "", str(ph.get("attribution") or "")).split(",")[0].strip() or "unknown photographer"
+        yield {"url": ph.get("medium_url") or ph["url"].replace("/square.", "/medium."), "photographer": who[:120],
+               "license": short, "license_url": url, "source": "iNaturalist",
+               "source_url": f"https://www.inaturalist.org/photos/{ph.get('id')}", "species": taxon.get("name") or name}, None
 
 
 def wikidata_items(http, name):
@@ -313,7 +367,135 @@ Bildene er beskåret og forminsket / The photos are cropped and scaled down. {le
     Path(path).write_text(page, encoding="utf-8")
 
 
+# ---- rejected photos ---------------------------------------------------------------------------------------------
+def read_rejects():
+    """photos_rejected.txt -> {scientific name (lower case): {source_url, ...}}"""
+    out = {}
+    if REJECT_FILE.exists():
+        for line in REJECT_FILE.read_text(encoding="utf-8").splitlines():
+            if not line.strip() or line.lstrip().startswith("#") or DELIM not in line:
+                continue
+            name, url = (x.strip() for x in line.split(DELIM, 1))
+            if name and url:
+                out.setdefault(nfc(name).lower(), set()).add(url)
+    return out
+
+
+def add_reject(name, url):
+    new = not REJECT_FILE.exists()
+    with open(REJECT_FILE, "a", encoding="utf-8") as f:
+        if new:
+            f.write("# Photos that were turned down in photo_review.html (written by fetch_taxon_photos.py --reject).\n"
+                    "# They are never used again. Delete a line to allow that photo again.\n"
+                    "# scientific name;photo page\n")
+        f.write(f"{name}{DELIM}{url}\n")
+
+
+def write_review(path, rows, names, rejects):
+    """A local page with every photo at full thumbnail size: click the bad ones, copy the command."""
+    cards = []
+    for r in sorted(rows.values(), key=lambda r: r["scientific_name"].lower()):
+        if not r["file"]:
+            continue
+        n = names.get(r["taxon"], {})
+        common = " / ".join(x for x in (n.get("norwegian_name", ""), n.get("english_name", "")) if x)
+        own = r["status"] == "manual"
+        src = html.escape({"gbif_no": "GBIF Norway", "gbif_se": "GBIF Sweden", "commons": "Commons", "inat": "iNaturalist",
+                           "gbif_world": r["source"].split(":")[0]}.get(r["status"], r["source"] or r["status"]))
+        link = f' <a href="{html.escape(r["source_url"])}" target="_blank" rel="noopener">open</a>' if r["source_url"] else ""
+        nrej = len(rejects.get(r["scientific_name"].lower(), ()))
+        cards.append(
+            f'<div class="card{" own" if own else ""}" data-name="{html.escape(r["scientific_name"])}" data-src="{html.escape(r["status"])}">'
+            f'<img src="docs/{html.escape(r["file"])}?v={html.escape(r["checked"])}" alt="" loading="lazy">'
+            f'<div class="t"><i>{html.escape(r["scientific_name"])}</i><br><span>{html.escape(common)}</span>'
+            f'{"<br><b>" + html.escape(r["note"]) + "</b>" if r["note"] else ""}'
+            f'<br><small>{"own photo" if own else src}{link}{f" · {nrej} rejected before" if nrej else ""}</small></div></div>')
+    no_photo = sorted(r["scientific_name"] for r in rows.values() if not r["file"] and r["status"] in ("none", "blocked"))
+    page = f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Check the species photos</title>
+<style>
+body{{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;margin:0;padding:16px 20px 90px}}
+h1{{font-size:20px;margin:0 0 4px}} p{{color:#94a3b8;font-size:14px;margin:4px 0 12px;max-width:900px}} a{{color:#86A4F7}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}}
+.card{{background:#1e293b;border:3px solid transparent;border-radius:10px;padding:6px;cursor:pointer;font-size:12px}}
+.card img{{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;display:block}}
+.card .t{{padding:4px 2px 0;line-height:1.35}} .card span{{color:#cbd5e1}} .card small{{color:#94a3b8}} .card b{{color:#FEA11B;font-weight:500}}
+.card.bad{{border-color:#ef4444;background:#3b1d24}} .card.bad img{{opacity:.45}}
+.card.own{{cursor:default;opacity:.8}}
+.bar{{position:fixed;left:0;right:0;bottom:0;background:#020617;border-top:1px solid #334155;padding:10px 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}}
+.bar code{{flex:1;min-width:300px;background:#1e293b;padding:8px;border-radius:6px;font-size:12px;white-space:nowrap;overflow-x:auto}}
+button,input{{font:inherit;font-size:13px;border-radius:6px;border:1px solid #475569;background:#1e293b;color:#e2e8f0;padding:6px 10px}}
+button{{cursor:pointer}} button.main{{background:#2563eb;border-color:#2563eb}}
+</style></head><body>
+<h1>Check the species photos</h1>
+<p>{len(cards)} photos. Click every photo that is not good enough (wrong species, an animal being eaten, paper notes,
+nothing recognisable ...). Then press <b>Copy command</b> and paste it in the terminal: the script finds another photo
+for those species. <b>Block</b> instead gives the species no photo at all. Your own photos (photos_manual/) cannot be
+rejected here: replace the file instead. Your clicks are remembered in this browser until the script runs again.</p>
+<p><input id="q" placeholder="Search a name ..."> <label><input type="checkbox" id="onlyBad"> only show clicked</label></p>
+<div class="grid" id="grid">
+{chr(10).join(cards)}
+</div>
+{"<p style='margin-top:20px'>No photo: " + html.escape(", ".join(no_photo)) + "</p>" if no_photo else ""}
+<div class="bar"><span id="n">0 clicked</span><code id="cmd">Click the photos you want replaced.</code>
+<button class="main" id="copy">Copy command</button><button id="block">Copy as block</button><button id="clear">Clear</button></div>
+<script>
+const KEY = 'kyst_photo_review', BUILD = '{time.strftime("%Y%m%d%H%M%S")}';   // new run = new photos: start with no clicks
+let bad = new Set();
+try {{ const s = JSON.parse(localStorage.getItem(KEY) || '{{}}'); if (s.build === BUILD) bad = new Set(s.names); }} catch (e) {{}}
+const cards = [...document.querySelectorAll('.card')];
+const q = s => '"' + s.replace(/"/g, '') + '"';
+function cmd(flag) {{ return bad.size ? 'python fetch_taxon_photos.py ' + flag + ' ' + [...bad].sort().map(q).join(' ') : ''; }}
+function draw() {{
+  const names = new Set(cards.map(c => c.dataset.name));
+  bad = new Set([...bad].filter(n => names.has(n)));
+  cards.forEach(c => c.classList.toggle('bad', bad.has(c.dataset.name)));
+  document.getElementById('n').textContent = bad.size + ' clicked';
+  document.getElementById('cmd').textContent = cmd('--reject') || 'Click the photos you want replaced.';
+  try {{ localStorage.setItem(KEY, JSON.stringify({{ build: BUILD, names: [...bad] }})); }} catch (e) {{}}
+  filter();
+}}
+function filter() {{
+  const s = document.getElementById('q').value.toLowerCase(), only = document.getElementById('onlyBad').checked;
+  cards.forEach(c => c.style.display = (!s || c.textContent.toLowerCase().includes(s)) && (!only || bad.has(c.dataset.name)) ? '' : 'none');
+}}
+cards.forEach(c => c.addEventListener('click', e => {{
+  if (e.target.tagName === 'A' || c.classList.contains('own')) return;
+  bad.has(c.dataset.name) ? bad.delete(c.dataset.name) : bad.add(c.dataset.name); draw();
+}}));
+async function copy(text, btn) {{
+  if (!text) return;
+  try {{ await navigator.clipboard.writeText(text); }}
+  catch (e) {{ const r = document.createRange(); r.selectNodeContents(document.getElementById('cmd')); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand('copy'); }}
+  const old = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => btn.textContent = old, 1200);
+}}
+document.getElementById('copy').onclick = e => copy(cmd('--reject'), e.target);
+document.getElementById('block').onclick = e => copy(cmd('--block'), e.target);
+document.getElementById('clear').onclick = () => {{ bad.clear(); draw(); }};
+document.getElementById('q').oninput = filter; document.getElementById('onlyBad').onchange = filter;
+draw();
+</script></body></html>
+"""
+    Path(path).write_text(page, encoding="utf-8")
+
+
 # ---- main --------------------------------------------------------------------------------------------------------
+def first_photo(http, sources, turned_down, dest, errs):
+    """Go through the sources in order; the first photo that downloads and converts wins -> (status, cand, dest)."""
+    for status, gen in sources:
+        for cand, err in gen:
+            if err:
+                errs.append(f"{status}: {err}")
+                break
+            if cand["source_url"] in turned_down:
+                continue
+            data, err = http.get(cand["url"], binary=True)
+            if err or make_thumb(data, dest):
+                continue                                          # that file could not be used: try the next photo
+            return status, cand, dest
+    return None
+
+
 def test_sources(http):
     print("Checking the sources with 'Gadus morhua' ...")
     m, err = gbif_match(http, "Gadus morhua")
@@ -323,6 +505,8 @@ def test_sources(http):
         print("  GBIF photo (Norway):", (c or {}).get("license") and f"{c['license']} by {c['photographer']}" or f"NOT AVAILABLE - {err}")
     c, err = next(commons_photo(http, "Gadus morhua"), (None, "no photo"))
     print("  Wikimedia Commons:  ", (c or {}).get("license") and f"{c['license']} by {c['photographer']}" or f"NOT AVAILABLE - {err}")
+    c, err = next(inat_photo(http, "Gadus morhua"), (None, "no open photo (try --allow-nc)"))
+    print("  iNaturalist:        ", (c or {}).get("license") and f"{c['license']} by {c['photographer']}" or f"NOT AVAILABLE - {err}")
 
 
 def main():
@@ -335,9 +519,15 @@ def main():
     ap.add_argument("--allow-nc", action="store_true", help="also accept non-commercial licences")
     ap.add_argument("--no-sweden", action="store_true")
     ap.add_argument("--no-commons", action="store_true")
+    ap.add_argument("--no-inat", action="store_true")
+    ap.add_argument("--no-world", action="store_true", help="do not look at observations from other European countries")
     ap.add_argument("--delay", type=float, default=0.3)
     ap.add_argument("--limit", type=int, default=0, help="only this many lookups (for a test run)")
     ap.add_argument("--test-sources", action="store_true")
+    ap.add_argument("--review", action="store_true", help="only write photo_review.html (no lookups)")
+    ap.add_argument("--reject", nargs="+", metavar="NAME", default=[], help="turn down the current photo of these species and find another")
+    ap.add_argument("--block", nargs="+", metavar="NAME", default=[], help="give these species no photo")
+    ap.add_argument("--unblock", nargs="+", metavar="NAME", default=[], help="look for a photo again for these blocked species")
     args = ap.parse_args()
     ALLOW_NC = args.allow_nc
     http = Http(args.delay)
@@ -355,6 +545,42 @@ def main():
         if t not in rows:
             rows[t] = {c: "" for c in COLS}
             rows[t].update(taxon=t, scientific_name=n.get("scientific_name") or t.replace("_", " "))
+
+    rejects = read_rejects()
+    if args.review:
+        write_review(REVIEW_FILE, rows, names, rejects)
+        print(f"Wrote {REVIEW_FILE.name}. Open it in the browser, click the bad photos, copy the command.")
+        return
+
+    # --reject / --block / --unblock: by scientific name (or the taxon key), any upper/lower case
+    by_name = {}
+    for r in rows.values():
+        by_name.setdefault(r["scientific_name"].lower(), r); by_name.setdefault(r["taxon"].lower(), r)
+    redo, notes, done = set(), [], Counter()
+    for flag, wanted in (("reject", args.reject), ("block", args.block), ("unblock", args.unblock)):
+        for w in wanted:
+            r = by_name.get(nfc(w).strip().lower())
+            if not r:
+                notes.append(f"--{flag} {w}: not in the species list (check the spelling)")
+                continue
+            if r["status"] == "manual":
+                notes.append(f"--{flag} {w}: this is your own photo - replace or delete it in photos_manual/")
+                continue
+            done[flag] += 1
+            if flag == "reject":
+                if r["source_url"] and r["source_url"] not in rejects.get(r["scientific_name"].lower(), set()):
+                    add_reject(r["scientific_name"], r["source_url"])
+                    rejects.setdefault(r["scientific_name"].lower(), set()).add(r["source_url"])
+                r.update(file="", status="", photographer="", license="", license_url="", source="", source_url="", note="")
+                redo.add(r["taxon"])
+            elif flag == "block":
+                r.update(file="", status="blocked", photographer="", license="", license_url="", source="", source_url="", note="")
+            elif r["status"] == "blocked":
+                r["status"] = ""
+    if args.reject or args.block or args.unblock:
+        print(f"Rejected {done['reject']}, blocked {done['block']}, unblocked {done['unblock']}" + ("" if not notes else ":"))
+        for n in notes:
+            print("   ", n)
 
     # your own photos first
     manual = {}
@@ -381,9 +607,9 @@ def main():
                 problems.append(f"{p.name}: fill in photographer and license for {r['scientific_name']} in {args.photos}")
 
     def needs(r):
-        if r["status"] in KEEP or names.get(r["taxon"], {}).get("status") == "ambiguous" or " / " in r["scientific_name"]:
+        if r["status"] in KEEP:
             return False
-        if args.recheck or r["status"] in ("", "error"):
+        if r["taxon"] in redo or args.recheck or r["status"] in ("", "error"):
             return True
         return args.retry and r["status"] == "none"
 
@@ -392,37 +618,38 @@ def main():
         todo = todo[: args.limit]
     print(f"Looking for photos of {len(todo)} taxa ...")
     for i, r in enumerate(todo, 1):
-        name, errs, got = r["scientific_name"], [], None
-        m, err = gbif_match(http, name)
-        if err:
-            errs.append(f"GBIF: {err}")
-        sources = []
-        if m:
-            sources.append(("gbif_no", gbif_photo(http, m, "NO")))
-            if not args.no_sweden:
-                sources.append(("gbif_se", gbif_photo(http, m, "SE")))
-        if not args.no_commons:
-            sources.append(("commons", commons_photo(http, name)))
-        for status, gen in sources:
-            for cand, err in gen:
-                if err:
-                    errs.append(f"{status}: {err}")
-                    break
-                data, err = http.get(cand["url"], binary=True)
-                if err:
-                    continue                                  # that file could not be fetched: try the next photo
-                dest = IMG_DIR / f"{slug(name)}.jpg"
-                if make_thumb(data, dest):
-                    continue
-                got = (status, cand, dest)
-                break
+        name, errs, got, m = r["scientific_name"], [], None, None
+        turned_down = rejects.get(name.lower(), set())
+        alts = [a.strip() for a in name.split(" / ") if a.strip()]   # LCA hit: several possible species
+        for alt in alts:
+            m, err = gbif_match(http, alt)
+            if err:
+                errs.append(f"GBIF: {err}")
+            observed = []                                         # photos from observations near us
+            if m:
+                observed.append(("gbif_no", gbif_photo(http, m, "NO")))
+                if not args.no_sweden:
+                    observed.append(("gbif_se", gbif_photo(http, m, "SE")))
+            picked = []                                           # photos chosen by people: Commons, iNaturalist
+            if not args.no_commons:
+                picked.append(("commons", commons_photo(http, alt)))
+            if not args.no_inat:
+                picked.append(("inat", inat_photo(http, alt)))
+            # a photo was turned down: try the hand-picked photos first
+            sources = picked + observed if r["taxon"] in redo else observed + picked
+            if m and not args.no_world:
+                sources.append(("gbif_world", gbif_photo(http, m, None)))
+            got = first_photo(http, sources, turned_down, IMG_DIR / f"{slug(name)}.jpg", errs)
             if got:
+                got += (alt,)
                 break
         r["checked"] = date.today().isoformat()
         if got:
-            status, c, dest = got
+            status, c, dest, alt = got
             note = ""
-            if m and m.get("rank") not in ("species", "subspecies", "variety", "form", "") and c.get("species") \
+            if len(alts) > 1:
+                note = f"photo of {alt}, one of {len(alts)} possible species"
+            elif m and m.get("rank") not in ("species", "subspecies", "variety", "form", "") and c.get("species") \
                     and c["species"].lower() != name.lower():
                 note = f"photo of {c['species']} (a species in this {m['rank']})"
             r.update(file=f"img/species/{dest.name}", photographer=c["photographer"], license=c["license"],
@@ -443,6 +670,7 @@ def main():
                 p.unlink()
     write_csv(args.photos, rows)
     write_credits(kc.DOCS_DIR / "photo_credits.html", rows, names)
+    write_review(REVIEW_FILE, rows, names, rejects)
     st = Counter(r["status"] or "not asked" for r in rows.values())
     size = sum(p.stat().st_size for p in IMG_DIR.glob("*.jpg")) if IMG_DIR.exists() else 0
     print("\n================== SPECIES PHOTOS ==================")
@@ -455,7 +683,9 @@ def main():
         print("Problems:")
         for p in list(dict.fromkeys(problems))[:15]:
             print("   ", p)
-    print("Check the photos! A wrong one: status 'blocked' in taxon_photos.csv, or your own in photos_manual/.")
+    if redo:
+        print("Replaced: " + ", ".join(f"{rows[t]['scientific_name']} ({rows[t]['status'] or 'none'})" for t in sorted(redo)))
+    print(f"Check the photos: open {REVIEW_FILE.name} in the browser, click the bad ones, copy the command.")
     print("====================================================")
 
 

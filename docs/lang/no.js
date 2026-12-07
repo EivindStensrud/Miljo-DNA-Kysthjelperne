@@ -502,6 +502,7 @@ I18N.add({
     "photo of {x} (a species in this order)": "bilde av {x} (en art i denne ordenen)",
     "photo of {x} (a species in this class)": "bilde av {x} (en art i denne klassen)",
     "photo of {x} (a species in this phylum)": "bilde av {x} (en art i denne rekken)",
+    "photo of {x}, one of {n:d} possible species": "bilde av {x}, én av {n} mulige arter",
     // ---- alien species (Fremmedartslista 2023) ----
     "Alien species": "Fremmed art", "Maybe alien": "Kanskje fremmed",
     "Very high risk": "svært høy risiko", "High risk": "høy risiko", "Potentially high risk": "potensielt høy risiko",

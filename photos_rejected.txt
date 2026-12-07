@@ -1,0 +1,141 @@
+# Photos that were turned down in photo_review.html (written by fetch_taxon_photos.py --reject).
+# They are never used again. Delete a line to allow that photo again.
+# scientific name;photo page
+Abra alba;https://www.gbif.org/occurrence/1135492931
+Abra nitida;https://www.gbif.org/occurrence/1135491582
+Abramis brama;https://www.gbif.org/occurrence/6239308567
+Alderia modesta;https://www.gbif.org/occurrence/1057306626
+Alphaproteobacteria;https://www.gbif.org/occurrence/4921662642
+Ammodytes marinus;https://www.gbif.org/occurrence/2273564071
+Amphiura filiformis;https://www.gbif.org/occurrence/1055437563
+Anguilla anguilla;https://www.gbif.org/occurrence/6187552649
+Aphanomyces;https://www.gbif.org/occurrence/5994242966
+Arthropoda;https://commons.wikimedia.org/wiki/File:Asian_forest_scorpion_in_Khao_Yai_National_Park.JPG
+Bougainvillia muscus;https://www.gbif.org/occurrence/1056318281
+Calanus finmarchicus;https://www.gbif.org/occurrence/5186545111
+Callionymus maculatus;https://www.gbif.org/occurrence/6888407467
+Centropages;https://www.gbif.org/occurrence/2434299192
+Centropages typicus;https://www.gbif.org/occurrence/2434299192
+Chaetoceros;https://www.gbif.org/occurrence/1987645412
+Clupea harengus;https://www.gbif.org/occurrence/6543614427
+Crystallogobius linearis;https://www.gbif.org/occurrence/199446178
+Enchelyopus cimbrius;https://www.gbif.org/occurrence/1884886232
+Engraulis;https://www.gbif.org/occurrence/199446324
+Engraulis encrasicolus;https://www.gbif.org/occurrence/199446324
+Eutrigla gurnardus;https://www.gbif.org/occurrence/6148286590
+Gadiculus argenteus;https://www.gbif.org/occurrence/1262937785
+Gadidae;https://www.gbif.org/occurrence/5939406775
+Gadus morhua;https://www.gbif.org/occurrence/6179137603
+Gammarus locusta;https://www.gbif.org/occurrence/6148419500
+Glyptocephalus cynoglossus;https://www.gbif.org/occurrence/5186437346
+Gobiusculus;https://www.gbif.org/occurrence/6470396417
+Gymnocephalus cernua;https://www.gbif.org/occurrence/5058960594
+Hubrechtella dubia;https://www.gbif.org/occurrence/2251017400
+Lagis koreni;https://www.gbif.org/occurrence/1055533135
+Mallotus villosus;https://www.gbif.org/occurrence/6130770977
+Microcalanus pusillus;https://www.gbif.org/occurrence/1057221321
+Micromonas;https://commons.wikimedia.org/wiki/File:Esquema_Micromonas_pusilla.jpg
+Mnemiopsis leidyi;https://www.gbif.org/occurrence/6495107273
+Monocorophium insidiosum;https://www.gbif.org/occurrence/2434321833
+Myoxocephalus scorpius;https://www.gbif.org/occurrence/6356453595
+Oncorhynchus gorbuscha;https://www.gbif.org/occurrence/6161187902
+Osmerus eperlanus;https://www.gbif.org/occurrence/6324101302
+Paracalanus;https://www.gbif.org/occurrence/1055762910
+Paracalanus parvus;https://www.gbif.org/occurrence/1055762910
+Perca fluviatilis;https://www.gbif.org/occurrence/6148230213
+Phoxinus;https://www.gbif.org/occurrence/6356406459
+Pleopis polyphemoides;https://www.gbif.org/occurrence/1057636852
+Podosira;https://www.gbif.org/occurrence/2513416114
+Pollachius;https://www.gbif.org/occurrence/5939406775
+Pollachius pollachius;https://www.gbif.org/occurrence/6356426645
+Pollachius virens;https://www.gbif.org/occurrence/5939406775
+Raniceps raninus;https://www.gbif.org/occurrence/6434804549
+Rutilus;https://www.gbif.org/occurrence/6434886482
+Rutilus rutilus;https://www.gbif.org/occurrence/6434886482
+Salmo;https://commons.wikimedia.org/wiki/File:Salmo_salar.jpg
+Salmo salar;https://www.gbif.org/occurrence/6324165427
+Sardina pilchardus;https://www.gbif.org/occurrence/683916612
+Scalibregma inflatum;https://www.gbif.org/occurrence/1055329329
+Scolelepis foliosa;https://www.gbif.org/occurrence/4531655888
+Scyliorhinus canicula;https://www.gbif.org/occurrence/6495232663
+Solea solea;https://www.gbif.org/occurrence/6276698471
+Symphodus melops;https://www.gbif.org/occurrence/6364001649
+Syngnathus rostellatus;https://www.gbif.org/occurrence/6888513303
+Syngnathus typhle;https://www.gbif.org/occurrence/6356501392
+Tachidius discipes;https://www.gbif.org/occurrence/1055511266
+Temora;https://www.gbif.org/occurrence/2434297804
+Temora longicornis;https://www.gbif.org/occurrence/2434297804
+Thunnus alalunga;https://commons.wikimedia.org/wiki/File:Thunnus_alalunga.jpg
+Trisopterus esmarkii;https://www.gbif.org/occurrence/4416159543
+Turdus pilaris;https://www.gbif.org/occurrence/5939332174
+Zymoseptoria tritici;https://www.gbif.org/occurrence/5067900398
+Aphanomyces;https://www.gbif.org/occurrence/2382963401
+Callionymus maculatus;https://commons.wikimedia.org/wiki/File:Callionymus_maculatus_illustration.jpg
+Centropages;https://www.gbif.org/occurrence/2434301456
+Gadiculus argenteus;https://commons.wikimedia.org/wiki/File:Gadiculus_argenteus.jpg
+Gadidae;https://commons.wikimedia.org/wiki/File:Atlantic_cod.jpg
+Gadus morhua;https://commons.wikimedia.org/wiki/File:Atlantic_cod.jpg
+Glyptocephalus cynoglossus;https://commons.wikimedia.org/wiki/File:Flatfish_2011.jpg
+Mallotus villosus;https://commons.wikimedia.org/wiki/File:Mallotus_villosus.gif
+Oncorhynchus gorbuscha;https://commons.wikimedia.org/wiki/File:Humpback_Salmon_Adult_Male.jpg
+Osmerus eperlanus;https://commons.wikimedia.org/wiki/File:Stint_Portrait-kl.jpg
+Perca fluviatilis;https://commons.wikimedia.org/wiki/File:Perca_fluviatilis_2008_G1.jpg
+Phoxinus;https://commons.wikimedia.org/wiki/File:Phoxinus_bigerri_01_by-dpc.jpg
+Pseudocalanus elongatus;https://www.gbif.org/occurrence/1056108056
+Rutilus;https://commons.wikimedia.org/wiki/File:Rutilus_rutilus_Prague_Vltava_3.jpg
+Rutilus rutilus;https://commons.wikimedia.org/wiki/File:Rutilus_rutilus_by_Algirdas_cropped.jpg
+Salmo;https://commons.wikimedia.org/wiki/File:Atlantischer_Lachs.jpg
+Salmo salar;https://commons.wikimedia.org/wiki/File:Atlantischer_Lachs.jpg
+Sardina pilchardus;https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Gervais.jpg
+Scolelepis foliosa;https://www.gbif.org/occurrence/4531660616
+Tachidius discipes;https://www.gbif.org/occurrence/1057487134
+Thunnus alalunga;https://commons.wikimedia.org/wiki/File:Thala_u0.gif
+Trisopterus esmarkii;https://commons.wikimedia.org/wiki/File:Trisopterus_esmarkii.jpg
+Zymoseptoria tritici;https://www.gbif.org/occurrence/5208613541
+Centropages;https://www.gbif.org/occurrence/2434299546
+Mallotus villosus;https://www.gbif.org/occurrence/2863451350
+Mytilus edulis;https://www.gbif.org/occurrence/6130963387
+Phoxinus;https://commons.wikimedia.org/wiki/File:Phoxinus_erythrogaster.jpg
+Raniceps raninus;https://commons.wikimedia.org/wiki/File:Raniceps_raninus.jpg
+Rattus norvegicus;https://www.gbif.org/occurrence/6165209217
+Alexandrium tamarense / Alexandrium sp. CCMP2079 / Alexandrium sp. CCMP2080 / Alexandrium sp. CCMP2724 / Alexandrium pseudogonyaulax / Alexandrium minutum / Alexandrium sp. RFS-2009a / Alexandrium fundyense / Alexandrium concavum / Alexandrium catenella;https://commons.wikimedia.org/wiki/File:Alexandrium_minutum.jpg
+Azadinium dalianense / Azadinium cf. poporum HJ-2011 / Azadinium poporum / uncultured Thecadinium / Azadinium obesum / Azadinium spinosum / uncultured Peridinium / Protoceratium reticulatum / Lingulaulax polyedra / uncultured dinoflagellate / Thoracosphaera heimii;https://www.inaturalist.org/photos/21616227
+Calanus euxinus / Calanus helgolandicus;https://www.gbif.org/occurrence/1055477981
+Calanus helgolandicus / Calanus euxinus;https://www.gbif.org/occurrence/1055477981
+Ctenolabrus;https://www.gbif.org/occurrence/6324126354
+Ctenolabrus rupestris;https://www.gbif.org/occurrence/6324126354
+Cutibacterium acnes / Cutibacterium acnes KPA171202 / Cutibacterium acnes DSM 1897 / Cutibacterium acnes subsp. acnes;https://www.gbif.org/occurrence/5062565783
+Cyclopterus lumpus;https://www.gbif.org/occurrence/6162945901
+Didymella sp. / Didymella pinodes;https://www.gbif.org/occurrence/5839051245
+Gadiculus argenteus;https://www.inaturalist.org/photos/13572021
+Gadidae;https://www.gbif.org/occurrence/6179137603
+Gadus morhua;https://www.gbif.org/occurrence/6320681841
+Gallus gallus / Gallus gallus gallus;https://www.gbif.org/occurrence/6885995838
+Kophobelemnon sp. 4 RH-2019 / Kophobelemnon sp. ANT59 / Kophobelemnon molanderi / Kophobelemnon stelliferum / Kophobelemnon sp. 3 RH-2019 / Kophobelemnon sp. 1 RH-2019 / Kophobelemnon sp. 2 FJG-2020 / Kophobelemnon sp. 1 FJG-2020;https://www.gbif.org/occurrence/6182143036
+Larus argentatus / Larus fuscus / Larus occidentalis / Larus brachyrhynchus / Larus fuscus intermedius / Larus fuscus graellsii / Larus cachinnans / Larus dominicanus / birdstrike environmental sample;https://www.gbif.org/occurrence/5938079074
+Mallotus villosus;https://www.gbif.org/occurrence/1057284793
+Monstrilla helgolandica;https://www.gbif.org/occurrence/1055706804
+Perca fluviatilis;https://commons.wikimedia.org/wiki/File:Abborre,_Iduns_kokbok.jpg
+Pollachius pollachius;https://commons.wikimedia.org/wiki/File:Pollachius_pollachius_aquarium.jpg
+Pollachius virens;https://commons.wikimedia.org/wiki/File:Pollachius_virens_01.jpg
+Prorocentrum pervagatum / Prorocentrum sp. S8-82 / Prorocentrum sp. S8-27 / Prorocentrum sp. S8-88 / Prorocentrum sp. S8-95 / Prorocentrum minimum / Prorocentrum micans / Prorocentrum sp. ES11-88 / uncultured dinoflagellate;https://commons.wikimedia.org/wiki/File:Prorocentrum_micans.jpg
+Ralfsia robertii / Pseudoralfsia verrucosa;https://www.gbif.org/occurrence/4502081313
+Salmo salar;https://commons.wikimedia.org/wiki/File:Atlantic_salmon_fish.jpg
+Scolelepis foliosa;https://www.gbif.org/occurrence/1057241469
+Synchaeta vorax;https://www.gbif.org/occurrence/1826061078
+Tachidius discipes;https://www.gbif.org/occurrence/1055885247
+eukaryotic synthetic construct / Mus musculus musculus / Homo sapiens;https://www.gbif.org/occurrence/1318333158
+uncultured dinoflagellate / uncultured Kareniaceae / Alexandrium tamarense / Alexandrium sp. CCMP2079 / Alexandrium sp. CCMP2080 / Alexandrium sp. CCMP2724 / Alexandrium pseudogonyaulax / Alexandrium minutum / Alexandrium sp. RFS-2009a;https://commons.wikimedia.org/wiki/File:Alexandrium_minutum.jpg
+Alexandrium tamarense / Alexandrium sp. CCMP2079 / Alexandrium sp. CCMP2080 / Alexandrium sp. CCMP2724 / Alexandrium pseudogonyaulax / Alexandrium minutum / Alexandrium sp. RFS-2009a / Alexandrium fundyense / Alexandrium concavum / Alexandrium catenella;https://commons.wikimedia.org/wiki/File:Alexandrium_catenella.jpg
+Ctenolabrus;https://commons.wikimedia.org/wiki/File:Ctenolabrus_rupestris.jpg
+Enchelyopus cimbrius;https://commons.wikimedia.org/wiki/File:Enchelyopus_cimbrius1.jpg
+Gadiculus argenteus;https://www.gbif.org/occurrence/1057221522
+Kophobelemnon sp. 4 RH-2019 / Kophobelemnon sp. ANT59 / Kophobelemnon molanderi / Kophobelemnon stelliferum / Kophobelemnon sp. 3 RH-2019 / Kophobelemnon sp. 1 RH-2019 / Kophobelemnon sp. 2 FJG-2020 / Kophobelemnon sp. 1 FJG-2020;https://www.gbif.org/occurrence/6148219106
+Larus argentatus / Larus fuscus / Larus occidentalis / Larus brachyrhynchus / Larus fuscus intermedius / Larus fuscus graellsii / Larus cachinnans / Larus dominicanus / birdstrike environmental sample;https://commons.wikimedia.org/wiki/File:European_herring_gull_vocalizing_(00170).jpg
+Mallotus villosus;https://www.gbif.org/occurrence/1056856475
+Prorocentrum pervagatum / Prorocentrum sp. S8-82 / Prorocentrum sp. S8-27 / Prorocentrum sp. S8-88 / Prorocentrum sp. S8-95 / Prorocentrum minimum / Prorocentrum micans / Prorocentrum sp. ES11-88 / uncultured dinoflagellate;https://www.gbif.org/occurrence/92298
+Scolelepis foliosa;https://www.gbif.org/occurrence/1057033660
+Synchaeta cf. tremula/oblonga UO-2012;https://www.gbif.org/occurrence/1826060708
+Synchaeta vorax;https://www.gbif.org/occurrence/1056055321
+Tachidius discipes;https://www.gbif.org/occurrence/1056700689
+eukaryotic synthetic construct / Mus musculus musculus / Homo sapiens;https://www.gbif.org/occurrence/1320142617
