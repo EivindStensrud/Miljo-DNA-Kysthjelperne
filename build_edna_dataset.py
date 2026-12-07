@@ -85,7 +85,8 @@ PUBLIC_SAMPLE_COLS = [
     "shannon", "top_taxon", "top_share", "seq_flag", "sampler_hash",
 ]
 PUBLIC_SPECIES_COLS = ["project", "sample_id", "variant", "taxon", "reads"]
-CAMPAIGN_COLS = ["project", "title", "author", "target_group", "description"]
+CAMPAIGN_COLS = ["project", "title", "author", "target_group", "description", "nutrients"]
+NUTRIENT_COLS = ["tn_mgl", "toc_mgl", "totp_ugl", "totp_flag", "nutrient_group"]   # left out with "publish_nutrients": false
 
 # header aliases (case-insensitive) so other projects with slightly different headers also work
 META_ALIASES = {
@@ -1062,6 +1063,10 @@ def finish_build(opts, reg, meta, meta_owner, chem, env_notes, runs, date_notes)
             row.update(tn_mgl=fmt(c["tn"]), toc_mgl=fmt(c["toc"]), totp_ugl=fmt(totp), totp_flag=totp_flag,
                        cond_mscm=fmt(c["cond"]), salinity_ppt=fmt(c["salinity"]), nutrient_group=c["group"],
                        qc=";".join(flags))
+            if not opts.publish_nutrients:                    # not quality-checked yet: never written to docs/
+                row.update({k: "" for k in NUTRIENT_COLS})
+                row["qc"] = ";".join(f for f in flags if f not in ("tn", "toc", "totp"))
+                row["has_chem"] = int(c["cond"] is not None or c["salinity"] is not None)
         if prim is not None:
             row.update(species_summary(prim))
         elif variants and not is_ctl:
@@ -1072,6 +1077,8 @@ def finish_build(opts, reg, meta, meta_owner, chem, env_notes, runs, date_notes)
                 long_rows.append({"project": opts.project, "sample_id": sid, "variant": v or "main",
                                   "taxon": taxon, "reads": n})
 
+    if not opts.publish_nutrients:
+        print(f"{opts.project}: Total N, Total P, TOC and nutrient group are NOT published (\"publish_nutrients\": false in project.json)")
     write_public(opts, sample_rows, long_rows)
     report(opts, reg, meta, chem, runs, sample_rows, date_notes, env_notes, owners_added, skipped_forgotten)
 
@@ -1112,6 +1119,7 @@ def campaign_row(opts):
             row[col] = nfc(val).strip()
     if not row["title"]:
         row["title"] = opts.project
+    row["nutrients"] = "" if opts.publish_nutrients else "withheld"   # the website then says they are not published yet
     return row
 
 
@@ -1314,6 +1322,7 @@ def options_from_project(project_dir, args):
     o.coord_decimals = args.coord_decimals if args.coord_decimals is not None else e.get("coord_decimals")
     for k in ("title", "author", "target_group", "description"):
         setattr(o, k, getattr(args, k) if getattr(args, k) is not None else e.get(k))
+    o.publish_nutrients = False if getattr(args, "hide_nutrients", False) else e.get("publish_nutrients", True) is not False
     o.meta_columns = e.get("meta_columns") or {}
     o.env_columns = e.get("env_columns") or {}
     return o
@@ -1329,6 +1338,7 @@ def finalize(o):
     o.species_format = getattr(o, "species_format", None) or "seq_files"
     o.metadata_format = getattr(o, "metadata_format", None) or "table"
     o.run_priority = getattr(o, "run_priority", None) or ["H", "R", "M"]
+    o.publish_nutrients = getattr(o, "publish_nutrients", True) and not getattr(o, "hide_nutrients", False)
     o.id_resolution = getattr(o, "id_resolution", None) or {}
     if o.species_format not in ("seq_files", "lca"):
         sys.exit("ERROR: species_format must be 'seq_files' or 'lca'")
@@ -1367,6 +1377,8 @@ def main():
     ap.add_argument("--author", help="who ran the study (PUBLIC - only with their consent; leave out to hide)")
     ap.add_argument("--target-group", help="what the species table covers, e.g. fish, invertebrates, algae")
     ap.add_argument("--description", help="one or two sentences about the campaign")
+    ap.add_argument("--hide-nutrients", action="store_true",
+                    help="leave Total N, Total P, TOC and the nutrient group out of docs/ (same as \"publish_nutrients\": false)")
     ap.add_argument("--forget", metavar="NAME", help="erase a person: remove registry entry and unlink their samples")
     args = ap.parse_args()
 

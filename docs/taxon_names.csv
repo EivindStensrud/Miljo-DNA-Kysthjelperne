@@ -6,7 +6,7 @@ Acartia;Acartia;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Art
 Acartia hudsonica_Acartia tonsa;Acartia hudsonica / Acartia tonsa;;;ambiguous;LCA: several species share this sequence;;;;;
 Acartia tonsa;Acartia tonsa;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;128535;;2026-12-03;;none
 Acarus siro;Acarus siro;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;141332;;2026-12-03;Flour mite;WoRMS
-Acrochaetium sp. 1NL;Acrochaetium sp. 1NL;;;error;;;;2026-12-03;;none
+Acrochaetium sp. 1NL;Acrochaetium sp. 1NL;;;not_found;;;;2026-12-07;;none
 Aequorea vitrina;Aequorea vitrina;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;151552;;2026-12-03;;none
 Ahnfeltia plicata;Ahnfeltia plicata;sjøris;;artsdatabanken;Nortaxa (Artsdatabanken);106511;;2026-12-03;Red seaweed;WoRMS
 Akashiwo;Akashiwo;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;118297;;2026-12-03;;none
@@ -18,7 +18,7 @@ Alexandrium tamarense_Alexandrium sp. CCMP2079_Alexandrium sp. CCMP2080_Alexandr
 Alitta succinea_Hediste diversicolor;Alitta succinea / Hediste diversicolor;;;ambiguous;LCA: several species share this sequence;;;;;
 Alitta virens;Alitta virens;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;51042;;2026-12-03;Clam worm;WoRMS
 Alphaproteobacteria;Alphaproteobacteria;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;759;;2026-12-03;Α-proteobacteria;GBIF
-Alphaproteobacteria bacterium US3C007;Alphaproteobacteria bacterium US3C007;;;error;;;;2026-12-03;;none
+Alphaproteobacteria bacterium US3C007;Alphaproteobacteria bacterium US3C007;;;not_found;;;;2026-12-07;;none
 Ameronothrus;Ameronothrus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;139884;;2026-12-03;;none
 Ammodytes_marinus;Ammodytes marinus;havsil;;artsdatabanken;Nortaxa (Artsdatabanken);43107;;2026-12-03;Lesser sandeel;WoRMS
 Amphibalanus improvisus_Balanus sp.;Amphibalanus improvisus / Balanus sp.;;;ambiguous;LCA: several species share this sequence;;;;;
@@ -30,18 +30,18 @@ Anser anser_Anser indicus_Anser cygnoides;Anser anser / Anser indicus / Anser cy
 Aphanomyces;Aphanomyces;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;122203;;2026-12-03;;none
 Aphia;Aphia;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;43147;;2026-12-03;;none
 Aphia_minuta;Aphia minuta;glasskutling;glaskutling;artsdatabanken;Nortaxa (Artsdatabanken);43149;;2026-12-03;Transparent goby;WoRMS
-Apiospora arundinis;Apiospora arundinis;;;error;;;;2026-12-03;;none
+Apiospora arundinis;Apiospora arundinis;;;not_found;;;;2026-12-07;;none
 Aporrhais pespelecani;Aporrhais pespelecani;pelikanfotsnegl;pelikanfotsnigel;artsdatabanken;Nortaxa (Artsdatabanken);109102;;2026-12-03;Common pelican’s foot;WoRMS
 Arenicola marina;Arenicola marina;fjæremark;fjøremakk;artsdatabanken;Nortaxa (Artsdatabanken);51195;;2026-12-03;Blow lug;WoRMS
 Arthropoda;Arthropoda;leddyr;;artsdatabanken;Nortaxa (Artsdatabanken);39;;2026-12-03;Arthropods;WoRMS
-Arthropoda sp.;Arthropoda sp.;;;error;;;;2026-12-03;;none
+Arthropoda sp.;Arthropoda sp.;;;not_found;;;;2026-12-07;;none
 Arthropoda sp._Ramularia vizellae;Arthropoda sp. / Ramularia vizellae;;;ambiguous;LCA: several species share this sequence;;;;;
 Ascophyllum nodosum;Ascophyllum nodosum;grisetang;;artsdatabanken;Nortaxa (Artsdatabanken);107204;;2026-12-03;Egg wrack;WoRMS
 Aspergillus tennesseensis_Aspergillus creber_Aspergillus puulaauensis;Aspergillus tennesseensis / Aspergillus creber / Aspergillus puulaauensis;;;ambiguous;LCA: several species share this sequence;;;;;
 Aspergillus versicolor_Aspergillus sydowii_Aspergillus amoenus;Aspergillus versicolor / Aspergillus sydowii / Aspergillus amoenus;;;ambiguous;LCA: several species share this sequence;;;;;
 Asterias rubens;Asterias rubens;vanlig korstroll;vanleg krosstroll;artsdatabanken;Nortaxa (Artsdatabanken);3379;;2026-12-03;Common sea star;WoRMS
 Asterionella formosa;Asterionella formosa;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117626;;2026-12-03;;none
-Asterochloris sp. CNOR1;Asterochloris sp. CNOR1;;;error;;;;2026-12-03;;none
+Asterochloris sp. CNOR1;Asterochloris sp. CNOR1;;;not_found;;;;2026-12-07;;none
 Athripsodes cinereus_Trichoptera sp. BOLD:AAI7977;Athripsodes cinereus / Trichoptera sp. BOLD:AAI7977;;;ambiguous;LCA: several species share this sequence;;;;;
 Attheya;Attheya;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117380;;2026-12-03;;none
 Audouinella hermannii;Audouinella hermannii;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;106501;;2026-12-03;;none
@@ -57,42 +57,42 @@ Balanus crenatus_Balanus balanus_Balanus sp. HLC-26162_Balanus sp. HLC-26165_Amp
 Balanus sp. HLC-26164_Balanus balanus_Balanus crenatus_Balanus sp. HLC-26162_Balanus sp. HLC-26165;Balanus sp. HLC-26164 / Balanus balanus / Balanus crenatus / Balanus sp. HLC-26162 / Balanus sp. HLC-26165;;;ambiguous;LCA: several species share this sequence;;;;;
 Balanus sp. HLC-26165_Balanus crenatus_Balanus balanus_Balanus sp. HLC-26164_Balanus sp. HLC-26166_Amphibalanus improvisus;Balanus sp. HLC-26165 / Balanus crenatus / Balanus balanus / Balanus sp. HLC-26164 / Balanus sp. HLC-26166 / Amphibalanus improvisus;;;ambiguous;LCA: several species share this sequence;;;;;
 Baltidrilus costatus;Baltidrilus costatus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;204671;;2026-12-03;Bloodworm;GBIF
-Bangia sp. 2BAN;Bangia sp. 2BAN;;;error;;;;2026-12-03;;none
+Bangia sp. 2BAN;Bangia sp. 2BAN;;;not_found;;;;2026-12-07;;none
 Bathycoccus prasinos;Bathycoccus prasinos;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;118086;;2026-12-03;;none
 Belone_belone;Belone belone;horngjel;;artsdatabanken;Nortaxa (Artsdatabanken);42841;;2026-12-03;Garfish;WoRMS
-beta proteobacterium CB;beta proteobacterium CB;;;error;;;;2026-12-03;;none
+beta proteobacterium CB;beta proteobacterium CB;;;not_found;;;;2026-12-07;;none
 Betaproteobacteria;Betaproteobacteria;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;768;;2026-12-03;Γ-proteobacteria;GBIF
 Bittium reticulatum;Bittium reticulatum;dvergtårnsnegl;dvergtårnsnigel;artsdatabanken;Nortaxa (Artsdatabanken);108947;;2026-12-03;Needle shell;WoRMS
-Blumeria graminis f. sp. tritici;Blumeria graminis f. sp. tritici;;;error;;;;2026-12-03;;none
+Blumeria graminis f. sp. tritici;Blumeria graminis f. sp. tritici;;;not_found;;;;2026-12-07;;none
 Bolinopsis;Bolinopsis;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;16278;;2026-12-03;;none
 Bolinopsis infundibulum;Bolinopsis infundibulum;lobekammanet;;artsdatabanken;Nortaxa (Artsdatabanken);16279;;2026-12-03;Common northern comb jelly;WoRMS
 Bos taurus_Bos indicus_Gastrotricha sp.;Bos taurus / Bos indicus / Gastrotricha sp.;;;ambiguous;LCA: several species share this sequence;;;;;
 Bougainvillia muscus;Bougainvillia muscus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;129830;;2026-12-03;Bougainvillia polyp;GBIF
-Bradyrhizobium sp. SK17;Bradyrhizobium sp. SK17;;;error;;;;2026-12-03;;none
+Bradyrhizobium sp. SK17;Bradyrhizobium sp. SK17;;;not_found;;;;2026-12-07;;none
 Brissopsis lyrifera;Brissopsis lyrifera;lyresjømus;;artsdatabanken;Nortaxa (Artsdatabanken);107964;;2026-12-03;Heart urchin;WoRMS
 Buglossidium_luteum;Buglossidium luteum;glasstunge;;artsdatabanken;Nortaxa (Artsdatabanken);43255;;2026-12-03;Solenette;WoRMS
-Burkholderiaceae bacterium;Burkholderiaceae bacterium;;;error;;;;2026-12-03;;none
+Burkholderiaceae bacterium;Burkholderiaceae bacterium;;;not_found;;;;2026-12-07;;none
 Cadophora malorum;Cadophora malorum;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;223203;;2026-12-03;;none
 Calanus euxinus_Calanus helgolandicus;Calanus euxinus / Calanus helgolandicus;;;ambiguous;LCA: several species share this sequence;;;;;
 Calanus finmarchicus;Calanus finmarchicus;raudåte;;artsdatabanken;Nortaxa (Artsdatabanken);4684;;2026-12-03;;none
 Calanus helgolandicus_Calanus euxinus;Calanus helgolandicus / Calanus euxinus;;;ambiguous;LCA: several species share this sequence;;;;;
 Callionymus_lyra;Callionymus lyra;vanlig fløyfisk;vanleg fløyfisk;artsdatabanken;Nortaxa (Artsdatabanken);43137;;2026-12-03;Common dragonet;WoRMS
 Callionymus_maculatus;Callionymus maculatus;flekket fløyfisk;flekka fløyfisk;artsdatabanken;Nortaxa (Artsdatabanken);43138;;2026-12-03;Spotted dragonet;WoRMS
-Candidatus Levibacter;Candidatus Levibacter;;;error;;;;2026-12-03;;none
-Candidatus Methylopumilus;Candidatus Methylopumilus;;;error;;;;2026-12-03;;none
+Candidatus Levibacter;Candidatus Levibacter;;;not_found;;;;2026-12-07;;none
+Candidatus Methylopumilus;Candidatus Methylopumilus;;;not_found;;;;2026-12-07;;none
 Candidatus Methylopumilus planktonicus_Candidatus Methylopumilus universalis;Candidatus Methylopumilus planktonicus / Candidatus Methylopumilus universalis;;;ambiguous;LCA: several species share this sequence;;;;;
-Candidatus Methylopumilus universalis;Candidatus Methylopumilus universalis;;;error;;;;2026-12-03;;none
-Candidatus Njordibacter;Candidatus Njordibacter;;;error;;;;2026-12-03;;none
+Candidatus Methylopumilus universalis;Candidatus Methylopumilus universalis;;;not_found;;;;2026-12-07;;none
+Candidatus Njordibacter;Candidatus Njordibacter;;;not_found;;;;2026-12-07;;none
 Candidatus Pelagibacter;Candidatus Pelagibacter;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;AphiaID:573762;;2026-12-03;;none
-Candidatus Pelagibacter bacterium nBUS_44;Candidatus Pelagibacter bacterium nBUS_44;;;error;;;;2026-12-03;;none
-Candidatus Pelagibacterales;Candidatus Pelagibacterales;;;error;;;;2026-12-03;;none
-Candidatus Pelagibacterales bacterium;Candidatus Pelagibacterales bacterium;;;error;;;;2026-12-03;;none
-Candidatus Planktophila;Candidatus Planktophila;;;error;;;;2026-12-03;;none
-Candidatus Pseudothioglobus;Candidatus Pseudothioglobus;;;error;;;;2026-12-03;;none
+Candidatus Pelagibacter bacterium nBUS_44;Candidatus Pelagibacter bacterium nBUS_44;;;not_found;;;;2026-12-07;;none
+Candidatus Pelagibacterales;Candidatus Pelagibacterales;;;not_found;;;;2026-12-07;;none
+Candidatus Pelagibacterales bacterium;Candidatus Pelagibacterales bacterium;;;not_found;;;;2026-12-07;;none
+Candidatus Planktophila;Candidatus Planktophila;;;not_found;;;;2026-12-07;;none
+Candidatus Pseudothioglobus;Candidatus Pseudothioglobus;;;not_found;;;;2026-12-07;;none
 Candidatus Pseudothioglobus singularis_Candidatus Pseudothioglobus singularis PS1;Candidatus Pseudothioglobus singularis / Candidatus Pseudothioglobus singularis PS1;;;ambiguous;LCA: several species share this sequence;;;;;
 Canis lupus familiaris_Canis lupus;Canis lupus familiaris / Canis lupus;;;ambiguous;LCA: several species share this sequence;;;;;
 Canis lupus familiaris_Canis lupus baileyi_Canis lupus;Canis lupus familiaris / Canis lupus baileyi / Canis lupus;;;ambiguous;LCA: several species share this sequence;;;;;
-Capitella sp. TD67;Capitella sp. TD67;;;error;;;;2026-12-03;;none
+Capitella sp. TD67;Capitella sp. TD67;;;not_found;;;;2026-12-07;;none
 Catriona aurantia;Catriona aurantia;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;186512;;2026-12-03;Corange-tip cuthona;WoRMS
 Centropages;Centropages;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;4788;;2026-12-03;;none
 Centropages hamatus;Centropages hamatus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;4789;;2026-12-03;;none
@@ -101,7 +101,7 @@ Cephalothrix filiformis_Cephalothrix linearis_Cephalothrix sp. 08PROBE-0126_Ceph
 Cephalothrix spiralis_Cephalothrix linearis_Cephalothrix sp. 08PROBE-0126_Cephalothrix filiformis;Cephalothrix spiralis / Cephalothrix linearis / Cephalothrix sp. 08PROBE-0126 / Cephalothrix filiformis;;;ambiguous;LCA: several species share this sequence;;;;;
 Chaetoceros;Chaetoceros;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117388;;2026-12-03;;none
 Chaetoceros tenuissimus;Chaetoceros tenuissimus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117422;;2026-12-03;;none
-Cheilostomatida sp.;Cheilostomatida sp.;;;error;;;;2026-12-03;;none
+Cheilostomatida sp.;Cheilostomatida sp.;;;not_found;;;;2026-12-07;;none
 Chloroparvula pacifica;Chloroparvula pacifica;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;AphiaID:1361158;;2026-12-03;;none
 Chloropicon roscoffensis;Chloropicon roscoffensis;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;AphiaID:1361153;;2026-12-03;;none
 Ciliata;Ciliata;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;42772;;2026-12-03;;none
@@ -118,7 +118,7 @@ Coccus hesperidum_Eulecanium sp. 1-FH-2023_Coccus pseudomagnoliarum;Coccus hespe
 Corymorpha nutans;Corymorpha nutans;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;129702;;2026-12-03;Nodding hydroid;WoRMS
 Coryphella verrucosa_Flabellina sp. KL01;Coryphella verrucosa / Flabellina sp. KL01;;;ambiguous;LCA: several species share this sequence;;;;;
 Craspedacusta sowerbii;Craspedacusta sowerbii;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;300052;;2026-12-03;Freshwater jellyfish;WoRMS
-Crustacea environmental sample;Crustacea environmental sample;;;error;;;;2026-12-03;;none
+Crustacea environmental sample;Crustacea environmental sample;;;not_found;;;;2026-12-07;;none
 Crystallogobius_linearis;Crystallogobius linearis;krystallkutling;;artsdatabanken;Nortaxa (Artsdatabanken);43146;;2026-12-03;Crystal goby;WoRMS
 Ctenolabrus;Ctenolabrus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;43041;;2026-12-03;;none
 Ctenolabrus rupestris;Ctenolabrus rupestris;bergnebb;;artsdatabanken;Nortaxa (Artsdatabanken);43042;;2026-12-03;Goldsinny;WoRMS
@@ -140,12 +140,12 @@ Dinophysis caudata_Dinophysis tripos_Dinophysis miles_Dinophysis acuminata_Dinop
 Ditrichocorycaeus anglicus;Ditrichocorycaeus anglicus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;15920;;2026-12-03;;none
 Ditylum brightwellii;Ditylum brightwellii;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117486;;2026-12-03;;none
 Dynamena pumila;Dynamena pumila;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;129991;;2026-12-03;Garland hydroid;WoRMS
-Echiniscoides sp. SigiNorth;Echiniscoides sp. SigiNorth;;;error;;;;2026-12-03;;none
+Echiniscoides sp. SigiNorth;Echiniscoides sp. SigiNorth;;;not_found;;;;2026-12-07;;none
 Echinocardium cordatum;Echinocardium cordatum;sandsjømus;;artsdatabanken;Nortaxa (Artsdatabanken);107967;;2026-12-03;Heart-urchin;WoRMS
 Echinoidea;Echinoidea;sjøpiggsvin;;artsdatabanken;Nortaxa (Artsdatabanken);397;;2026-12-03;Sea urchins;WoRMS
 Edwardsia longicornis;Edwardsia longicornis;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;5227;;2026-12-03;;none
 Eiseniella tetraedra_Eiseniella tetraedra complex sp. L1 DP-2018;Eiseniella tetraedra / Eiseniella tetraedra complex sp. L1 DP-2018;;;ambiguous;LCA: several species share this sequence;;;;;
-Elachista sp. 1fucicola BOLD-2018;Elachista sp. 1fucicola BOLD-2018;;;error;;;;2026-12-03;;none
+Elachista sp. 1fucicola BOLD-2018;Elachista sp. 1fucicola BOLD-2018;;;not_found;;;;2026-12-07;;none
 Electra;Electra;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;41931;;2026-12-03;;none
 Electra pilosa;Electra pilosa;stjernemosdyr;;artsdatabanken;Nortaxa (Artsdatabanken);41935;;2026-12-03;Hairy Sea-mat;GBIF
 Emiliania huxleyi_Gephyrocapsa muellerae_Gephyrocapsa parvula;Emiliania huxleyi / Gephyrocapsa muellerae / Gephyrocapsa parvula;;;ambiguous;LCA: several species share this sequence;;;;;
@@ -179,7 +179,7 @@ Florenciella;Florenciella;;;no_norwegian_name;known, but no Norwegian name in No
 Fucus distichus;Fucus distichus;båetang;;artsdatabanken;Nortaxa (Artsdatabanken);107208;;2026-12-03;Brown seaweed;WoRMS
 Fucus serratus_Fucus distichus;Fucus serratus / Fucus distichus;;;ambiguous;LCA: several species share this sequence;;;;;
 Fucus spiralis_Fucus vesiculosus_Fucus virsoides;Fucus spiralis / Fucus vesiculosus / Fucus virsoides;;;ambiguous;LCA: several species share this sequence;;;;;
-fungal sp. Pr8;fungal sp. Pr8;;;error;;;;2026-12-03;;none
+fungal sp. Pr8;fungal sp. Pr8;;;not_found;;;;2026-12-07;;none
 Gadiculus_argenteus;Gadiculus argenteus;sølvtorsk;;artsdatabanken;Nortaxa (Artsdatabanken);42796;;2026-12-03;Silvery pout;WoRMS
 Gadidae;Gadidae;torskefamilien;;artsdatabanken;Nortaxa (Artsdatabanken);42779;;2026-12-03;Cods and haddocks;WoRMS
 Gadus_morhua;Gadus morhua;torsk;;artsdatabanken;Nortaxa (Artsdatabanken);42798;;2026-12-03;Atlantic cod;WoRMS
@@ -197,7 +197,7 @@ Gobius_niger;Gobius niger;svartkutling;;artsdatabanken;Nortaxa (Artsdatabanken);
 Gobiusculus;Gobiusculus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;43156;;2026-12-03;Two-spotted goby;GBIF
 Gobiusculus_flavescens;Gobiusculus flavescens;tangkutling;;artsdatabanken;Nortaxa (Artsdatabanken);43157;Pomatoschistus flavescens;2026-12-03;Two-spotted Goby;GBIF
 Guinardia delicatula;Guinardia delicatula;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117521;;2026-12-03;;none
-Gymnocephalus_cernua;Gymnocephalus cernua;hork;;unverified;suggestion, not checked;;;2026-12-03;Eurasian Ruffe;GBIF
+Gymnocephalus_cernua;Gymnocephalus cernua;hork;;unverified;suggestion, not checked;;;2026-12-07;Eurasian Ruffe;GBIF
 Gymnodiniaceae;Gymnodiniaceae;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;118296;;2026-12-03;;none
 Halichoerus grypus;Halichoerus grypus;havert;;artsdatabanken;Nortaxa (Artsdatabanken);48053;;2026-12-03;Gray seal;WoRMS
 Halichondria dokdoensis_Halichondria sp. HK-2019_Halichondria panicea_Hymeniacidon actites;Halichondria dokdoensis / Halichondria sp. HK-2019 / Halichondria panicea / Hymeniacidon actites;;;ambiguous;LCA: several species share this sequence;;;;;
@@ -211,9 +211,9 @@ Henlea;Henlea;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsd
 Heterocapsa;Heterocapsa;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;118422;;2026-12-03;;none
 Heterocapsa rotundata;Heterocapsa rotundata;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;118423;;2026-12-03;;none
 Heteromastus filiformis_Capitellidae sp. SERC INVERT 2606_Capitellidae sp. SERC INVERT 2819_Capitellidae sp. SERC INVERT 2431_Capitellidae sp. SERC INVERT 2820_Capitellidae sp. CMC01_Mediomastus sp. BIOUG06837-B10_Capitellidae sp. SERC INVERT 2605_Capitellidae sp. SERC INVERT 2598;Heteromastus filiformis / Capitellidae sp. SERC INVERT 2606 / Capitellidae sp. SERC INVERT 2819 / Capitellidae sp. SERC INVERT 2431 / Capitellidae sp. SERC INVERT 2820 / Capitellidae sp. CMC01 / Mediomastus sp. BIOUG06837-B10 / Capitellidae sp. SERC INVERT 2605 / Capitellidae sp. SERC INVERT 2598;;;ambiguous;LCA: several species share this sequence;;;;;
-Hiatella sp. K HML-2015;Hiatella sp. K HML-2015;;;error;;;;2026-12-03;;none
+Hiatella sp. K HML-2015;Hiatella sp. K HML-2015;;;not_found;;;;2026-12-07;;none
 Hildenbrandia rubra;Hildenbrandia rubra;fjæreblod;fjøreblod;artsdatabanken;Nortaxa (Artsdatabanken);106806;;2026-12-03;Rusty Rock;GBIF
-Hildenbrandia sp. 42GWS;Hildenbrandia sp. 42GWS;;;error;;;;2026-12-03;;none
+Hildenbrandia sp. 42GWS;Hildenbrandia sp. 42GWS;;;not_found;;;;2026-12-07;;none
 Hildenbrandia sp. 9GWS_Hildenbrandia rubra;Hildenbrandia sp. 9GWS / Hildenbrandia rubra;;;ambiguous;LCA: several species share this sequence;;;;;
 Hippoglossoides platessoides;Hippoglossoides platessoides;gapeflyndre;;artsdatabanken;Nortaxa (Artsdatabanken);43245;;2026-12-03;American plaice;WoRMS
 Hippoglossoides_platessoides;Hippoglossoides platessoides;gapeflyndre;;artsdatabanken;Nortaxa (Artsdatabanken);43245;;2026-12-03;American plaice;WoRMS
@@ -229,7 +229,7 @@ Hypogastrura viatica_Hypogastrura purpurescens_Hypogastrura sp. CONAB791-10_Hypo
 Hypogymnia;Hypogymnia;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;71753;;2026-12-03;;none
 Hypogymnia vittata;Hypogymnia vittata;randkvistlav;;artsdatabanken;Nortaxa (Artsdatabanken);71796;;2026-12-03;Brownish Monk's-hood Lichen;GBIF
 Insecta;Insecta;insekter;insekt;artsdatabanken;Nortaxa (Artsdatabanken);89;;2026-12-03;Insects;WoRMS
-Insecta sp.;Insecta sp.;;;error;;;;2026-12-03;;none
+Insecta sp.;Insecta sp.;;;not_found;;;;2026-12-07;;none
 Isochrysis galbana;Isochrysis galbana;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117040;;2026-12-03;;none
 Jaera ischiosetosa_Jaera albifrons_Jaera cf. forsmani_Jaera praehirsuta_Jaera sp.;Jaera ischiosetosa / Jaera albifrons / Jaera cf. forsmani / Jaera praehirsuta / Jaera sp.;;;ambiguous;LCA: several species share this sequence;;;;;
 Kareniaceae;Kareniaceae;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;147350;;2026-12-03;;none
@@ -253,7 +253,7 @@ Lampetra_planeri;Lampetra planeri;bekkeniøye;bekkeniauge;artsdatabanken;Nortaxa
 Larus argentatus_Larus fuscus_Larus occidentalis_Larus brachyrhynchus_Larus fuscus intermedius_Larus fuscus graellsii_Larus cachinnans_Larus dominicanus_birdstrike environmental sample;Larus argentatus / Larus fuscus / Larus occidentalis / Larus brachyrhynchus / Larus fuscus intermedius / Larus fuscus graellsii / Larus cachinnans / Larus dominicanus / birdstrike environmental sample;;;ambiguous;LCA: several species share this sequence;;;;;
 Larus marinus_Larus hyperboreus_Larus michahellis_Larus argentatus_Larus armenicus;Larus marinus / Larus hyperboreus / Larus michahellis / Larus argentatus / Larus armenicus;;;ambiguous;LCA: several species share this sequence;;;;;
 Leathesia marina_Leathesia difformis;Leathesia marina / Leathesia difformis;;;ambiguous;LCA: several species share this sequence;;;;;
-Leptodontidium sp. 2 PMI_412;Leptodontidium sp. 2 PMI_412;;;error;;;;2026-12-03;;none
+Leptodontidium sp. 2 PMI_412;Leptodontidium sp. 2 PMI_412;;;not_found;;;;2026-12-07;;none
 Leptosiphonia fibrillosa;Leptosiphonia fibrillosa;tangdokke;;artsdatabanken;Nortaxa (Artsdatabanken);224467;;2026-12-03;;none
 Lesueurigobius_friesii;Lesueurigobius friesii;spisshalet kutling;spisshala kutling;artsdatabanken;Nortaxa (Artsdatabanken);43167;;2026-12-03;Fries's goby;WoRMS
 Leucocryptos marina;Leucocryptos marina;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;116945;;2026-12-03;;none
@@ -271,19 +271,19 @@ Malassezia globosa_Cerebratulus environmental sample_Culex bahamensis;Malassezia
 Mallotus_villosus;Mallotus villosus;lodde;;artsdatabanken;Nortaxa (Artsdatabanken);42659;;2026-12-03;Capelin;WoRMS
 Margalefidinium;Margalefidinium;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;AphiaID:990875;;2026-12-03;;none
 Margalefidinium polykrikoides_uncultured dinoflagellate;Margalefidinium polykrikoides / uncultured dinoflagellate;;;ambiguous;LCA: several species share this sequence;;;;;
-Margaritispora;Margaritispora;;;error;;;;2026-12-03;;none
+Margaritispora;Margaritispora;;;not_found;;;;2026-12-07;;none
 Marthasterias glacialis;Marthasterias glacialis;piggkorstroll;;artsdatabanken;Nortaxa (Artsdatabanken);3353;;2026-12-03;Spiny starfish;WoRMS
 Meganyctiphanes norvegica_Euphausiacea sp. caab196_Euphausiacea sp. caab201_Euphausiacea sp. caab177_Euphausiacea sp. caab198_Philocheras sp. JMdS-2012;Meganyctiphanes norvegica / Euphausiacea sp. caab196 / Euphausiacea sp. caab201 / Euphausiacea sp. caab177 / Euphausiacea sp. caab198 / Philocheras sp. JMdS-2012;;;ambiguous;LCA: several species share this sequence;;;;;
-Meira sp. (in: basidiomycete fungi);Meira sp. (in: basidiomycete fungi);;;error;;;;2026-12-03;;none
+Meira sp. (in: basidiomycete fungi);Meira sp. (in: basidiomycete fungi);;;not_found;;;;2026-12-07;;none
 Melanodothis sp. VS III C KN 2_Cladosporium sp. SL-16_Cladosporium sp. F190_Cladosporium sp.;Melanodothis sp. VS III C KN 2 / Cladosporium sp. SL-16 / Cladosporium sp. F190 / Cladosporium sp.;;;ambiguous;LCA: several species share this sequence;;;;;
 Melanogrammus_aeglefinus;Melanogrammus aeglefinus;hyse;;artsdatabanken;Nortaxa (Artsdatabanken);42800;;2026-12-03;Haddock;WoRMS
 Melosira;Melosira;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117496;;2026-12-03;;none
 Membranipora membranacea;Membranipora membranacea;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;41988;;2026-12-03;Lacy crust bryozoan;WoRMS
 Merlangius merlangus;Merlangius merlangus;hvitting;kviting;artsdatabanken;Nortaxa (Artsdatabanken);42802;;2026-12-03;Whiting;WoRMS
 Merlangius_merlangus;Merlangius merlangus;hvitting;kviting;artsdatabanken;Nortaxa (Artsdatabanken);42802;;2026-12-03;Whiting;WoRMS
-Methylocystis echinoides;Methylocystis echinoides;;;error;;;;2026-12-03;;none
+Methylocystis echinoides;Methylocystis echinoides;;;not_found;;;;2026-12-07;;none
 Methylophilaceae;Methylophilaceae;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;AphiaID:571358;;2026-12-03;;none
-Methylophilaceae bacterium LSUCC0268;Methylophilaceae bacterium LSUCC0268;;;error;;;;2026-12-03;;none
+Methylophilaceae bacterium LSUCC0268;Methylophilaceae bacterium LSUCC0268;;;not_found;;;;2026-12-07;;none
 Metridia lucens;Metridia lucens;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;4678;;2026-12-03;;none
 Metridium senile_Metridium sp. HLC-24050_Metridium sp. HLC-30015;Metridium senile / Metridium sp. HLC-24050 / Metridium sp. HLC-30015;;;ambiguous;LCA: several species share this sequence;;;;;
 Microcalanus pusillus;Microcalanus pusillus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;4721;;2026-12-03;;none
@@ -301,7 +301,7 @@ Mnemiopsis leidyi;Mnemiopsis leidyi;amerikansk lobemanet;;artsdatabanken;Nortaxa
 Monocorophium insidiosum;Monocorophium insidiosum;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;1823;;2026-12-03;;none
 Monopylephorus rubroniveus;Monopylephorus rubroniveus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;204684;;2026-12-03;;none
 Monstrilla helgolandica;Monstrilla helgolandica;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;16144;;2026-12-03;;none
-Mrakia gelida;Mrakia gelida;;;error;;;;2026-12-03;;none
+Mrakia gelida;Mrakia gelida;;;not_found;;;;2026-12-07;;none
 Mucor hiemalis_Mucor nidicola;Mucor hiemalis / Mucor nidicola;;;ambiguous;LCA: several species share this sequence;;;;;
 Mya arenaria;Mya arenaria;vanlig sandskjell;vanleg sandskjel;artsdatabanken;Nortaxa (Artsdatabanken);108393;;2026-12-03;Large-neck clam;WoRMS
 Mycocalicium subtile;Mycocalicium subtile;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;75916;;2026-12-03;Snag Pin;GBIF
@@ -328,8 +328,8 @@ Nanomia cara;Nanomia cara;;;no_norwegian_name;known, but no Norwegian name in No
 Nassarius nitidus_Tritia reticulata;Nassarius nitidus / Tritia reticulata;;;ambiguous;LCA: several species share this sequence;;;;;
 Nemoura avicularis;Nemoura avicularis;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;49655;;2026-12-03;Small Brown;GBIF
 Nemurella pictetii;Nemurella pictetii;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;49661;;2026-12-03;Pictet's Small Brown;GBIF
-Neocatenulostroma;Neocatenulostroma;;;error;;;;2026-12-03;;none
-Neocatenulostroma microsporum;Neocatenulostroma microsporum;;;error;;;;2026-12-03;;none
+Neocatenulostroma;Neocatenulostroma;;;not_found;;;;2026-12-07;;none
+Neocatenulostroma microsporum;Neocatenulostroma microsporum;;;not_found;;;;2026-12-07;;none
 Nephrops;Nephrops;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;16524;;2026-12-03;;none
 Nephrops norvegicus;Nephrops norvegicus;sjøkreps;;artsdatabanken;Nortaxa (Artsdatabanken);16525;;2026-12-03;Dublin Bay lobster;WoRMS
 Nereimyra;Nereimyra;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;127600;;2026-12-03;;none
@@ -339,7 +339,7 @@ Nitrosomonadales;Nitrosomonadales;;;no_norwegian_name;known, but no Norwegian na
 Nusuttodinium poecilochroum_Nusuttodinium latum;Nusuttodinium poecilochroum / Nusuttodinium latum;;;ambiguous;LCA: several species share this sequence;;;;;
 Obelia dichotoma_Obelia geniculata_Obelia sp. 2 SL-2013;Obelia dichotoma / Obelia geniculata / Obelia sp. 2 SL-2013;;;ambiguous;LCA: several species share this sequence;;;;;
 Obelia longissima_Obelia sp. 3 SL-2013_Obelia dichotoma;Obelia longissima / Obelia sp. 3 SL-2013 / Obelia dichotoma;;;ambiguous;LCA: several species share this sequence;;;;;
-Obelia sp. 1 SL-2013;Obelia sp. 1 SL-2013;;;error;;;;2026-12-03;;none
+Obelia sp. 1 SL-2013;Obelia sp. 1 SL-2013;;;not_found;;;;2026-12-07;;none
 Oithona similis;Oithona similis;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;207724;;2026-12-03;;none
 Oncorhynchus_gorbuscha;Oncorhynchus gorbuscha;pukkellaks;;artsdatabanken;Nortaxa (Artsdatabanken);42672;;2026-12-03;Humpback salmon;WoRMS
 Onoba semicostata;Onoba semicostata;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;109072;;2026-12-03;Semi-ribbed spire snail;WoRMS
@@ -360,7 +360,7 @@ Penilia avirostris;Penilia avirostris;;;no_norwegian_name;known, but no Norwegia
 Penilia avirostris_uncultured Jiaozhou Bay zooplankton;Penilia avirostris / uncultured Jiaozhou Bay zooplankton;;;ambiguous;LCA: several species share this sequence;;;;;
 Perca_fluviatilis;Perca fluviatilis;abbor;;artsdatabanken;Nortaxa (Artsdatabanken);42983;;2026-12-03;European perch;WoRMS
 Peringia;Peringia;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;120967;;2026-12-03;;none
-Phaeocystis cf. pouchetii;Phaeocystis cf. pouchetii;;;error;;;;2026-12-03;;none
+Phaeocystis cf. pouchetii;Phaeocystis cf. pouchetii;;;not_found;;;;2026-12-07;;none
 Phaeocystis globosa;Phaeocystis globosa;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117049;;2026-12-03;;none
 Phaeophyscia;Phaeophyscia;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;73680;;2026-12-03;Wreath Lichens;GBIF
 Philine denticulata;Philine denticulata;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;109425;;2026-12-03;;none
@@ -370,10 +370,10 @@ Phoronis muelleri;Phoronis muelleri;;;no_norwegian_name;known, but no Norwegian 
 Phoxinus;Phoxinus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;42634;;2026-12-03;Redbelly Daces;GBIF
 Phoxinus phoxinus_Phoxinus sp. Ex81D6_Phoxinus sp. Ex67E10_Phoxinus sp. Ex73F2_Phoxinus sp. Ex72E2_Phoxinus sp. Ex72E1_Phoxinus sp. Ex63A4_Phoxinus sp. Ex73E11_Phoxinus sp. Ex79B12;Phoxinus phoxinus / Phoxinus sp. Ex81D6 / Phoxinus sp. Ex67E10 / Phoxinus sp. Ex73F2 / Phoxinus sp. Ex72E2 / Phoxinus sp. Ex72E1 / Phoxinus sp. Ex63A4 / Phoxinus sp. Ex73E11 / Phoxinus sp. Ex79B12;;;ambiguous;LCA: several species share this sequence;;;;;
 Phrynorhombus_norvegicus;Phrynorhombus norvegicus;småvar;;artsdatabanken;Nortaxa (Artsdatabanken);43228;;2026-12-03;Norwegian topknot;WoRMS
-Phycodrys sp. 1NB;Phycodrys sp. 1NB;;;error;;;;2026-12-03;;none
+Phycodrys sp. 1NB;Phycodrys sp. 1NB;;;not_found;;;;2026-12-07;;none
 Phyllophora pseudoceranoides;Phyllophora pseudoceranoides;krusblekke;krusblekkje;artsdatabanken;Nortaxa (Artsdatabanken);125847;Phyllophora pseudoceranoïdes;2026-12-03;;none
 Phymatolithon cf. laevigatum VP-2016_uncultured Corallinales;Phymatolithon cf. laevigatum VP-2016 / uncultured Corallinales;;;ambiguous;LCA: several species share this sequence;;;;;
-Picochlorum sp. soloecismus;Picochlorum sp. soloecismus;;;error;;;;2026-12-03;;none
+Picochlorum sp. soloecismus;Picochlorum sp. soloecismus;;;not_found;;;;2026-12-07;;none
 Platichthys flesus;Platichthys flesus;skrubbe;;artsdatabanken;Nortaxa (Artsdatabanken);43239;;2026-12-03;European flounder;WoRMS
 Platichthys_flesus;Platichthys flesus;skrubbe;;artsdatabanken;Nortaxa (Artsdatabanken);43239;;2026-12-03;European flounder;WoRMS
 Platismatia glauca;Platismatia glauca;papirlav;;artsdatabanken;Nortaxa (Artsdatabanken);72526;;2026-12-03;Varied Rag Lichen;GBIF
@@ -389,8 +389,8 @@ Polyarthra dolichoptera;Polyarthra dolichoptera;;;no_norwegian_name;known, but n
 Polydora;Polydora;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;152399;;2026-12-03;;none
 Polydora cornuta;Polydora cornuta;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;153048;;2026-12-03;Polydora mud worm;GBIF
 Polydora onagawaensis;Polydora onagawaensis;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;228108;;2026-12-03;;none
-Polynucleobacter;Polynucleobacter;;;error;;;;2026-12-03;;none
-Polynucleobacter sp. Adler-ghost;Polynucleobacter sp. Adler-ghost;;;error;;;;2026-12-03;;none
+Polynucleobacter;Polynucleobacter;;;not_found;;;;2026-12-07;;none
+Polynucleobacter sp. Adler-ghost;Polynucleobacter sp. Adler-ghost;;;not_found;;;;2026-12-07;;none
 Pomatoschistus;Pomatoschistus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;43151;;2026-12-03;;none
 Pomatoschistus_microps;Pomatoschistus microps;leirkutling;;artsdatabanken;Nortaxa (Artsdatabanken);43154;;2026-12-03;Common goby;WoRMS
 Pomatoschistus_minutus;Pomatoschistus minutus;sandkutling;;artsdatabanken;Nortaxa (Artsdatabanken);43155;;2026-12-03;Sand goby;WoRMS
@@ -400,7 +400,7 @@ Pontophilus norvegicus;Pontophilus norvegicus;nipiggmudderreke;nipigggjørmereke
 Prionospio fallax;Prionospio fallax;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;144474;;2026-12-03;;none
 Prorocentrum;Prorocentrum;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;118532;;2026-12-03;;none
 Prorocentrum pervagatum_Prorocentrum sp. S8-82_Prorocentrum sp. S8-27_Prorocentrum sp. S8-88_Prorocentrum sp. S8-95_Prorocentrum minimum_Prorocentrum micans_Prorocentrum sp. ES11-88_uncultured dinoflagellate;Prorocentrum pervagatum / Prorocentrum sp. S8-82 / Prorocentrum sp. S8-27 / Prorocentrum sp. S8-88 / Prorocentrum sp. S8-95 / Prorocentrum minimum / Prorocentrum micans / Prorocentrum sp. ES11-88 / uncultured dinoflagellate;;;ambiguous;LCA: several species share this sequence;;;;;
-Protoperidinium cf. depressum;Protoperidinium cf. depressum;;;error;;;;2026-12-03;;none
+Protoperidinium cf. depressum;Protoperidinium cf. depressum;;;not_found;;;;2026-12-07;;none
 Protoperidinium cf. depressum_uncultured dinoflagellate;Protoperidinium cf. depressum / uncultured dinoflagellate;;;ambiguous;LCA: several species share this sequence;;;;;
 Protoperidinium cf. depressum_uncultured dinoflagellate_Thoracosphaera heimii;Protoperidinium cf. depressum / uncultured dinoflagellate / Thoracosphaera heimii;;;ambiguous;LCA: several species share this sequence;;;;;
 Pseudamussium peslutrae_Pseudamussium clavatum;Pseudamussium peslutrae / Pseudamussium clavatum;;;ambiguous;LCA: several species share this sequence;;;;;
@@ -419,7 +419,7 @@ Rana temporaria;Rana temporaria;buttsnutefrosk;;artsdatabanken;Nortaxa (Artsdata
 Raniceps_raninus;Raniceps raninus;paddetorsk;;artsdatabanken;Nortaxa (Artsdatabanken);42790;;2026-12-03;Lesser fork-beard;WoRMS
 Rattus norvegicus;Rattus norvegicus;brunrotte;;artsdatabanken;Nortaxa (Artsdatabanken);47953;;2026-12-03;Brown rat;WoRMS
 Rheocricotopus;Rheocricotopus;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;17683;;2026-12-03;;none
-Rhodobacteraceae bacterium Araon29;Rhodobacteraceae bacterium Araon29;;;error;;;;2026-12-03;;none
+Rhodobacteraceae bacterium Araon29;Rhodobacteraceae bacterium Araon29;;;not_found;;;;2026-12-07;;none
 Rhodothamniella floridula;Rhodothamniella floridula;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;106829;;2026-12-03;Red seaweed;WoRMS
 Rhodotorula graminis_Rhodotorula diobovata_Rhodotorula babjevae;Rhodotorula graminis / Rhodotorula diobovata / Rhodotorula babjevae;;;ambiguous;LCA: several species share this sequence;;;;;
 Rhodotorula sp. CCFEE 5036_Brevundimonas sp. Br13_Rhodotorula mucilaginosa_Rhodotorula sp. J31;Rhodotorula sp. CCFEE 5036 / Brevundimonas sp. Br13 / Rhodotorula mucilaginosa / Rhodotorula sp. J31;;;ambiguous;LCA: several species share this sequence;;;;;
@@ -441,7 +441,7 @@ Scophthalmus_maximus;Scophthalmus maximus;piggvar;;artsdatabanken;Nortaxa (Artsd
 Scophthalmus_rhombus;Scophthalmus rhombus;slettvar;;artsdatabanken;Nortaxa (Artsdatabanken);43218;;2026-12-03;Brill;WoRMS
 Scrippsiella sp. DINOB785-08_Thoracosphaera heimii_Alexandrium tamarense_Alexandrium sp. CCMP2079_Alexandrium sp. CCMP2080_Alexandrium sp. CCMP2724_Alexandrium pseudogonyaulax_Alexandrium minutum_Alexandrium sp. RFS-2009a_Alexandrium fundyense_Alexandrium concavum;Scrippsiella sp. DINOB785-08 / Thoracosphaera heimii / Alexandrium tamarense / Alexandrium sp. CCMP2079 / Alexandrium sp. CCMP2080 / Alexandrium sp. CCMP2724 / Alexandrium pseudogonyaulax / Alexandrium minutum / Alexandrium sp. RFS-2009a / Alexandrium fundyense / Alexandrium concavum;;;ambiguous;LCA: several species share this sequence;;;;;
 Scyliorhinus_canicula;Scyliorhinus canicula;småflekket rødhai;småflekka raudhai;artsdatabanken;Nortaxa (Artsdatabanken);42467;;2026-12-03;Dogfish;WoRMS
-Segatella;Segatella;;;error;;;;2026-12-03;;none
+Segatella;Segatella;;;not_found;;;;2026-12-07;;none
 Semibalanus balanoides;Semibalanus balanoides;fjærerur;fjørerur;artsdatabanken;Nortaxa (Artsdatabanken);48282;;2026-12-03;Acorn barnacle;WoRMS
 Sepiola atlantica_Sepietta oweniana_Sepietta neglecta;Sepiola atlantica / Sepietta oweniana / Sepietta neglecta;;;ambiguous;LCA: several species share this sequence;;;;;
 Skeletonema marinoi_Skeletonema costatum_Skeletonema dohrnii;Skeletonema marinoi / Skeletonema costatum / Skeletonema dohrnii;;;ambiguous;LCA: several species share this sequence;;;;;
@@ -458,7 +458,7 @@ Suberitidae;Suberitidae;;;no_norwegian_name;known, but no Norwegian name in Nort
 Sundstroemia setigera;Sundstroemia setigera;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;AphiaID:1590706;;2026-12-03;;none
 Symphodus_melops;Symphodus melops;grønngylte;grøngylte;artsdatabanken;Nortaxa (Artsdatabanken);43044;;2026-12-03;Corkwing Wrasse;GBIF
 Synchaeta baltica_Evadne sp.;Synchaeta baltica / Evadne sp.;;;ambiguous;LCA: several species share this sequence;;;;;
-Synchaeta cf. tremula/oblonga UO-2012;Synchaeta cf. tremula/oblonga UO-2012;;;error;;;;2026-12-03;;none
+Synchaeta cf. tremula/oblonga UO-2012;Synchaeta cf. tremula/oblonga UO-2012;;;not_found;;;;2026-12-07;;none
 Synchaeta gyrina;Synchaeta gyrina;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;51713;;2026-12-03;;none
 Synchaeta oblonga_Synchaeta sp. WM-2017c_Synchaeta sp. AMD-2002_Synchaeta cf. tremula/oblonga UO-2012;Synchaeta oblonga / Synchaeta sp. WM-2017c / Synchaeta sp. AMD-2002 / Synchaeta cf. tremula/oblonga UO-2012;;;ambiguous;LCA: several species share this sequence;;;;;
 Synchaeta vorax;Synchaeta vorax;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;51718;;2026-12-03;;none
@@ -477,7 +477,7 @@ Temora longicornis;Temora longicornis;;;no_norwegian_name;known, but no Norwegia
 Thalassionema;Thalassionema;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117684;;2026-12-03;;none
 Thalassiosira nordenskioeldii;Thalassiosira nordenskioeldii;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;117593;;2026-12-03;;none
 Thoracosphaera heimii_Scrippsiella sp. CS-295/A_Scrippsiella sp. DINOB785-08_Azadinium dalianense_Azadinium cf. poporum HJ-2011_Azadinium poporum_Peridinium sp. ES4-25_Peridinium sp. ES18-113_Peridinium sp. ES18-115_Peridinium sp. ES18-120_Peridinium sp. ES18-117_Peridinium sp. ES18-116_uncultured Thecadinium_Scrippsiella precaria;Thoracosphaera heimii / Scrippsiella sp. CS-295/A / Scrippsiella sp. DINOB785-08 / Azadinium dalianense / Azadinium cf. poporum HJ-2011 / Azadinium poporum / Peridinium sp. ES4-25 / Peridinium sp. ES18-113 / Peridinium sp. ES18-115 / Peridinium sp. ES18-120 / Peridinium sp. ES18-117 / Peridinium sp. ES18-116 / uncultured Thecadinium / Scrippsiella precaria;;;ambiguous;LCA: several species share this sequence;;;;;
-Thunnus_alalunga;Thunnus alalunga;albakor;;unverified;suggestion, not checked;;;2026-12-03;Albacore;GBIF
+Thunnus_alalunga;Thunnus alalunga;albakor;;unverified;suggestion, not checked;;;2026-12-07;Albacore;GBIF
 Trachinus_draco;Trachinus draco;fjesing;;artsdatabanken;Nortaxa (Artsdatabanken);43115;;2026-12-03;Greater weever;WoRMS
 Trebouxia;Trebouxia;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;AphiaID:600783;;2026-12-03;;none
 Trebouxia aggregata;Trebouxia aggregata;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;AphiaID:615536;;2026-12-03;;none
@@ -485,24 +485,24 @@ Trebouxia aggregata_Trebouxia sp. SL0000003;Trebouxia aggregata / Trebouxia sp. 
 Trisopterus_esmarkii;Trisopterus esmarkii;øyepål;augepål;artsdatabanken;Nortaxa (Artsdatabanken);42811;;2026-12-03;Norway pout;WoRMS
 Trisopterus_minutus;Trisopterus minutus;sypike;;artsdatabanken;Nortaxa (Artsdatabanken);42813;;2026-12-03;Cepelan;WoRMS
 Tulasnella;Tulasnella;fiolsopper;fiolsoppar;artsdatabanken;Nortaxa (Artsdatabanken);56327;;2026-12-03;;none
-Tulasnella sp. JGI-2019a;Tulasnella sp. JGI-2019a;;;error;;;;2026-12-03;;none
+Tulasnella sp. JGI-2019a;Tulasnella sp. JGI-2019a;;;not_found;;;;2026-12-07;;none
 Turdus pilaris;Turdus pilaris;gråtrost;gråtrast;artsdatabanken;Nortaxa (Artsdatabanken);4559;;2026-12-03;Fieldfare;WoRMS
 Turritella communis_Turritellinella tricarinata;Turritella communis / Turritellinella tricarinata;;;ambiguous;LCA: several species share this sequence;;;;;
-uncultured diatom;uncultured diatom;;;error;;;;2026-12-03;;none
-uncultured dinoflagellate;uncultured dinoflagellate;;;error;;;;2026-12-03;;none
+uncultured diatom;uncultured diatom;;;not_found;;;;2026-12-07;;none
+uncultured dinoflagellate;uncultured dinoflagellate;;;not_found;;;;2026-12-07;;none
 uncultured dinoflagellate_Gymnodinium sp. NVA/RUS/2008;uncultured dinoflagellate / Gymnodinium sp. NVA/RUS/2008;;;ambiguous;LCA: several species share this sequence;;;;;
 uncultured dinoflagellate_Margalefidinium polykrikoides;uncultured dinoflagellate / Margalefidinium polykrikoides;;;ambiguous;LCA: several species share this sequence;;;;;
 uncultured dinoflagellate_Protoceratium reticulatum_Lingulaulax polyedra;uncultured dinoflagellate / Protoceratium reticulatum / Lingulaulax polyedra;;;ambiguous;LCA: several species share this sequence;;;;;
 uncultured dinoflagellate_Protodinium simplex;uncultured dinoflagellate / Protodinium simplex;;;ambiguous;LCA: several species share this sequence;;;;;
 uncultured dinoflagellate_uncultured Kareniaceae_Alexandrium tamarense_Alexandrium sp. CCMP2079_Alexandrium sp. CCMP2080_Alexandrium sp. CCMP2724_Alexandrium pseudogonyaulax_Alexandrium minutum_Alexandrium sp. RFS-2009a;uncultured dinoflagellate / uncultured Kareniaceae / Alexandrium tamarense / Alexandrium sp. CCMP2079 / Alexandrium sp. CCMP2080 / Alexandrium sp. CCMP2724 / Alexandrium pseudogonyaulax / Alexandrium minutum / Alexandrium sp. RFS-2009a;;;ambiguous;LCA: several species share this sequence;;;;;
-uncultured Kareniaceae;uncultured Kareniaceae;;;error;;;;2026-12-03;;none
+uncultured Kareniaceae;uncultured Kareniaceae;;;not_found;;;;2026-12-07;;none
 uncultured Kareniaceae_uncultured dinoflagellate;uncultured Kareniaceae / uncultured dinoflagellate;;;ambiguous;LCA: several species share this sequence;;;;;
 uncultured Kareniaceae_uncultured dinoflagellate_Karlodinium sp. RS-24;uncultured Kareniaceae / uncultured dinoflagellate / Karlodinium sp. RS-24;;;ambiguous;LCA: several species share this sequence;;;;;
-uncultured Pseudomonadota bacterium;uncultured Pseudomonadota bacterium;;;error;;;;2026-12-03;;none
+uncultured Pseudomonadota bacterium;uncultured Pseudomonadota bacterium;;;not_found;;;;2026-12-07;;none
 Verruca stroemia;Verruca stroemia;vorterur;;artsdatabanken;Nortaxa (Artsdatabanken);48269;;2026-12-03;Wart Barnacle;GBIF
-Vexillifera kereti;Vexillifera kereti;;;error;;;;2026-12-03;;none
+Vexillifera kereti;Vexillifera kereti;;;not_found;;;;2026-12-07;;none
 Wolbachia endosymbiont of Frankliniella intonsa_Wolbachia endosymbiont (group B) of Camptogramma bilineatum_Erebia montana_Wolbachia endosymbiont (group B) of Athalia cordata_Wolbachia endosymbiont of Diaphorina citri_Wolbachia endosymbiont (group A) of Limnophora tigrina_Wolbachia endosymbiont (group B) of Longitarsus flavicornis;Wolbachia endosymbiont of Frankliniella intonsa / Wolbachia endosymbiont (group B) of Camptogramma bilineatum / Erebia montana / Wolbachia endosymbiont (group B) of Athalia cordata / Wolbachia endosymbiont of Diaphorina citri / Wolbachia endosymbiont (group A) of Limnophora tigrina / Wolbachia endosymbiont (group B) of Longitarsus flavicornis;;;ambiguous;LCA: several species share this sequence;;;;;
 Woloszynskia;Woloszynskia;;;no_norwegian_name;known, but no Norwegian name in Nortaxa (Artsdatabanken), Artsdatabanken Taxon API, WoRMS;147431;;2026-12-03;;none
 Woloszynskia sp. ES1-2_Biecheleria cincta_Woloszynskia sp. CS-341_Woloszynskia sp. S4-35_uncultured Woloszynskia_uncultured dinoflagellate;Woloszynskia sp. ES1-2 / Biecheleria cincta / Woloszynskia sp. CS-341 / Woloszynskia sp. S4-35 / uncultured Woloszynskia / uncultured dinoflagellate;;;ambiguous;LCA: several species share this sequence;;;;;
 Zeugopterus_punctatus;Zeugopterus punctatus;hårvar;;artsdatabanken;Nortaxa (Artsdatabanken);43226;;2026-12-03;Topknot;WoRMS
-Zymoseptoria tritici;Zymoseptoria tritici;;;error;;;;2026-12-03;;none
+Zymoseptoria tritici;Zymoseptoria tritici;;;not_found;;;;2026-12-07;;none

@@ -16,6 +16,7 @@
     "workbook": "raw/Kysthjelperne_vannkjemi.xlsx",
     "workbook_sheet": "Metadata",
     "station_sheet": "Location",
+    "publish_nutrients": false,
     "qc_limits": {
       "toc_mgl_max": null
     },

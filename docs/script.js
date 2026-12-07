@@ -976,6 +976,9 @@ let ednaScatterChart = null;
 function campaignOf(project) {
     return ednaCampaigns.get(project) || { project, title: project, author: '', group: '', description: '' };
 }
+// "publish_nutrients": false in project.json -> Total N, Total P, TOC and nutrient group are left out of the data files
+const nutrientsWithheld = project => campaignOf(project).nutrients === 'withheld';
+const withheldCard = sub => statCard('Nutrients', t('Not published yet'), sub || t('Quality control is still in progress.'));
 const groupLabel = g => (g ? (GROUP_LABELS[g.toLowerCase()] || g.charAt(0).toUpperCase() + g.slice(1)) : '');
 function campaignColor(project) {
     const list = [...new Set(ednaSamples.map(s => s.project))].sort();
@@ -1063,7 +1066,8 @@ async function loadEdnaData() {
             if (r3.ok) {
                 parse(await r3.text()).forEach(r => { if (r.project) ednaCampaigns.set(r.project, {
                     project: r.project, title: r.title || r.project, author: r.author || '',
-                    group: (r.target_group || '').trim().toLowerCase(), description: r.description || '' }); });
+                    group: (r.target_group || '').trim().toLowerCase(), description: r.description || '',
+                    nutrients: (r.nutrients || '').trim().toLowerCase() }); });
             }
         } catch (e) { console.warn('eDNA research projects not loaded', e); }
         try {
@@ -1961,9 +1965,10 @@ function unitCards(u, st) {
         cards.push(
             statCard('Date', s.date || '–', s.dateQuality === 'year_assumed' ? 'year assumed in source data' : (s.volumeMl !== null ? `${s.volumeMl} mL filtered` : '')),
             statCard('Area', s.area || '–', s.group ? `nutrient group: ${s.group}` : ''),
+            ...(nutrientsWithheld(s.project) ? [withheldCard()] : [
             nutrientCard(statCard('Total N', flag('tn', s.tn, 'mg/L'), s.qc.has('tn') ? 'flagged: implausible value' : ''), s, 'tn'),
             statCard('TOC', flag('toc', s.toc, 'mg/L'), s.qc.has('toc') ? 'flagged: implausible value' : ''),
-            nutrientCard(statCard('Total P', s.totpFlag ? `${s.totpFlag} µg/L` : flag('totp', s.totp, 'µg/L'), s.qc.has('totp') ? 'flagged: implausible value' : ''), s, 'totp'),
+            nutrientCard(statCard('Total P', s.totpFlag ? `${s.totpFlag} µg/L` : flag('totp', s.totp, 'µg/L'), s.qc.has('totp') ? 'flagged: implausible value' : ''), s, 'totp')]),
             statCard('Salinity', s.salinity === null ? '–' : `${s.salinity} ‰`, s.cond === null ? '' : `${s.cond} mS/cm${s.qc.has('cond') ? ' ⚠ flagged' : ''}`),
             statCard(campaignOf(s.project).group ? `${groupLabel(campaignOf(s.project).group)} richness` : 'Richness', st.n ? `${st.richness} taxa` : '–',
                 s.readsTotal === null ? '' : `${s.readsTotal} reads${s.seqFlag ? ' · ' + s.seqFlag.replace('_', ' ') : ''}`),
@@ -1973,14 +1978,18 @@ function unitCards(u, st) {
         const groups = { high: 0, normal: 0, low: 0 };
         u.samples.forEach(s => { if (groups[s.group] !== undefined) groups[s.group]++; });
         const med = (x, unit) => (x ? `${fmtNum(x.med)} ${unit}` : '–');
-        cards.push(
-            statCard('Samples', String(u.samples.length), `${st.n} used for species${st.lowLeft ? ` · ${st.lowLeft} low-read left out` : (st.lowReads ? ` · ${st.lowReads} low-read` : '')}`),
-            statCard('Period', u.dates.length ? `${u.dates[0]} →` : '–', u.dates.length ? u.dates[u.dates.length - 1] : ''),
-            statCard('Species found', st.n ? `${st.richness} taxa` : '–', st.n ? 'all samples together' : ''),
+        const held = u.samples.filter(s => nutrientsWithheld(s.project)).length;
+        const nutCards = held === u.samples.length ? [withheldCard()] : [
             statCard('Nutrient groups', `${groups.high} / ${groups.normal} / ${groups.low}`, 'high / normal / low'),
             nutrientUnitCard(statCard('Total N', med(c.tn, 'mg/L'), rng(c.tn)), u.samples, 'tn'),
             statCard('TOC', med(c.toc, 'mg/L'), rng(c.toc)),
             nutrientUnitCard(statCard('Total P', med(c.totp, 'µg/L'), rng(c.totp)), u.samples, 'totp'),
+            ...(held ? [withheldCard(t('{a} of {b} samples. Quality control is still in progress.', { a: held, b: u.samples.length }))] : [])];
+        cards.push(
+            statCard('Samples', String(u.samples.length), `${st.n} used for species${st.lowLeft ? ` · ${st.lowLeft} low-read left out` : (st.lowReads ? ` · ${st.lowReads} low-read` : '')}`),
+            statCard('Period', u.dates.length ? `${u.dates[0]} →` : '–', u.dates.length ? u.dates[u.dates.length - 1] : ''),
+            statCard('Species found', st.n ? `${st.richness} taxa` : '–', st.n ? 'all samples together' : ''),
+            ...nutCards,
             statCard('Salinity', med(c.salinity, '‰'), rng(c.salinity))
         );
     }

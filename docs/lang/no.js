@@ -465,6 +465,9 @@ I18N.add({
     "Limits (µg/L)": "Grenser (µg/L)", "Summer (June–August)": "Sommer (juni–august)", "Winter (December–February)": "Vinter (desember–februar)",
     "The official method classifies the seasonal average of a water body. Single samples vary a lot, so read this as an indication and not as an official status.":
         "Den offisielle metoden klassifiserer sesonggjennomsnittet for en vannforekomst. Enkeltprøver varierer mye, så les dette som en indikasjon og ikke som en offisiell tilstand.",
+    "Not published yet": "Ikke publisert ennå", "Quality control is still in progress.": "Kvalitetskontrollen pågår fortsatt.",
+    "{a:d} of {b:d} samples. Quality control is still in progress.": "{a} av {b} prøver. Kvalitetskontrollen pågår fortsatt.",
+    "Nutrient data from {p} are not published yet: quality control is still in progress.": "Næringsstoffdata fra {p} er ikke publisert ennå: kvalitetskontrollen pågår fortsatt.",
     "{a:d} of {b:d} samples are classified.": "{a} av {b} prøver er klassifisert.", "Not classified:": "Ikke klassifisert:",
     "{n:d} without a date (the season is unknown)": "{n} uten dato (sesongen er ukjent)", "{n:d} with a flagged value": "{n} med flagget verdi",
     "{n:d} from months between the seasons": "{n} fra måneder mellom sesongene", "{n:d} without a measurement": "{n} uten måling",

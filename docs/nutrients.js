@@ -385,7 +385,9 @@ function renderExploreNutrients() {
     if (!box) return;
     box.innerHTML = '';
     const key = nutParam, L = NUTRIENT_LIMITS[key];
-    const filtered = getFilteredEdna();
+    const shown = getFilteredEdna();
+    const filtered = shown.filter(s => !nutrientsWithheld(s.project));   // "publish_nutrients": false (script.js)
+    const held = [...new Set(shown.filter(s => nutrientsWithheld(s.project)).map(s => s.project))];
     const items = classified(filtered, key);
     const rerender = () => renderExploreNutrients();
     const head = (text) => h('h4', 'text-sm font-semibold uppercase tracking-wider text-uio-green mt-6 mb-2', text);
@@ -393,6 +395,9 @@ function renderExploreNutrients() {
     const top = h('div', 'flex flex-wrap items-center gap-3');
     top.append(h('span', 'text-sm text-slate-300', 'Nutrient status'), nutToggle([['tn', 'Total N'], ['totp', 'Total P']], key, v => { nutParam = v; rerender(); }));
     box.appendChild(top);
+    if (held.length) box.appendChild(h('p', 'text-xs text-amber-300 bg-amber-950/40 border border-amber-800 rounded px-2 py-1 mt-2',
+        t('Nutrient data from {p} are not published yet: quality control is still in progress.',
+          { p: held.map(p => I18N.tr(campaignOf(p).title)).join(', ') })));
     box.appendChild(h('p', 'text-xs text-slate-400 mt-2',
         t('Each sample is placed in a status class by the Norwegian limits for coastal water (Veileder 02:2018, salinity 18 or more). Summer limits are used for June–August and winter limits for December–February.') + ' ' +
         t(BETWEEN_SEASONS === 'interpolate' ? 'The months in between have no official limits: here the limits shift gradually between winter and summer, and those classes are only indicative.'
